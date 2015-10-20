@@ -32,7 +32,7 @@ Klikkaa projektinäkymästä (vasemmalta) ohjelmatiedoston nimeä hiiren oikeall
 
 Debuggeri käynnistyy ja ruudulla pitäisi näyttää seuraavalta:
 
-!http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug1.png!
+![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug1.png)
 
 Breakpointattu rivi on värjääntynyt vihreäksi. Ohjelman suoritus on pysähtynyt vihreän rivin kohdalle ja seuraavana suoritusvuorossa olevana komentona on rivillä oleva komento.
 
