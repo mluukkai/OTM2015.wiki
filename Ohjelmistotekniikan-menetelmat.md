@@ -1,16 +1,16 @@
-# Tärkeät linkit
+## Tärkeät linkit
 
-# Ajankohtaista
+## Ajankohtaista
 
-# Luennot
+## Luennot
 
-# Laskarit
+## Laskarit
 
-# Arvosteluperusteet
+## Arvosteluperusteet
 
-# Kirjallisuus ja materiaali
+## Kirjallisuus ja materiaali
 
-# Työkaluja
+## Työkaluja
 
 Ehkä suositeltavimpia kaavionpiirtotyökaluja ovat verkossa toimivat:
 * [http://yuml.me/](http://yuml.me/) luokka- ja käyttötapauskaavioihin
