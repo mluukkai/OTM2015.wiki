@@ -62,7 +62,7 @@ Jos toimit oikein testi ilmestyy projektin sisälle kohdan Test Packages alle:
 
 Eli varsinainen koodi kirjotetaan Source Packages:in alle ja testit Test Packages:in alle.
 
-h3. aloitetaan testien kirjoittaminen
+### aloitetaan testien kirjoittaminen
 
 Testiluokka näyttää alussa seuraavalta:
 
@@ -176,8 +176,7 @@ Tehdään seuraavaksi testi, joka varmistaa, että kortin saldo pienee kutsuttae
 
 Jälleen testi alkaa kortin luomisella. Seuraavaksi kutsutaan kortin testattavaa metodia ja viimeisenä on rivi joka varmistaa, että tulos on haluttu, eli että kortin saldo on pienentynyt edullisen lounaan hinnan verran.
 
-h3. muutama huomio
-
+### muutama huomio
 
 * Molemmat testit ovat yksinkertaisia ja testaavat vain yhtä asiaa, tämä on suositeltava käytäntö vaikka on mahdollista laittaa yhteen testiin useitakin assert:eja
 * Testit on nimetty siten, että nimi kertoo selvästi sen mitä testi testaa
