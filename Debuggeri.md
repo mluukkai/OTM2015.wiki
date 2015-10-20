@@ -44,7 +44,7 @@ Pysähtynyttä ohjelmaa voi suorittaa yksi komento kerrallaan yläpalkista valit
 
 Suorita ohjelmaa kolme askelta. Katso jokaisen askeleen jälkeen variables-välilehteä. Askelten jälkeen tilanne on seuraava:
 
-!http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug2.png!
+![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug2.png)
 
 Eli ohjelmalla on kolme muuttujaa, kaikkien tyyppinä int ja on suoritusvuorossa tulostuskomento.
 
@@ -109,7 +109,7 @@ Mene Step Over:illa yksi askel eteenpäin. Huomaat muuttujan i ilmestyneen varia
 
 Laajenna taulukko klikkaamalla taulukkomuuttujan luvut vasemmalla puolella olevaa rastia. Näkymä on seuraava:
 
-!http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug3.png!
+![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug3.png)
 
 Kuvassa taulukon alkiot eivät näy "lokerojärjestyksessä". Jos itselläsi on sama ongelma, klikkaa välilehden yläreunasta name niin saat taulukon järjestymään lokerojärjestykseen.
 
@@ -191,7 +191,7 @@ Jos halutaan tarkastella myös mitä metodin sisällä tapahtuu, on vaihtoehtoja
 
 Huomioi miten variables-välilehden näkymä muuttuu kun siirrytään metodin sisälle. Metodin sisällähän ei nähdä pääohjelman muuttujia vaan ainoastaan metodin sisäiset muuttujat ja parametrina välitetyt muuttujat:
 
-!http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug4.png!
+![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug4.png)
 
 ## Olioita sisältävän ohjelman debuggaaminen
 
@@ -224,7 +224,7 @@ Huomaat että olioiden silllä oleva muuttuja arvo vaihtaa arvoaan.
 
 Tee _Step Into (F7) jonkun metodikutsun kohdalla. Näin pääset "olion sisälle". Seuraavassa näkymä kun on F7 painettu metodikutsun teronKortti.lataaRahaa(125) yhteydessä:
 
-!http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug5.png!
+![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug5.png)
 
 Kuvassa on painettu muttuujan this (eli olion viite itseensä) vasemmalta puolelta plussaa ja näin on saatu näkyviin olion sisäisten muuttujien arvot. Olio siis näkee ainoastaan sisäiset muuttujansa ja mahdolliset metodin parametrit. Etene askel kerrallaan ja seuraa tilanteen kehittymistä.
 
@@ -233,7 +233,7 @@ Kuvassa on painettu muttuujan this (eli olion viite itseensä) vasemmalta puolel
 Aina ei ole mielekästä edetä debuggerilla askel kerrallaan naputtamalla F7 tai F8 näppäintä. 
 Tällöin voidaan asettaa breakpoint useaan eri kohtaan koodia:
 
-!http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug6.png!
+![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug6.png)
 
 Aloitettaessa ohjelma pysähtyy normaaliin tapaan ensimmäiseen breakpointiin. Siinä vaiheessa kun askellusta ei tästä breakpointista haluta jatkaa voidaan antaa ohjelman jatkaa seuraavaan breakpointiin asti. Tämä tapahtuu yläpalkista komennolla Debug > Continue tai painamalla (PC:ssä) F5 tai painamalla vihreää ympyrää jonka sisällä on pieni valkea nuoli.
 
