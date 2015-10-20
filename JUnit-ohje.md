@@ -2,7 +2,7 @@
 
 Tutustutaan yksikkötestien tekemiseen JUnit-testauskehyksen avulla. Yksikkötesteissä testauksen kohteena ovat ohjelman pienimmät rakenneosaset eli yksittäiset oliot ja niiden metodit.
 
-Esimerkkinä seuraavassa Ohjelmoinnin perusteista tuttu luokka LyyraKortti. Kortin koodi:
+Esimerkkinä seuraavassa Ohjelmoinnin perusteista tuttu luokka LyyraKortti (luokan nykyinen nimi tosin on Maksukortti, kyseessä kuitenkin täsmälleen sama koodi). Kortin koodi:
 
 ``` java
 public class LyyraKortti {
@@ -44,9 +44,9 @@ public class LyyraKortti {
 } 
 ```
 
-Palauta mieleen kortin käyttötapa lukemalla "tehtäväkuvaus":https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko4/#77lyyra-kortti.
+Palauta mieleen kortin käyttötapa lukemalla [tehtäväkuvaus](https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko4/#77lyyra-kortti)
 
-h3. alkutoimet
+### alkutoimet
 
 Tehdään NetBeans-projekti, luo luokka LyyraKortti ja copypastea siihen yllä oleva koodi. Lopputuloksen pitäisi näytää seuraavalta:
 
@@ -211,7 +211,7 @@ Tehdään muutama testi lisää
 
 Ensimmäinen testeistä tarkastaa, että maukkaasti syöminen vähentää saldoa oikein. Toinen testi varmistaa, että edullista lounasta ei voi ostaa jos kortin saldo on liian pieni.
 
-h3. Testin alustustoimet
+### Testin alustustoimet
 
 Huomaamme, että testikoodissamme toistoa: kolme ensimmäistä testiä luovat kaikki samanlaisen 10 euron saldon omaavan kortin.
 
@@ -255,7 +255,7 @@ public class LyyraKorttiTest {
 ```
 Merkinnällä @before varustettu **setUp() suoritetaan ennen jokaista testitapausta** (eli testimetodia). Jokainen testitapaus siis aloittaa tilanteesta, jossa on luotu kortti jonka saldo on 10. 
 
-h3. Lisää testejä
+### Lisää testejä
 
 Tehdään vielä testi metodille lataaRahaa. Ensimmäinen testi varmistaa, että lataus onnistuu ja toinen testaa, ettei kortin saldo kasva suuremmaksi kuin 150 euroa. 
 
@@ -273,7 +273,7 @@ Tehdään vielä testi metodille lataaRahaa. Ensimmäinen testi varmistaa, että
     }
 ```
 
-h3. Testit ovat toisistaan riippumattomia
+### Testit ovat toisistaan riippumattomia
 
 Yllä jo mainittiin että testit ovat toisistaan riippumattomia eli molemmat testit toimivat siis kuin kaksi erillistä pientä "main" :ia. Mitä tämä oikein tarkoittaa?
 
@@ -281,13 +281,13 @@ LyyraKorttia testataan usealla pienellä testimetodilla joista jokaisen alussa o
 
 Jokainen testi siis alkaa tilanteesta jossa kortti on juuri luotu. Tämän jälkeen testi joko kutsuu suoraan testattavaa metodia tai ensin saa aikaan sopivan alkutilanteen  ja tämän jälkeen kutsuu testattavaa metodia (näin tapahtui testimetodissa syoEdullisestiEiVieSaldoaNegatiiviseksi, maukkaastisyömisellä saldo väheni 2 euroon jonka jälkeen testattiin ettei edullisestisyöminen vie saldoa negatiiviseksi).
 
-h3. Onko jo testattu tarpeeksi?
+### Onko jo testattu tarpeeksi?
 
 Olemme tyytyväisiä, uskomme että testitapauksia on nyt tarpeeksi. Onko tosiaan näin? Onneksi NetBeansissa on työkalu, jolla voidaan tarkastaa testien lausekattavuus, eli se mitä koodirivejä testien suorittaminen on tutkinut. Tutstumme testien lausekattavuuden mittaamiseen myöhemmin kurssin aikana.
 
 Testikattavuuden mittaus paljastaa että koodi on lähes kattavasti testattu. Ainoa testien tutkimatta jättänyt komento on tilanteessa, jossa kortille yritetään ladata negatiivinen saldo.
 
-h3. Huomioita
+### Huomioita
 
 Kortin alkusaldo on kaikissa testeissä 10. Varmempaa olisi testata myös muutamaa muuta alkusaldoa.
 
@@ -295,7 +295,7 @@ Tetestien kirjoittaminen ohjelmoinnin jälkeen raskasta ja turhauttavaa. Parempi
 
 **Kerrataan vielä testien toiminnan kannalta erittäin tärkeä asia: testiluokan nimen on päätyttävä sanaan Test**
 
-h3. Testiluokka vielä kokonaisuudessaan
+### Testiluokka vielä kokonaisuudessaan
 
 Testiluokan konstruktori sekä metodit setUpClass (suoritetaan ennen kuin testaus aloitetaan), tearDownClass (suoritetaan testauksen päätyttyä) ja tearDown (suoritetaan jokaisen testin jälkeen) on poistettu sillä testimme ei niitä tarvitse. 
 
