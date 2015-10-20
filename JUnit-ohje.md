@@ -50,15 +50,15 @@ Palauta mieleen kortin käyttötapa lukemalla [tehtäväkuvaus](https://www.cs.h
 
 Tehdään NetBeans-projekti, luo luokka LyyraKortti ja copypastea siihen yllä oleva koodi. Lopputuloksen pitäisi näytää seuraavalta:
 
-!http://www.cs.helsinki.fi/u/mluukkai/otm2012/junit1.png!
+![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/junit1.png)
 
-Jos et osaa käyttää NetBeansia, lue "tämä":http://www.cs.helsinki.fi/group/java/k11/materiaali-k11/ohpe/netbeansohje.html ja kysy tarvittaessa apua ohjaajalta. Tällä kurssilla tullaan käyttämään sen verran modernien ohjelmointiympäristöjen edistyneitä piirteitä että tekstieditorin käyttö ohjelmointitehtävissä on hankalaa. Netbeansin lisäksi sopivia ohjelmointiympäristöjä ovat Eclipse ja IntelliJ, niille ei kuitenkaan tule ohjeita.
+Jos et osaa käyttää NetBeansia, lue [tämä](http://www.cs.helsinki.fi/group/java/k11/materiaali-k11/ohpe/netbeansohje.html) ja kysy tarvittaessa apua ohjaajalta. Tällä kurssilla tullaan käyttämään sen verran modernien ohjelmointiympäristöjen edistyneitä piirteitä että tekstieditorin käyttö ohjelmointitehtävissä on hankalaa. Netbeansin lisäksi sopivia ohjelmointiympäristöjä ovat Eclipse ja IntelliJ, niille ei kuitenkaan tule ohjeita.
 
-Seuraavaksi aloitetaan testien luominen. Klikataan projektia hiiren oikealla näppäimellä ja valitaan new > other > Unit Tests > JUnit test > next. Annetaan testiluokalle nimi, esim. LyyraKorttiTest (testiluokan nimen on päätyttävä sanaan Test). Valitaan versio JUnit 4.x
+Seuraavaksi aloitetaan testien luominen. Klikataan projektia hiiren oikealla näppäimellä ja valitaan _new > other > Unit Tests > JUnit test > next_. Annetaan testiluokalle nimi, esim. LyyraKorttiTest (testiluokan nimen on päätyttävä sanaan Test). Valitaan versio _JUnit 4.x_
 
 Jos toimit oikein testi ilmestyy projektin sisälle kohdan Test Packages alle:
 
-!http://www.cs.helsinki.fi/u/mluukkai/otm2012/junit2.png!
+![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/junit2.png)
 
 Eli varsinainen koodi kirjotetaan Source Packages:in alle ja testit Test Packages:in alle.
 
