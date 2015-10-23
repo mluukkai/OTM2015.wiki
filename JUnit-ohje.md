@@ -292,7 +292,7 @@ Testikattavuuden mittaus paljastaa että koodi on lähes kattavasti testattu. Ai
 
 Kortin alkusaldo on kaikissa testeissä 10. Varmempaa olisi testata myös muutamaa muuta alkusaldoa.
 
-Tetestien kirjoittaminen ohjelmoinnin jälkeen raskasta ja turhauttavaa. Parempi tapa onkin kirjoittaa testejä jo ennen kun itse ohjelma on tehty. Tutustumme tähän **testit ensin** -ohjelmointiin (englanniksi Test Driven Development eli TDD) myöhemmin kurssilla.
+Testien kirjoittaminen ohjelmoinnin jälkeen raskasta ja turhauttavaa. Parempi tapa onkin kirjoittaa testejä jo ennen kun itse ohjelma on tehty. Tutustumme tähän **testit ensin** -ohjelmointiin (englanniksi Test Driven Development eli TDD) myöhemmin kurssilla.
 
 **Kerrataan vielä testien toiminnan kannalta erittäin tärkeä asia: testiluokan nimen on päätyttävä sanaan Test**
 
