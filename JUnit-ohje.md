@@ -135,6 +135,8 @@ Tarkastus tapahtuu JUnitissa paljon käytettyä assert- eli väittämäkomentoa 
 
 Seuraavaksi ajetaan testi (Run > Test project tai alt F6) ja toivotaan että testi menee läpi.
 
+Vaihtoehtoinen tapa määritellä sama testi olisi seuraava:
+
 ``` java
     @Test
     public void konstruktoriAsettaaSaldonOikein() {
