@@ -6,6 +6,7 @@
 ## Ajankohtaista
 
 * Ensimmäinen luento: ti 27.10 klo 14-17 luokassa A111
+* Laskarit alkavat jo ensimmäisellä viikolla!
 * Kurssin IRC-kanava: #otm @ IRCnet
 
 ## Luennot
