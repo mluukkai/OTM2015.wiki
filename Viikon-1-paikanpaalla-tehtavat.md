@@ -121,7 +121,7 @@ Seuraa debuggerin avulla kellon etenemistä, ensin aikaan 23:51:00 ja sitten vuo
 
 ## 5
 
-Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 79 luokalle [Lukutilasto](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko4/#90lukutilastoo)
+Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 90 luokalle [Lukutilasto](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko4/#90lukutilastoo)
 
 Lukutilaston koodi:
 
