@@ -20,6 +20,11 @@ Ennen laskareita tee [etukäteen tehtävät tehtävät](https://github.com/mluuk
 
 ## 2
 
+* tutustu [debuggeriohjeeseen](https://github.com/mluukkai/OTM2015/wiki/Debuggeri)
+* lukiessasi ohjetta, kokeile kaikkia esimerkkejä koneellasi
+
+## 3
+
 Ohjelmoinnin perusteiden eräässä tehtävässä (ks. [tehtävänanto](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko4/#89kello_laskurin_avulla) ) ohjelmoitiin luokka YlhaaltaRajoitettuLaskuri:
 
 ``` java
@@ -79,11 +84,6 @@ Tee laskurille seuraavat testit:
 
 **HUOM** on suositeltavaa, että yksi testi testaa vaan "yhtä asiaa" kerrallaan. Tee siis jokaisesta ylläolevasta oma testinsä.
 
-## 3
-
-* tutustu [debuggeriohjeeseen](https://github.com/mluukkai/OTM2015/wiki/Debuggeri)
-* lukiessasi ohjetta, kokeile kaikkia esimerkkejä koneellasi
-
 ## 4
 
 Seuraavassa on ylhäältä rajoitetettujen laskureiden avulla muodostettu kello, joka käynnistyy ajassa 23:50:00:
@@ -118,55 +118,3 @@ public class Paaohjelma {
 }
 ```
 Seuraa debuggerin avulla kellon etenemistä, ensin aikaan 23:51:00 ja sitten vuorokauden vaihtumista aikaan 00:00:00. Askelia puoleen yöhön on niin monta, että etenemistä kannattaa nopeuttaa debuggeriohjeen kohdan "useita breakpointeja ja suorituksen jatkaminen" tyyliin.
-
-## 5
-
-Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 90 luokalle [Lukutilasto](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko4/#90lukutilastoo)
-
-Lukutilaston koodi:
-
-``` java
-public class Lukutilasto {
-    // alla muutaman metodin runko valmiina   
- 
-    private int lukujenMaara;
-    private int summa;
- 
-    public Lukutilasto() {
-        this.lukujenMaara = 0;
-        this.summa = 0;
-    }
- 
-    public void lisaaLuku(int luku) {
-        this.lukujenMaara++;
-        this.summa += luku;
-    }
- 
-    public int haeLukujenMaara() {
-        return this.lukujenMaara;
-    }
- 
-    public int summa() {
-        return this.summa;
-    }
- 
-    public double keskiarvo() {
-        if (this.lukujenMaara == 0) {
-            return 0;
-        }
- 
-        return 1.0 * this.summa / this.lukujenMaara;
-    }
-}
-```
-**Huom:** double-tyyppisiä lukuja vertaillessa tulee assertEquals-komennosta käyttää kolmeparametrista versiota:
-
-``` java
-public void testi() {
-    double tulos = testattavaMetodi();
-    double odotettu = 1,25;
-
-    assertEquals(odotettu, tulos, 0.001);
-}
-```
-Kolmantena parametrina assertEquals-komentoon annetaan mittaustarkkuus. Syy tälle on doublella laskemisessa syntyvät pyöristysvirheet.
