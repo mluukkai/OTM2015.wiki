@@ -1,3 +1,5 @@
+Kurssilla on sekä etukäteen että paikanpäällä tehtäviä tehtäviä. Etukäteen tehtävät tehtävät käsitellään laskaritilaisuuksien alussa. Loppuaika käytetään viikon paikanpäällätehtävien tehtävien tekemiseen. Huomaa, että laskaritilaisuudet eivät ole "pajaa", eli **paikalle tulee tulla ajoissa ja paikan päällä on oltava tilaisuuden loppuun asti**.
+
 Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja mallivastaukset
 
 ## viikko 1
