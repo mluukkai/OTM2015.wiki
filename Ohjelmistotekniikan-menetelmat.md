@@ -2,6 +2,7 @@
 
 * Luentokalvot: [1](../raw/master/luennot/luento1.pdf?raw=true) 
 * [Luentomoniste](http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf) (ei kata koko kurssia)
+* [Laskarit](https://github.com/mluukkai/OTM2015/wiki/Laskarit)
 
 ## Ajankohtaista
 
