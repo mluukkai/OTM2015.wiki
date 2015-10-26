@@ -1,6 +1,6 @@
 ## 1
 
-Piirrä erilliselle A4-lapulle kuva tai tarvittaessa useampia kuvia Ohjelmoinnin perusteiden viidennen viikon tehtävän [kellosta](https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko5/#89kellosta_olio). 
+Piirrä erilliselle A4-lapulle kuva tai tarvittaessa useampia kuvia Ohjelmoinnin perusteiden viidennen viikon tehtävän [kellosta](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko5/#100kellosta_olio). 
 
 Huom! Tässä ja seuraavassa tehtävässä sinun ei tarvitse (eikä oikeastaan pidäkään) vielä tietää mitään UMLstä tai mistään muustakaan kuvaustekniikasta. Piirrä vain kuva, joka mielestäsi kuvastaa kelloa. **Piirrokset palautetaan laskuharjoitustilaisuudessa, kirjoita piirrokseen myös opiskelijanumerosi!**
 
