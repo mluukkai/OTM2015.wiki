@@ -4,7 +4,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 
 * tehtävät:
   * [etukäteen tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-1-kotitehtavat) 
-  * [paikanpäällä tehtävät]()
+  * [paikanpäällä tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-1-paikanpaalla-tehtavat)
 
 * materiaalia:
   * [JUnit-ohje](https://github.com/mluukkai/OTM2015/wiki/JUnit-ohje)
