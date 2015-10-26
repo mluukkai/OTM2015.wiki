@@ -2,7 +2,7 @@
 
 Ennen laskareita tee [etukäteen tehtävät tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-1-kotitehtavat)
 
-Allaolevat tehtävät tehdään paikanpäällä viikon 1 laskareissa. Tehtävien tekemisestä saa yhden kurssipisteen. Muista, että laskarit eivät ole paja, paikalle tulee saapua laskareiden aloitusaikana. 
+**Allaolevat tehtävät tehdään paikanpäällä viikon 1 laskareissa. Tehtävien tekemisestä saa yhden kurssipisteen. Muista, että laskarit eivät ole paja, paikalle tulee saapua laskareiden aloitusaikana.** 
 
 ## 1 
 
