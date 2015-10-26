@@ -20,7 +20,7 @@ Ennen laskareita tee [etukäteen tehtävät tehtävät](https://github.com/mluuk
 
 ## 2
 
-Ohjelmoinnin perusteiden eräässä tehtävässä (ks. [tehtävänanto](https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko4/#78kello_laskurin_avulla) ) ohjelmoitiin luokka YlhaaltaRajoitettuLaskuri:
+Ohjelmoinnin perusteiden eräässä tehtävässä (ks. [tehtävänanto](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko4/#89kello_laskurin_avulla) ) ohjelmoitiin luokka YlhaaltaRajoitettuLaskuri:
 
 ``` java
 public class YlhaaltaRajoitettuLaskuri {
@@ -121,7 +121,7 @@ Seuraa debuggerin avulla kellon etenemistä, ensin aikaan 23:51:00 ja sitten vuo
 
 ## 5
 
-Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 79 luokalle [Lukutilasto](https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko4/#79lukutilasto)
+Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 79 luokalle [Lukutilasto](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko4/#90lukutilastoo)
 
 Lukutilaston koodi:
 
