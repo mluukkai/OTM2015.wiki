@@ -44,7 +44,7 @@ public class LyyraKortti {
 } 
 ```
 
-Palauta mieleen kortin käyttötapa lukemalla [tehtäväkuvaus](https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko4/#77lyyra-kortti)
+Palauta mieleen kortin käyttötapa lukemalla [tehtäväkuvaus](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko4/#88maksukortti)
 
 ### alkutoimet
 
