@@ -1,6 +1,6 @@
  Tarkoitus on että osallistut johonkin viikon laskaritilaisuuksista ke 9-12, ke 14-17, to 9-12, to 14-17, pe 9-12 tai pe 12-15
 
-Ennen laskareita tee [etukäteen tehtävät tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-1-kotiteht%C3%A4v%C3%A4t)
+Ennen laskareita tee [etukäteen tehtävät tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-1-kotitehtavat)
 
 Allaolevat tehtävät tehdään paikanpäällä viikon 1 laskareissa. Tehtävien tekemisestä saa yhden kurssipisteen. Muista, että laskarit eivät ole paja, paikalle tulee saapua laskareiden aloitusaikana. 
 
