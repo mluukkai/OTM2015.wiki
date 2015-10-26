@@ -38,7 +38,7 @@ Ryhmät:
 | Pe 09:30-12 | B221   | Petri Myllys       |
 | Pe 12-15 | B221  | Leo Leppänen         |
 
-Tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset [täällä](wiki/Laskarit)
+Tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset [täällä](https://github.com/mluukkai/OTM2015/wiki/Laskarit)
 
 ## Arvosteluperusteet
 
