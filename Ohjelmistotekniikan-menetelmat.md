@@ -31,11 +31,11 @@ Ryhmät:
 
 | Aika     | Sali   | Ohjaaja            |
 |----------|--------|--------------------|
-| Ke 09:30-12 | B221   | Matti Luukkainen    |
+| Ke 09:15-12 | B221   | Matti Luukkainen    |
 | Ke 14-17 | B221   | Olli-Pekka Mehtonen       |
-| To 09:30-12 | B221   | Petri Myllys  |
+| To 09:15-12 | B221   | Petri Myllys  |
 | To 14-17 | B221   | Olli-Pekka Mehtonen        |
-| Pe 09:30-12 | B221   | Petri Myllys       |
+| Pe 09:15-12 | B221   | Petri Myllys       |
 | Pe 12-15 | B221  | Leo Leppänen         |
 
 Tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset [täällä](https://github.com/mluukkai/OTM2015/wiki/Laskarit)
