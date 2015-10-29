@@ -1,6 +1,6 @@
 ## Tärkeät linkit
 
-* Luentokalvot: [1](../raw/master/luennot/luento1.pdf?raw=true) 
+* Luentokalvot: [1](../raw/master/luennot/luento1.pdf?raw=true) [2](../raw/master/luennot/luento2.pdf?raw=true) 
 * [Luentomoniste](http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf) (ei kata koko kurssia)
 * [Laskarit](https://github.com/mluukkai/OTM2015/wiki/Laskarit)
 
@@ -61,7 +61,7 @@ Kurssikoe Ke 16.12. kello 17.00 salissa A111. Koekeessa vastausaikaa 2 tuntia 30
 ## Kirjallisuus ja materiaali
 
 * [Luentomoniste](http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf) (luvut 1-6)
-* Luentokalvot: [1](../raw/master/luennot/luento1.pdf?raw=true)
+* Luentokalvot: [1](../raw/master/luennot/luento1.pdf?raw=true) [2](../raw/master/luennot/luento2.pdf?raw=true) 
 
 Huomaa, että osa kurssin asioista löytyy ainoastaan luentokalvoista, osa taas ainoastaan laskareiden lisämateriaalista.
 
