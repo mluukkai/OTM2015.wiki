@@ -1,6 +1,6 @@
 Ohjelmissa on kiusallisen usein bugeja, ja ohjelmoija joutuu debuggaamaan koodia.
 
-Melko yleinen debuggaustapa on lisätä ohjelmaan aputulosteita joiden avulla pyritään varmistamaan että ohjelma käisttelee muuttujiaan juuri niin kuin ohjelmoija ajatteli.
+Melko yleinen debuggaustapa on lisätä ohjelmaan aputulosteita joiden avulla pyritään varmistamaan että ohjelma käsittelee muuttujiaan juuri niin kuin ohjelmoija ajatteli.
 
 Aputulostuksia monipuolisempi debuggaustapa on debuggeriohjelman käyttö. Debuggerin avulla ohjelman suoritus voidaan pysäyttää haluttuun kohtaan ja sen jälkeen jatkaa ohjelman suoritusta komento kerrallaan. Samalla on mahdollista tarkastella ohjelman kaikkien muuttujien arvoa. Moderneihin ohjelmistonkehitysympäristöihin (Netbeans, Eclipse, IntelliJ) on integroitu helppokäyttöiset debuggerit.
 
@@ -186,7 +186,7 @@ Huomaat että ohjelma suorittaa metodin yhtenä askeleena.
 
 Jos halutaan tarkastella myös mitä metodin sisällä tapahtuu, on vaihtoehtoja kaksi.
 
-* Jos metodikutsun kohdalla painetaan Step Into (yluäpalkista Debug > Step Into tai näppäin F7 tai työkalurivin symbooli jossa suora nuoli alaspäin) ottaa debuggeri askeleen joka vie metodin sisällä
+* Jos metodikutsun kohdalla painetaan Step Into (yläpalkista Debug > Step Into tai näppäin F7 tai työkalurivin symbooli jossa suora nuoli alaspäin) ottaa debuggeri askeleen joka vie metodin sisällä
 * Jos metodin sisälle on laitettu breakpoint, pysähtyy ohjelma sinne vaikka käytettäisiin Step over:ia
 
 Huomioi miten variables-välilehden näkymä muuttuu kun siirrytään metodin sisälle. Metodin sisällähän ei nähdä pääohjelman muuttujia vaan ainoastaan metodin sisäiset muuttujat ja parametrina välitetyt muuttujat:
@@ -220,13 +220,13 @@ Laita main:in ensimmäiselle riville breakpoint ja lähde askeltamaan ohjelmaa S
 
 Huomaat että oliomuuttujat ilmestyvät variables-välilehdelle. Klikkaa muuttujien vasemmalla puolella olevia rasteja niin näet olion sisälle. Huomaa, että molempien korttien sisälle on talletettu myös lounaiden hinnat.
 
-Huomaat että olioiden silllä oleva muuttuja arvo vaihtaa arvoaan.
+Huomaat että olioiden sisällä oleva muuttujan arvo vaihtaa arvoaan.
 
 Tee _Step Into (F7) jonkun metodikutsun kohdalla. Näin pääset "olion sisälle". Seuraavassa näkymä kun on F7 painettu metodikutsun teronKortti.lataaRahaa(125) yhteydessä:
 
 ![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/debug5.png)
 
-Kuvassa on painettu muttuujan this (eli olion viite itseensä) vasemmalta puolelta plussaa ja näin on saatu näkyviin olion sisäisten muuttujien arvot. Olio siis näkee ainoastaan sisäiset muuttujansa ja mahdolliset metodin parametrit. Etene askel kerrallaan ja seuraa tilanteen kehittymistä.
+Kuvassa on painettu muuttujan this (eli olion viite itseensä) vasemmalta puolelta plussaa ja näin on saatu näkyviin olion sisäisten muuttujien arvot. Olio siis näkee ainoastaan sisäiset muuttujansa ja mahdolliset metodin parametrit. Etene askel kerrallaan ja seuraa tilanteen kehittymistä.
 
 ### useita breakpointeja ja suorituksen jatkaminen
 
@@ -239,7 +239,7 @@ Aloitettaessa ohjelma pysähtyy normaaliin tapaan ensimmäiseen breakpointiin. S
 
 Askellusta voidaan jälleen jatkaa toisesta breakpointista.
 
-### debuggauksen lopeuts
+### debuggauksen lopetus
 
 Painamalla punaista neliöä saadaan käynnissä oleva debuggaussessio lopetettua.
 
