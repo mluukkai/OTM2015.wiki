@@ -4,7 +4,6 @@
 public class LyyraKorttiTest {
 
     LyyraKortti kortti;
-    static double ERROR = 0.001;
 
     @Before
     public void setUp() {
