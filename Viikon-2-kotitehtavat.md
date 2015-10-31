@@ -1,8 +1,4 @@
-aAikataulun tiukkuuden takia näiden laskarien maksimispisteet on 5 eli voit jättää yhden vapaavalintaisen tehtävän tekemättä. Laskareista voi siis saada yhen ekstrapisteen tekemällä kaikki tehtävät.
-
-Viikon 2 laskarit pidetään salissa B221.
-
-Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-2-laskareissa-tehtävä-tehtävä oleva tehtävä)
+Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-1-paikanpaalla-tehtavat)
 
 Tehtävät 1 ja 2 käsittelevät [viikon 1 kalvojen](https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/luento1.pdf?raw=true) 38-67 asiaa. Tehtäviät 3-6 käsittelevät viikon 2 asiaa, erityisesti kannattaa kerrata 
 [kalvot 13-33 ja 44-48](https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/luento2.pdf?raw=true)
