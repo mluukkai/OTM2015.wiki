@@ -163,7 +163,7 @@ public class Lastiruuma {
 
 ## 5
 
-Seuraavassa viime viikon tehtävän 2 hieman laajennettu versio. Piirrä koodia vastaava luokkakaavio.
+Piirrä allaolevaa koodia vastaava luokkakaavio. Metodeja ja attribuutteja ei tarvitse merkitä kaavioon.
 
 ``` java
 public class Kioski {
