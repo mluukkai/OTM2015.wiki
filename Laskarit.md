@@ -12,3 +12,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
   * [JUnit-ohje](https://github.com/mluukkai/OTM2015/wiki/JUnit-ohje)
   * [Debuggeriohje](https://github.com/mluukkai/OTM2015/wiki/Debuggeri)
 
+## viikko 2
+
+* tehtävät:
+  * [etukäteen tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-kotitehtavat)
