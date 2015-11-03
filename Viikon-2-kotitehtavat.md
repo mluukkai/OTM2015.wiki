@@ -22,7 +22,7 @@ Käytä kuvaamiseen Alistair Cockburnin käyttötapauspohjaa, joka löytyy osoit
 ## 3
 
 Mallinna Ohjelmoinnin perusteiden tehtävän 89 Kello Java-koodi luokkakaaviona. Kellon koodi löytyy
-[viime viikon laskareista](https://github.com/mluukkai/OTM2015/wiki/Laskarit)
+[viime viikon laskareista](https://github.com/mluukkai/OTM2015/wiki/Viikon-1-kotitehtavat)
 
 Tee luokkakaavio tarkasti (merkitse kaikki metodit ja attribuutit). Jatkossa riittää että luokkakaavioon merkataan kulloisenkin käyttötilanteen suhteen tärkeimmät metodit/attribuutit. Yleensä ei merkata kuin korkeintaan julkiset metodit ja attribuutit, ei aina niitäkään.
 
