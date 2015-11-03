@@ -3,7 +3,7 @@ Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi p
 **HUOM:** tällä ja tulevilla viikoilla tehtäviä ei palauteta vaan ne käsitellään ryhmittäin laskaritilaisuuden alkupuolella.
 
 Tehtävät 1 ja 2 käsittelevät [viikon 1 kalvojen](https://github.com/mluukkai/OTM2015/tree/master/luennot/luento1.pdf?raw=true) 38-67 asiaa. Tehtäviät 3-6 käsittelevät viikon 2 asiaa, erityisesti kannattaa kerrata 
-[kalvot 13-33 ja 44-48](https://github.com/mluukkai/OTM2015/tree/master/luennot/luento2.pdf?raw=true)
+[kalvot 14-34 ja 45-49](https://github.com/mluukkai/OTM2015/tree/master/luennot/luento2.pdf?raw=true)
 
 ## 1
 
