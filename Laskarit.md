@@ -13,8 +13,14 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
   * [Debuggeriohje](https://github.com/mluukkai/OTM2015/wiki/Debuggeri)
 
 * [mallivastaus](https://github.com/mluukkai/OTM2015/wiki/Viikon-1-mallivastaus)
+
 ## viikko 2
 
 * tehtävät:
   * [etukäteen tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-kotitehtavat)
   * [paikanpäällä tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-paikanpaalla-tehtavat)
+
+## viikko 3
+
+* tehtävät:
+  * [etukäteen tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-3-kotitehtavat)
