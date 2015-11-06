@@ -1,7 +1,7 @@
 
 Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/mluukkai/OTM2015/wiki/Viikon-3-paikanpaalla-tehtavat) oleva tehtävä
 
-Tehtävät 1-3 liittyvät olio- ja luokkakaavioihin eli [toisen luennon](../raw/master/luennot/luento2.pdf?raw=true) kalvoihin sekä [kolmannen luennon](../raw/master/luennot/luento3.pdf?raw=true) kalvoihin 4-15. Tehtävät 4-5 liittyvät liittyvät sekvenssikaavioihin, eli [luennon 3]((../raw/master/luennot/luento3.pdf?raw=true)) kalvoihin 34-54. 
+Tehtävät 1-3 liittyvät olio- ja luokkakaavioihin eli [toisen luennon](../raw/master/luennot/luento2.pdf?raw=true) kalvoihin sekä [kolmannen luennon](../raw/master/luennot/luento3.pdf?raw=true) kalvoihin 5-11. Tehtävät 4-5 liittyvät liittyvät sekvenssikaavioihin, eli [luennon 3]((../raw/master/luennot/luento3.pdf?raw=true)) kalvoihin 37-56. 
 
 ## 1.
 
