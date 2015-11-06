@@ -168,6 +168,8 @@ Muista, että sekvenssikaaviossa tulee tulla ilmi kaikki mainin suorituksen aika
 
 Seuraavassa on hieman modifioitu versio Ohjelmoinnin perusteiden tehtävästä 102 [Joukkueet ja pelaajat](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko5/#102joukkueet_ja_pelaajat). Tee kattavat testit luokalle Joukkue. Testit voivat olettaa, että luokka Pelaaja toimii oikein.
 
+Jos et olle vielä tehnyt yhtään testaamiseen liittyvää tehtävää, katso ohjeita testien kirjoittamiseen [täältä](https://github.com/mluukkai/OTM2015/wiki/JUnit-ohje).
+
 ``` java
 import java.util.ArrayList;
  
