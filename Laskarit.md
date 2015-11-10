@@ -22,7 +22,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 
 * mallivastauksia
   * etukäteen tehtävät [1-6](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli2.pdf), [7](https://github.com/mluukkai/OTM2015/wiki/malli-2-7)
-
+  * [paikanpäällä tehty](http://www.cs.helsinki.fi/u/mluukkai/otm2015/biershop.pdf)
 ## viikko 3
 
 * tehtävät:
