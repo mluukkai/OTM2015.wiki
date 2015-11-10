@@ -197,7 +197,7 @@ public class Joukkue {
     }
  
     public ArrayList<String> pelaajatMerkkijonolistana() {
-        ArrayList<String> strings = new ArrayList<>():        
+        ArrayList<String> strings = new ArrayList<>();       
 
         for (Pelaaja pelaaja : this.pelaajat) {
             strings.add(pelaaja.toString());
