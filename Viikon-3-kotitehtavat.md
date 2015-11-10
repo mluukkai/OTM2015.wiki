@@ -53,14 +53,23 @@ public class Matkakortti {
     int kk;
     
     public Matkakortti(String n){
-        omistaja = n;  pvm = 0;  kk = 0;  arvo = 0;
+        omistaja = n;  
+        pvm = 0;  
+        kk = 0;  
+        arvo = 0;
     }         
     
-    public void kasvataArvoa(double a){ arvo += a; }
+    public void kasvataArvoa(double a){ 
+        arvo += a; 
+    }
     
-    public void vahennaArvoa(double a){ arvo -= a; }
+    public void vahennaArvoa(double a){ 
+        arvo -= a; 
+    }
     
-    public double getArvo(){ return arvo; }   
+    public double getArvo(){ 
+        return arvo; 
+    }   
 
     public void uusiAika(int p, int k){
         kk = k;
@@ -88,11 +97,17 @@ public class Lukijalaite {
     
     public boolean ostaLippu(Matkakortti k, int tyyppi){
         double hinta = 0;
-        if ( tyyppi == 0 ) hinta = RATIKKA;
-        else if ( tyyppi ==1 ) hinta = HKL;
-        else hinta = SEUTU;
-                                
-        if ( k.getArvo()<hinta ) return false;
+        if ( tyyppi == 0 ) {
+            hinta = RATIKKA;
+        } else if ( tyyppi ==1 ) {
+            hinta = HKL;
+        } else {
+            hinta = SEUTU;
+        }                        
+        
+        if ( k.getArvo()<hinta ) { 
+            return false;
+        }
         k.vahennaArvoa(hinta);
         
         return true;
