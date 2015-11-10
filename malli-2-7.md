@@ -1,4 +1,4 @@
-´´´java
+```java
 public class LukutilastoTest {
 
     private Lukutilasto tilasto;
@@ -116,4 +116,4 @@ public class LukutilastoTest {
         assertEquals(0, tilasto.keskiarvo(), VIRHE);
     }
 }
-´´´
+```
