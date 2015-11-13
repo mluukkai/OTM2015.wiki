@@ -17,10 +17,11 @@
 |  27.10. | Johdanto ohjelmistotuotantoon, Käyttötapausmalli, Yksikkötestaus, JUnit-testauskehys | 1-20 			   |
 |  3.11.  | Luokka- ja oliokaavio (luokka, olio, yhteys, kooste, kompositio)					 | 21-34 			   |
 |  10.11. | Luokkamallin muodostaminen, Sekvenssi- ja kommunikaatiokaaviot 						 | 36-42, 51-64 	   |
-|  17.11. | Luokkakaavio jatkuu (yhteysluokat, yleistyshierarkiat), Oliosuunnittelun peraatteita | 34-36, 42-50, 63-72 |
-|  9.12.  | Oliosuunnittelu, Olioiden persistointi  | |
+|  17.11. | Luokkakaavio jatkuu (yhteysluokat), Olioiden tallettaminen tietokantaan | 34-36|
+|  9.12.  | Luokkakaavio jatkuu (yleistyshierarkiat), Oliosuunnittelun peraatteita  | 42-50, 63-72 |
 |  1.12. | Ohjelmiston arkkitehtuuri, pakkauskaavio, Oliosuunnittelu, Test driven development   |	73-99 			   |
 |  8.12.  | Esimerkkejä, kertausta, hieman uutta asiaa oliosuunnittelusta  | |
+
 ## Laskarit
 
 Kurssin laskarit ovat sekoitus "traditionaalista" laskaria ja pajaa. Periaatteena on kuitenkin se, että **osallistutaan yhteen laskaritilaisuuteen joka viikko ja ollaan paikalla laskaritilaisuuden alusta loppuun.**
