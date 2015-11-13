@@ -103,9 +103,9 @@ Etene samaan tapaan kuin luennon elokuvateatteri- ja kampaamoesimerkeissä, eli 
 
 Huomioi luennon 3 kalvon 31 toteamus:
 
-__yleensä ei jakseta kerätä kaikkia substantiiveja vaan tehdään esim. synonyymien ja tekemistä tarkoittavien sanojen karsinta samalla kun "kunnollisten" substantiivien etsintä etenee__
+> yleensä ei jakseta kerätä kaikkia substantiiveja vaan tehdään esim. synonyymien ja tekemistä tarkoittavien sanojen karsinta samalla kun "kunnollisten" substantiivien etsintä etenee
 
-Muista keskittyä yhteyksissä pysyviin olioiden välisiin yhteyksiin. Älä yritä sisällyttää toiminnallisuutta luokkakaavioon (vrt luennon 3 kalvo 26 ja luennon 4 kalvo 22).
+Muista keskittyä olioiden välisiin pysyviin yhteyksiin. **Älä yritä sisällyttää toiminnallisuutta luokkakaavioon** (vrt luennon 3 kalvo 26 ja luennon 4 kalvo 22).
 
 ## 5.
 
