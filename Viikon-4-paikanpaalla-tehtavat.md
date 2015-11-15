@@ -6,13 +6,15 @@ Ennen tehtäviä kannattaa lukea [viikon 4 kalvoista](https://github.com/mluukka
 
 ## 1. Mongo käyttöön
 
-Mene sivulle [https://mongobrowser.herokuapp.com/](https://mongobrowser.herokuapp.com/) ja **luo itsellesi tietokanta** kurssilla käytössä olevaan mongoon. 
+Mene sivulle [https://mongobrowser.herokuapp.com/](https://mongobrowser.herokuapp.com/) ja **luo itsellesi tietokanta** kurssilla käytössä olevaan MongoDB:hen.
 
-Ilmoituksen "Database was successfully created" jälkeen klikkaa "to database browser". Kurssilla on käytössä IP-osoitteessa http:/80.69.172.211 olevaa MongoDB:tä. 
+Ilmoituksen "Database was successfully created" saatuasi klikkaa "to database browser". 
 
 Avautuva näkymä kertoo että tietokannassasi on tällä hetkellä yksi kokoelma _test_, joka ei sisällä yhtään dokumenttia:
 
 ![](https://github.com/mluukkai/OTM2015/blob/master/kuvat/mongo1.png)
+
+Kurssilla on käytössä IP-osoitteessa 80.69.172.211 oleva MongoDB-tietokanta ja käytämme tehtävässä kantaa "suoraan" [Genghis](http://genghisapp.com/)-nimisen hyvin yksinkertaisen hallintatyökalun avulla. 
 
 Mene kokoelmaan test ja **luo dokumentti**: 
 
