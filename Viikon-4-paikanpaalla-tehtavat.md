@@ -118,7 +118,7 @@ Laajenna ohjelmaa siten, että metodissa _suorita_ luotu olio **talletetan kanta
 
 Muista, että voit poistaa dokumentteja tai kokonaisia kokoelmia kannasta jos luot kantaan vahingossa vääränlaisia dokumentteja.
 
-Kun olet varmistunut, että olio tallentui kantaan, vaihda luotavan olion tietoja (opiskelijan nimi ja kurssit sekä ryhmät joille ilmoittaudutaan), suorita ohjelma ja varmista selaimen avulla, että tallennus onnistui.
+Kun olet varmistunut, että olio tallentui kantaan, **luo uusi opiskelija** vaihtamalla luotavan olion tietoja (opiskelijan nimi ja kurssit sekä ryhmät joille ilmoittaudutaan), suorita ohjelma ja varmista selaimen avulla, että tallennus onnistui.
 
 **Poista tai kommentoi** oliot tallettava koodi.
 
