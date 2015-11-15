@@ -178,15 +178,15 @@ Tee lopuksi koodi, joka **poistaa** Petriltä kurssin _tikape_ ilmottautumisen.
 
 ## 5. Haku sisällytettyjen olioiden perusteella
 
-Lisää tietokantaan opiskelijoita suorittamalla __kertaalleen__ luokassa Ilmo valmiina oleva metodi <code>alustaKanta</code>.
-
-Tämänkin tehtävän koodit voit tehdä omiksi if-haaroiksi.
+Lisää tietokantaan opiskelijoita suorittamalla luokassa Ilmo valmiina oleva metodi <code>alustaKanta</code>.
 
 Tee metodiin _suorita_ koodi, joka **tulostaa ne opiskelijat, jotka ovat ilmoittautuneet käyttäjän syöttämälle kurssille**.
 
 Tee metodiin _suorita_ koodi, joka **tulostaa ne TKTL:n opiskelijat, jotka ovat ilmoittautuneet kurssille _otm_**.
 
 Tee metodiin _suorita_ koodi, joka **tulostaa ne TKTL:n opiskelijat, jotka ovat ilmoittautuneet kurssille _otm_ tai kurssille _ohja_**.
+
+Tämänkin tehtävän koodit voit tehdä omiksi if-haaroiksi.
 
 ## 6. Osakunta
 
