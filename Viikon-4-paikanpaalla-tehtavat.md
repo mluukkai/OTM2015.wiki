@@ -135,9 +135,7 @@ Muuta metodi _suorita_ sellaiseksi, että se **hakee kaikki opiskelijat kannasta
     }
 ```
 
-Tee koodiisi if-rakenne ja laita edellisen kohdan koodi sellaiseen if:in haaraan mihin ei koskaan mennä ja tee seuraava
-
-Kommentoi äskeinen koodi ja tee metodista sellainen, että se **tulostaa käyttäjän pyytämän opiskelijan ilmoittautumiset**:
+Tee koodiisi if-rakenne ja laita edellisen kohdan koodi sellaiseen if:in haaraan mihin ei koskaan mennä ja tee koodi, joka **tulostaa käyttäjän pyytämän opiskelijan ilmoittautumiset**:
 
 ```java
     public void suorita() {
@@ -182,13 +180,15 @@ Lisää tietokantaan opiskelijoita suorittamalla luokassa Ilmo valmiina oleva me
 
 Kokeile metodin suorituksen jälkeen miltä kaikkien opiskelijoiden tulostus näyttää.
 
-Tee metodiin _suorita_ koodi, joka **tulostaa ne opiskelijat, jotka ovat ilmoittautuneet käyttäjän syöttämälle kurssille**.
+Toteuta seuraavat toiminnalisuudet metodiin _suorita_, kaikki omiksi if-haaroiksi.
 
-Tee metodiin _suorita_ koodi, joka **tulostaa ne TKTL:n opiskelijat, jotka ovat ilmoittautuneet kurssille _otm_**.
+**Tulosta ne opiskelijat, jotka ovat ilmoittautuneet käyttäjän syötteenä antamalle kurssille**.
 
-Tee metodiin _suorita_ koodi, joka **tulostaa ne TKTL:n opiskelijat, jotka ovat ilmoittautuneet kurssille _otm_ tai kurssille _ohja_**.
+**Tulosta ne TKTL:n opiskelijat, jotka ovat ilmoittautuneet kurssille _otm_**.
 
-Tämänkin tehtävän koodit voit tehdä omiksi if-haaroiksi.
+**Tulostaa ne TKTL:n opiskelijat, jotka ovat ilmoittautuneet kurssille _otm_ tai kurssille _ohja_**.
+
+
 
 ## 6. Osakunta
 
