@@ -12,7 +12,7 @@ Mene sivulle [https://mongobrowser.herokuapp.com/](https://mongobrowser.herokuap
 
 Ilmoituksen "Database was successfully created" saatuasi klikkaa "to database browser". 
 
-Avautuva näkymä kertoo että tietokannassasi on tällä hetkellä yksi kokoelma _test_, joka ei sisällä yhtään dokumenttia:
+Avautuva Genghis-työkalun tarjoama näkymä kertoo, että tietokannassasi on tällä hetkellä yksi kokoelma _test_, joka ei sisällä yhtään dokumenttia:
 
 ![](https://github.com/mluukkai/OTM2015/blob/master/kuvat/mongo1.png)
 
@@ -28,21 +28,19 @@ Mene kokoelmaan test ja **luo dokumentti**:
 
 **Muuta dokumenttia** siten, että arvosanaksi tulee 5. Muutos onnistuu kun painat nappia "edit", joka ilmestyy dokumentin oikeaan laitaan silloin kun hiiren fokus on dokumentin päällä.
 
-**Palaa** kokoelman test näkymään (esim. klikkaamalla sanaa _test_ navigaatiopalkista).
+**Palaa** kokoelman _test_ näkymään (esim. klikkaamalla sanaa _test_ navigaatiopalkista).
 
-**Lisää** noin 5 opintosuorituksia kuvaavaa dokumenttejä osa artolle ja osa jollekin muulle henkilölle. Tee osa opintosuorituksista muillekin kursseille kuin ohtu.
+**Lisää** noin 5 opintosuoritusta kuvaavaa dokumenttia, osa Artolle ja osa jollekin muulle henkilölle. Tee osa opintosuorituksista muillekin kursseille kuin ohtu.
 
 Kokoelman näkymän yläosassa, heti kokoelman nimen oikealla puolella on tekstikenttä, johon on mahdollista kirjoittaa Mongo-kyselyjä:
 
 ![](https://github.com/mluukkai/OTM2015/blob/master/kuvat/mongo1.png)
 
-**Tee seuraava kysely** ja katso mitä dokumentteja se palauttaa
+**Tee seuraava kysely** ja katso mitä dokumentteja se palauttaa (kysely suoritetaan kun painat enter tekstikentässä)
 
 ```javascript
 { opiskelija:"Arto" }
 ```
-
-Huom. kysely suoritetaan kun painat enteriä tekstikentässä.
 
 **Tee kysely**, joka palauttaa kaikki kurssin _ohpe_ suoritukset.
 
@@ -65,7 +63,7 @@ public class Main {
 
 Mielenkiintoisempia ovat luokat <code>Ilmo</code>, <code>Opiskelija</code> ja <code>Ilmoittautuminen</code>.
 
-Luokka opiskelija on määritelty mongoon talletettavaksi luokaksi. Opiskelijan tallentamt dokumentit sisällyttävät itseensä listan ilmoittautumisia:
+Luokka <code>Opiskelija</code> on määritelty mongoon talletettavaksi luokaksi. Opiskelijan tallentamat dokumentit _sisällyttävät_ itseensä listan ilmoittautumisia:
 
 ```java
 @Entity
@@ -80,8 +78,7 @@ public class Opiskelija {
 }
 ```
 
-Ilmoittautuminen on suoraviivainen. Huomaa, että luokkaa ei ole merkitty tietokantaan talletettavaksi:
-
+Ilmoittautuminen on suoraviivainen. Huomaa, että luokkaa _ei ole merkitty_ tietokantaan talletettavaksi:
 
 ```java
 public class Ilmoittautuminen {
@@ -89,7 +86,7 @@ public class Ilmoittautuminen {
     private int ryhma;
 ```
 
-Luokka ilmoittautuminen näyttää seuraavalta:
+Sovelluslogiikasta vastaava luokka <code>Ilmo</code> näyttää seuraavalta:
 
 ```java
 public class Ilmo {
@@ -113,13 +110,15 @@ public class Ilmo {
     }
 ```
 
-Konstruktori luo <code>Datastorage</code> tyyppisen olion <code>store</code>, jonka avulla tietokantaoperaatiot suoritetaan. 
+Konstruktori luo <code>Datastorage</code>-tyyppisen olion <code>store</code>, jonka avulla suoritetaan kaikki tietokantaoperaatiot. 
 
 **Huomaa**, että joudut määrittelemään koodiin oman tietokantasi nimen (joka siis on muotoa otm<numero>).
 
-Laajenna ohjelmaa siten, että metodissa _suorita_ luotu olio **talletetan kantaan**. Tarkista selaimen avulla, että olio menee kantaan.
+Laajenna ohjelmaa siten, että metodissa _suorita_ luotu olio **talletetan kantaan**. Tarkista selaimen (eli Genghisin tietokantanäkymän) avulla, että olio tallentuu kantaan.
 
-Kun olet varmistunut että olio tallettui kantaan, vaihda luotavan olion tietoja (nimi ja ilmottautumiset), suorita ohjelma ja varmista selaimen avulla, että tallennus onnistui.
+Muista, että voit poistaa dokumentteja tai kokonaisia kokoelmia kannasta jos luot kantaan vahingossa vääränlaisia dokumentteja.
+
+Kun olet varmistunut, että olio tallentui kantaan, vaihda luotavan olion tietoja (opiskelijan nimi ja kurssit sekä ryhmät joille ilmoittaudutaan), suorita ohjelma ja varmista selaimen avulla, että tallennus onnistui.
 
 **Poista tai kommentoi** oliot tallettava koodi.
 
