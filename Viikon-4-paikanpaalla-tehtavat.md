@@ -180,6 +180,8 @@ Tee lopuksi koodi, joka **poistaa** Petriltä kurssin _tikape_ ilmottautumisen.
 
 Lisää tietokantaan opiskelijoita suorittamalla luokassa Ilmo valmiina oleva metodi <code>alustaKanta</code>.
 
+Kokeile metodin suorituksen jälkeen miltä kaikkien opiskelijoiden tulostus näyttää.
+
 Tee metodiin _suorita_ koodi, joka **tulostaa ne opiskelijat, jotka ovat ilmoittautuneet käyttäjän syöttämälle kurssille**.
 
 Tee metodiin _suorita_ koodi, joka **tulostaa ne TKTL:n opiskelijat, jotka ovat ilmoittautuneet kurssille _otm_**.
