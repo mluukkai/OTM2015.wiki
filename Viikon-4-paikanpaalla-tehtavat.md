@@ -144,13 +144,13 @@ Tee koodiisi if-rakenne ja laita edellisen kohdan koodi sellaiseen if:in haaraan
           // edellisen kohdan koodi
         } else if (valinta==2)   
           String kuka = lukija.nextLine()
-          Opiskelija opiskelija = kysely joka hakee opiskelijan jolla käyttäjän syöttämä nimi
+          Opiskelija opiskelija = kysely joka hakee opiskelijan, jolla käyttäjän syöttämä nimi
           System.out.println(opiskelija);
         }
     }
 ```
 
-Tee if:iin kolmas haara joka **tulostaa ne opiskelijat, joiden pääaine on  käyttäjän syöttämä**:
+Tee if:iin kolmas haara joka **tulostaa ne opiskelijat, joiden pääaine on käyttäjän syöttämä**:
 
 ```java
     public void suorita() {
