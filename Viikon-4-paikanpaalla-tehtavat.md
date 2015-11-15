@@ -180,14 +180,10 @@ Lisää tietokantaan opiskelijoita suorittamalla luokassa Ilmo valmiina oleva me
 
 Kokeile metodin suorituksen jälkeen miltä kaikkien opiskelijoiden tulostus näyttää.
 
-Toteuta seuraavat toiminnalisuudet metodiin _suorita_, kaikki omiksi if-haaroiksi.
-
-**Tulosta ne opiskelijat, jotka ovat ilmoittautuneet käyttäjän syötteenä antamalle kurssille**.
-
-**Tulosta ne TKTL:n opiskelijat, jotka ovat ilmoittautuneet kurssille _otm_**.
-
-**Tulostaa ne jonkun muun kuin TKTL:n opiskelijat, jotka ovat ilmoittautuneet yhdelle tai useammalle kursseista _otm_, _ohja_, _jtkt_**.
-
+Toteuta metodiin _suorita_ omiksi if-haaroiksi toiminnallisuudet, jotka **tulostavat seuraavien kyselyjen paluttavien opiskelijoiden nimet**:
+* opiskelijat, jotka ovat ilmoittautuneet käyttäjän syötteenä antamalle kurssille
+* TKTL:n opiskelijat, jotka ovat ilmoittautuneet kurssille _otm_
+* jonkun muun kuin TKTL:n opiskelijat, jotka ovat ilmoittautuneet yhdelle tai useammalle kursseista _otm_, _ohja_, _jtkt_
 
 
 ## 6. Osakunta
