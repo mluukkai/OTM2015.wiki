@@ -50,7 +50,7 @@ Huom. kysely suoritetaan kun painat enteriä tekstikentässä.
 
 ## 2. Mongo ja Java: oliot kantaan
 
-Hae koneellesi osoitteesta [http://](http://) löytyvä NetBeans-projekti. Projektissa on valmiina muutama luokka. Ohjelman sovelluslogiikka on kirjoitettu luokan <code>Ilmo</code> sisälle. Pääohjelma <code>Main</main> ainoastaan luo sovelluslogiikaolion ja aloittaa sen suorituksen:
+Hae koneellesi osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/koodi/Ilmo](https://github.com/mluukkai/OTM2015/tree/master/koodi/Ilmo) löytyvä NetBeans-projekti (korvautuu ennen keskiviikkoa linkillä zippiin). Projektissa on valmiina muutama luokka. Ohjelman sovelluslogiikka on kirjoitettu luokan <code>Ilmo</code> sisälle. Pääohjelma <code>Main</main> ainoastaan luo sovelluslogiikaolion ja aloittaa sen suorituksen:
 
 ```java
 public class Main {
