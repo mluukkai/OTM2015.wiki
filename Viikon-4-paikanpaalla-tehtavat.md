@@ -186,7 +186,7 @@ Toteuta seuraavat toiminnalisuudet metodiin _suorita_, kaikki omiksi if-haaroiks
 
 **Tulosta ne TKTL:n opiskelijat, jotka ovat ilmoittautuneet kurssille _otm_**.
 
-**Tulostaa ne TKTL:n opiskelijat, jotka ovat ilmoittautuneet kurssille _otm_ tai kurssille _ohja_**.
+**Tulostaa ne TKTL:n opiskelijat, jotka ovat ilmoittautuneet yhdelle tai useammalle kurssista _otm_, _ohja_, _jtkt_**.
 
 
 
