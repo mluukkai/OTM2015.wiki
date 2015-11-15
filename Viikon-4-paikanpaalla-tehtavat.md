@@ -144,7 +144,7 @@ Kommentoi äskeinen koodi ja tee metodista sellainen, että se **tulostaa käytt
         int valinta = 2;
         if (valinta==1) {
           // edellisen kohdan koodi
-        } else {  
+        } else if (valinta==2)   
           String kuka = lukija.nextLine()
           Opiskelija opiskelija = kysely joka hakee opiskelijan jolla käyttäjän syöttämä nimi
           System.out.println(opiskelija);
@@ -161,7 +161,7 @@ Tee if:iin kolmas haara joka **tulostaa ne opiskelijat, joiden pääaine on  kä
           // ensimmäisen kohdan koodi
         } else if (valinta==2) { 
           // edellisen kohdan koodi
-        } else {
+        } else else if (valinta==3) {
           String paaAine = lukija.nextLine();
           // kysely joka hakee ne opiskelijat joiden pääaine on käyttäjän syöttämä
         }
