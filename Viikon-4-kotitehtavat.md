@@ -1,5 +1,7 @@
 Tehtävä 1 liittyvät luokkakaavioihin. Tehtävät 3 ja 5 liittyvät sekvenssikaavioihin, eli luennon 3 kalvoihin 36-56 ja luennon 4 kalvoihin 15-24. Tehtävä 4 liittyy käsiteanalyysiin eli luennon 3 kalvoihin 12-35. 
 
+**HUOM** paikanpäällä tehtävien tehtävien takia on tärkeää että luet [viikon 4 kalvoista](https://github.com/mluukkai/OTM2015/blob/master/luennot/luento4.pdf) sivut 26-50 ja 55-60 ennen kun tulet laskareihin!
+
 ## 1
 
 Takaisinmallinna seuraava koodi luokkakaaviona:
