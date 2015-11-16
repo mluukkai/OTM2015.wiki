@@ -31,7 +31,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
   * [paikanpäällä tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-3-paikanpaalla-tehtavat)
 
 * mallivastauksia
-  * etukäteen tehtävät [1-5](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli3.pdf)m [6](https://github.com/mluukkai/OTM2015/wiki/malli-3-6)
+  * etukäteen tehtävät [1-5](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli3.pdf), [6](https://github.com/mluukkai/OTM2015/wiki/malli-3-6)
   * [paikanpäällä tehty](http://www.cs.helsinki.fi/u/mluukkai/otm2015/biershop-luokka.pdf)
 
 ## viikko 4
