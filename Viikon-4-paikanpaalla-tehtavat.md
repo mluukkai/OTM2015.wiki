@@ -188,8 +188,12 @@ Toteuta metodiin _suorita_ omiksi if-haaroiksi toiminnallisuudet, jotka **tulost
 
 ## 6. Osakunta
 
-Projetkissa on valmiina myös luokka <code>Osakunta</code>. Muuta luokka sellaiseksi, että sen oliota voidaan tallettaa kantaan. Osakunnan jäsenenä olevat opiskelijat tulee tallettaa viitteinä osakunnan tallentavaan dokumenttiin.
+Projetkissa on valmiina myös luokka <code>Osakunta</code>. 
 
-Tee koodi, joka luo _Savolaisen osakunnan_ ja _Hämäläis osakunnan_ (tarkista niiden perustamisvuosi wikipediasta) ja lisää kannassa olevat opiskelijat satunnaisesti toisen osakunnan jäseniksi. 
+* Muuta luokka sellaiseksi, että sen oliota voidaan tallettaa kantaan. Osakunnan jäsenenä olevat opiskelijat tulee tallettaa viitteinä osakunnan tallentavaan dokumenttiin. 
 
-Lopuksi koodi tulostaa osakunnat sekä niiden jäsenien nimet.
+* Tee koodi, joka luo _Savolaisen osakunnan_ ja _Hämäläisosakunnan_ (tarkista niiden perustamisvuosi wikipediasta) ja lisää kannassa olevat opiskelijat satunnaisesti toisen osakunnan jäseniksi. 
+
+* Tee vielä lopuksi koodi, joka tulostaa osakunnat sekä niiden jäsenien nimet.
+
+Huomaa, että [osakunnat](http://osakunta.fi/osakunnat) ovat siinä mielessä poikkeavia opiskelijajärjestöjä, että opiskelija voi olla ainoastaan yhden osakunnan jäsenenä. Osakuntien ja opiskelijoiden välillä on siis yhden suhde moneen -yhteys.
