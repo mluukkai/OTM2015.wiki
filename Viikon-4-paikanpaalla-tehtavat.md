@@ -196,4 +196,4 @@ Projetkissa on valmiina myös luokka <code>Osakunta</code>.
 
 * Tee vielä lopuksi koodi, joka tulostaa osakunnat sekä niiden jäsenien nimet.
 
-Huomaa, että [osakunnat](http://osakunta.fi/osakunnat) ovat siinä mielessä poikkeavia opiskelijajärjestöjä, että opiskelija voi olla ainoastaan yhden osakunnan jäsenenä. Osakuntien ja opiskelijoiden välillä on siis yhden suhde moneen -yhteys.
+Huomaa, että [osakunnat](http://osakunta.fi/osakunnat) ovat siinä mielessä poikkeavia opiskelijajärjestöjä, että opiskelija voi olla ainoastaan yhden osakunnan jäsenenä. Osakuntien ja opiskelijoiden välillä on siis _yhden suhde moneen_ -yhteys.
