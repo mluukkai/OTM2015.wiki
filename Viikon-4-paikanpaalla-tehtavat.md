@@ -1,4 +1,4 @@
-Olemme harjoitelleet kurssilla parin viikon ajan sovellusalueen käsitteistöä ja käsitteiden suhteita kuvaavan _määrittelyvaiheen luokkakaavion_ tekemistä. Määrittelyvaiheen luokkakaavio toimii inspiraationa ohjelmiston suunnittelulle, ja osa määrittelyvaiheen aikana identifioiduista luokista, esim. olutkaupan luokat Asiakas, Ostoskori, Ostos ja Tuote tulevat todennäköisesti löytymään myös ohjelmakoodista. Osa luokista on luonteeltaan sellasia, että niiden olioiden tiedot on talletettava pysyvästi esim. tietokantaan. Olutkaupassa tälläisiä olisivat ainakin Asiakas- ja Tuote-oliot.
+Olemme harjoitelleet kurssilla parin viikon ajan sovellusalueen käsitteistöä ja käsitteiden suhteita kuvaavan _määrittelyvaiheen luokkakaavion_ tekemistä. Määrittelyvaiheen luokkakaavio toimii inspiraationa ohjelmiston suunnittelulle, ja osa määrittelyvaiheen aikana identifioiduista luokista, esim. olutkaupan luokat Asiakas, Ostoskori, Ostos ja Tuote tulevat todennäköisesti löytymään myös ohjelmakoodista. Osa luokista on luonteeltaan sellaisia, että niiden olioiden tiedot on talletettava pysyvästi esim. tietokantaan. Olutkaupassa tälläisiä olisivat ainakin asiakas- ja tuote- oliot.
 
 Tutustumme tänään [MongoDB:hen](https://www.mongodb.org/) ja erityisesti Java-olioiden tallentamiseen Mongoon [Morphia](http://mongodb.github.io/morphia/)-kirjaston avulla.
 
@@ -124,7 +124,7 @@ Konstruktori luo <code>Datastorage</code>-tyyppisen olion <code>store</code>, jo
 
 **Huomaa**, että joudut määrittelemään koodiin oman tietokantasi nimen (joka siis on muotoa otm<numero>).
 
-Laajenna ohjelmaa siten, että metodissa _suorita_ luotu olio **talletetan kantaan**. Tarkista selaimen (eli Genghisin tietokantanäkymän) avulla, että olio tallentuu kantaan.
+Laajenna ohjelmaa siten, että metodissa _suorita_ luotu olio **talletetaan kantaan**. Tarkista selaimen (eli Genghisin tietokantanäkymän) avulla, että olio tallentuu kantaan.
 
 Muista, että voit poistaa dokumentteja tai kokonaisia kokoelmia kannasta jos luot kantaan vahingossa vääränlaisia dokumentteja.
 
@@ -198,11 +198,11 @@ Toteuta metodiin _suorita_ omiksi if-haaroiksi toiminnallisuudet, jotka **tulost
 
 ## 6. Osakunta
 
-Projetkissa on valmiina myös luokka <code>Osakunta</code>. 
+Projektissa on valmiina myös luokka <code>Osakunta</code>. 
 
 * Muuta luokka sellaiseksi, että sen oliota voidaan tallettaa kantaan. Osakunnan jäsenenä olevat opiskelijat tulee tallettaa viitteinä osakunnan tallentavaan dokumenttiin. 
 
-* Tee koodi, joka luo _Savolaisen osakunnan_ ja _Hämäläisosakunnan_ (tarkista niiden perustamisvuosi wikipediasta) ja lisää kannassa olevat opiskelijat satunnaisesti toisen osakunnan jäseniksi. 
+* Tee koodi, joka luo _Savolaisen osakunnan_ ja _Hämäläisosakunnan_ (tarkista niiden perustamisvuosi Wikipediasta) ja lisää kannassa olevat opiskelijat satunnaisesti toisen osakunnan jäseniksi. 
 
 * Tee vielä lopuksi koodi, joka tulostaa osakunnat sekä niiden jäsenien nimet.
 
