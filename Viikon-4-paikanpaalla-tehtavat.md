@@ -58,7 +58,7 @@ Vaikka siirrymme nyt käsittelemään tietokantaa Java-koodista käsin, pidä ku
 
 ## 2. Mongo ja Java: oliot kantaan
 
-Hae koneellesi osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/koodi/](https://github.com/mluukkai/OTM2015/tree/master/koodi/) löytyvä tiedosto _Ilmo.zip_ ja pura se koneellesi. Zip-pakkauksesta purkautuu NetBeans-projekti.
+Hae koneellesi osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/koodi/](https://github.com/mluukkai/OTM2015/tree/master/koodi/) löytyvä tiedosto [Ilmo.zip](https://github.com/mluukkai/OTM2015/raw/master/koodi/Ilmo.zip) ja pura se koneellesi. Zip-pakkauksesta purkautuu NetBeans-projekti.
 
 Projektissa on valmiina muutama luokka. Ohjelman sovelluslogiikka on kirjoitettu luokan <code>Ilmo</code> sisälle. Pääohjelma <code>Main</main> ainoastaan luo sovelluslogiikaolion ja aloittaa sen suorituksen:
 
