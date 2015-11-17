@@ -6,47 +6,49 @@ Tehtävät petustuvat [viikon 4 kalvojen](https://github.com/mluukkai/OTM2015/bl
 
 ## 1. Mongo käyttöön
 
-Kurssilla on käytössä IP-osoitteessa 80.69.172.211 oleva MongoDB-tietokanta ja käytämme tehtävässä kantaa "suoraan" [Genghis](http://genghisapp.com/)-nimisen hyvin yksinkertaisen hallintatyökalun avulla. 
+Kurssia varten on osoitteeseen http://ohtu.jamo.fi asennettu MongoDB. Voisimme ottaa tietokantaan yhteyttä Mongo-konsolilla. Tietokannan käyttö konsolin kautta on kuitenkin hieman työlästä, joten muodostamme yhteyden grafisen administraatiotyökalun [mViewerin](https://github.com/Imaginea/mViewer)  avulla.
 
-Mene sivulle [https://mongobrowser.herokuapp.com/](https://mongobrowser.herokuapp.com/) ja **luo itsellesi tietokanta** kurssilla käytössä olevaan MongoDB:hen.
+Lataa mViewer.zip osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/misc](https://github.com/mluukkai/OTM2015/tree/master/misc). Pura pakkaus ja käynnistä sovellus antamalla terminaalista, mViewerin sisältämässä komento _./start_mViewer.sh_ 
 
-Ilmoituksen "Database was successfully created" saatuasi klikkaa "to database browser". 
+mViewer on selaimen kautta käytettävä sovellus. Pääset sovellukseen menemällä osoitteeseen _http://localhost:8080_
 
-Avautuva Genghis-työkalun tarjoama näkymä kertoo, että tietokannassasi on tällä hetkellä yksi kokoelma _test_, joka ei sisällä yhtään dokumenttia:
+Määrittele kohtaan _host_ osoitteeksi _ohtu.jamo.fi_ ja klikkaa _go_
+
+Luo itsellesi tietokanta klikkaamalla _new_. Keksi tietokannalle joku uniikki nimi, esim. _otm_12345678_ missä 12345678 on opiskelijanumerosi.
+
+Luo tietokantaasi uusi _kokoelma_:
 
 ![](https://github.com/mluukkai/OTM2015/blob/master/kuvat/mongo1.png)
 
-Mene kokoelmaan test ja **luo dokumentti**: 
+anna kokoelmalle nimeksi esim. _test_
+
+Lisää kokoelmaan (jonka pitäisi näkyä kohdassa _collections_) dokumentti
 
 ```javascript
 {
-  opiskelija: "Arto",
-  kurssi: "ohpe",
-  arvosana: 4
+  "opiskelija": "Arto",
+  "kurssi": "ohpe",
+  "arvosana": 4
 }
 ```
 
-**Muuta dokumenttia** siten, että arvosanaksi tulee 5. Muutos onnistuu kun painat nappia "edit", joka ilmestyy dokumentin oikeaan laitaan silloin kun hiiren fokus on dokumentin päällä.
+Muuta dokumenttia siten, että arvosanaksi tulee 5. 
 
-**Palaa** kokoelman _test_ näkymään (esim. klikkaamalla sanaa _test_ navigaatiopalkista).
+Lisää noin 5 opintosuoritusta kuvaavaa dokumenttia, osa Artolle ja osa jollekin muulle henkilölle. Tee osa opintosuorituksista muillekin kursseille kuin ohtu.
 
-**Lisää** noin 5 opintosuoritusta kuvaavaa dokumenttia, osa Artolle ja osa jollekin muulle henkilölle. Tee osa opintosuorituksista muillekin kursseille kuin ohtu.
-
-Kokoelman näkymän yläosassa, heti kokoelman nimen oikealla puolella on tekstikenttä, johon on mahdollista kirjoittaa Mongo-kyselyjä:
-
-![](https://github.com/mluukkai/OTM2015/blob/master/kuvat/mongo1.png)
-
-**Tee seuraava kysely** ja katso mitä dokumentteja se palauttaa (kysely suoritetaan kun painat enter tekstikentässä)
+Tee seuraava kysely ja katso mitä dokumentteja se palauttaa (kysely kirjoitetaan kohtaan _query executor_):
 
 ```javascript
-{ opiskelija:"Arto" }
+{ 
+  "opiskelija": "Arto" 
+}
 ```
 
-**Tee kysely**, joka palauttaa kaikki kurssin _ohpe_ suoritukset.
+Tee kysely, joka palauttaa kaikki kurssin _ohpe_ suoritukset.
 
-**Poista** muutama dokumentti kokoelmasta.
+Poista muutama dokumentti kokoelmasta.
 
-**Poista** koko kokoelma.
+Poista koko kokoelma.
 
 ## 2. Mongo ja Java: oliot kantaan
 
