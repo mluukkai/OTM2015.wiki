@@ -235,13 +235,23 @@ public class Lukijalaite {
     }     
 }
 
-public class HKLLaitehallinto { 
-        ArrayList<Lataajalaite> lataajat = new ArrayList();
-        ArrayList<Lukijalaite> lukijat = new ArrayList();
+public class HKLLaitehallinto {
 
-        lisaaLataaja(Lataajalaite lataaja){ lataajat.add(lataaja); }
+    private ArrayList<Lataajalaite> lataajat;
+    private ArrayList<Lukijalaite> lukijat;
 
-        lisaaLukija(Lukijalaite lukija){ lukijat.add(lukija); }
+    public HKLLaitehallinto() {
+        lataajat = new ArrayList<>();
+        lukijat = new ArrayList<>();
+    }
+
+    public void lisaaLataaja(Lataajalaite lataaja) {
+        lataajat.add(lataaja);
+    }
+
+    public void lisaaLukija(Lukijalaite lukija) {
+        lukijat.add(lukija);
+    }
 }
 
 public class Main {
