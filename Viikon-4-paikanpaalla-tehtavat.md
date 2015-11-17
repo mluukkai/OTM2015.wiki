@@ -1,12 +1,16 @@
-# KESKEN! ÄLÄ LUE 
+Olemme harjoitelleet kurssilla parin viikon ajan sovellusalueen käsitteistöä ja käsitteiden suhteita kuvaavan _määrittelyvaiheen luokkakaavion_ tekemistä. Määrittelyvaiheen luokkakaavio toimii inspiraationa ohjelmiston suunnittelulle, ja osa määrittelyvaiheen aikana identifioiduista luokista, esim. olutkaupan luokat Asiakas, Ostoskori, Ostos ja Tuote tulevat todennäköisesti löytymään myös ohjelmakoodista. Osa luokista on luonteeltaan sellasia, että niiden olioiden tiedot on talletettava pysyvästi esim. tietokantaan. Olutkaupassa tälläisiä olisivat ainakin Asiakas- ja Tuote-oliot.
 
-Tutustumme tänään [MongoDB:hen](https://www.mongodb.org/) ja erityisesti Java-olioiden tallettamiseen Mongoon [Morphia](http://mongodb.github.io/morphia/)-kirjaston avulla.
+Tutustumme tänään [MongoDB:hen](https://www.mongodb.org/) ja erityisesti Java-olioiden tallentamiseen Mongoon [Morphia](http://mongodb.github.io/morphia/)-kirjaston avulla.
 
 Tehtävät petustuvat [viikon 4 kalvojen](https://github.com/mluukkai/OTM2015/blob/master/luennot/luento4.pdf) sivuihin 26-50 ja 55-60
 
 ## 1. Mongo käyttöön
 
-Kurssia varten on osoitteeseen http://ohtu.jamo.fi asennettu MongoDB. Voisimme ottaa tietokantaan yhteyttä Mongo-konsolilla. Tietokannan käyttö konsolin kautta on kuitenkin hieman työlästä, joten muodostamme yhteyden grafisen administraatiotyökalun [mViewerin](https://github.com/Imaginea/mViewer)  avulla.
+Kurssia varten on osoitteeseen http://ohtu.jamo.fi asennettu MongoDB. 
+
+Käytämme tehtävästä 2 lähtien Mongoa Java-koodista käsin. Tietokantaa käyttävää sovellusta tehdessä on kuitenkin erittäin tärkeä ottaa yhteyttä tietokantaan suoraan ja tarkkailla, että kehitettävä ohjelma käyttää kantaa suunnittelemallamme tavalla (esim. dokumenttien lisäykset onnistuvat, kyselyt palauttavat oikeat dokumentit...).  
+
+Voisimme ottaa tietokantaan yhteyden Mongo-konsolilla. Tietokannan käyttö konsolin kautta on kuitenkin hieman työlästä, joten muodostamme yhteyden grafisen administraatiotyökalun [mViewerin](https://github.com/Imaginea/mViewer) avulla.
 
 Lataa mViewer.zip osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/misc](https://github.com/mluukkai/OTM2015/tree/master/misc). Pura pakkaus ja käynnistä sovellus antamalla terminaalista, mViewerin sisältämässä komento _./start_mViewer.sh_ 
 
@@ -50,9 +54,13 @@ Poista muutama dokumentti kokoelmasta.
 
 Poista koko kokoelma.
 
+Vaikka siirrymme nyt käsittelemään tietokantaa Java-koodista käsin, pidä kuitenkin web-konsoli koko ajan auki!
+
 ## 2. Mongo ja Java: oliot kantaan
 
-Hae koneellesi osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/koodi/Ilmo](https://github.com/mluukkai/OTM2015/tree/master/koodi/Ilmo) löytyvä NetBeans-projekti (korvautuu ennen keskiviikkoa linkillä zippiin). Projektissa on valmiina muutama luokka. Ohjelman sovelluslogiikka on kirjoitettu luokan <code>Ilmo</code> sisälle. Pääohjelma <code>Main</main> ainoastaan luo sovelluslogiikaolion ja aloittaa sen suorituksen:
+Hae koneellesi osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/koodi/](https://github.com/mluukkai/OTM2015/tree/master/koodi/) löytyvä tiedosto _Ilmo.zip_ ja pura se koneellesi. Zip-pakkauksesta purkautuu NetBeans-projekti.
+
+Projektissa on valmiina muutama luokka. Ohjelman sovelluslogiikka on kirjoitettu luokan <code>Ilmo</code> sisälle. Pääohjelma <code>Main</main> ainoastaan luo sovelluslogiikaolion ja aloittaa sen suorituksen:
 
 ```java
 public class Main {
