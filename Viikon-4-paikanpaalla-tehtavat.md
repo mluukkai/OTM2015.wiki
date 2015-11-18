@@ -124,7 +124,7 @@ Konstruktori luo <code>Datastorage</code>-tyyppisen olion <code>store</code>, jo
 
 **Huomaa**, että joudut määrittelemään koodiin oman tietokantasi nimen (joka siis on muotoa otm<numero>).
 
-Laajenna ohjelmaa siten, että metodissa _suorita_ luotu olio **talletetaan kantaan**. Tarkista selaimen (eli Genghisin tietokantanäkymän) avulla, että olio tallentuu kantaan.
+Laajenna ohjelmaa siten, että metodissa _suorita_ luotu olio **talletetaan kantaan**. Tarkista selaimen (eli mViewerin tietokantanäkymän) avulla, että olio tallentuu kantaan.
 
 Muista, että voit poistaa dokumentteja tai kokonaisia kokoelmia kannasta jos luot kantaan vahingossa vääränlaisia dokumentteja.
 
