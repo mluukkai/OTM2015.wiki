@@ -169,7 +169,7 @@ Tee if:iin kolmas haara joka **tulostaa ne opiskelijat, joiden pääaine on käy
           // ensimmäisen kohdan koodi
         } else if (valinta==2) { 
           // edellisen kohdan koodi
-        } else else if (valinta==3) {
+        } else if (valinta==3) {
           String paaAine = lukija.nextLine();
           // kysely joka hakee ne opiskelijat joiden pääaine on käyttäjän syöttämä
         }
