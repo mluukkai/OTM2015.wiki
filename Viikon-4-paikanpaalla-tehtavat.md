@@ -16,6 +16,8 @@ Lataa mViewer.zip osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/m
 
 mViewer on selaimen kautta käytettävä sovellus. Pääset sovellukseen menemällä osoitteeseen _http://localhost:8080_
 
+**Huom:** jos mViewer ei jostain syystä toimi koneellasi, voit käyttää hieman vanhanaikaisempaa, mutta kuitenkin riittävän hyvin toimivaa vaihtoehtoa UMongoa, joka löytyy [täältä](http://edgytech.com/umongo/)
+
 Määrittele kohtaan _host_ osoitteeksi _ohtu.jamo.fi_ ja klikkaa _go_
 
 Luo itsellesi tietokanta klikkaamalla _new_. Keksi tietokannalle joku uniikki nimi, esim. _otm_12345678_ missä 12345678 on opiskelijanumerosi.
