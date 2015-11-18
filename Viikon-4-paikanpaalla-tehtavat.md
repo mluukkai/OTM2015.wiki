@@ -17,7 +17,7 @@ Lataa mViewer.zip osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/m
 mViewer on selaimen kautta käytettävä sovellus. Pääset sovellukseen menemällä osoitteeseen _http://localhost:8080_
 
 **Huom:** jos mViewer ei jostain syystä toimi koneellasi, voit käyttää hieman vanhanaikaisempaa, mutta kuitenkin riittävän hyvin toimivaa vaihtoehtoa UMongoa, joka löytyy [täältä](http://edgytech.com/umongo/). Jos käytät UMongoa, huomaa seuraavat:
-* yhteys tietokantaan muodostetaan valitsemalla _file->connect_ ja kynäsymbolia klikkaamalla määrittelemällä palvelimeksi_ ohtu.jamo.io_
+* yhteys tietokantaan muodostetaan valitsemalla _file->connect_ ja kynäsymbolia klikkaamalla määrittelemällä palvelimeksi_ ohtu.jamo.fi_
 * kokoelman sisällön näkee tekemällä kokoelmalle _find_ tyhjällä hakuehdolla
 
 Määrittele kohtaan _host_ osoitteeksi _ohtu.jamo.fi_ ja klikkaa _go_
