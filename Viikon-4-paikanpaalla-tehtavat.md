@@ -2,7 +2,7 @@ Olemme harjoitelleet kurssilla parin viikon ajan sovellusalueen käsitteistöä 
 
 Tutustumme tänään [MongoDB:hen](https://www.mongodb.org/) ja erityisesti Java-olioiden tallentamiseen Mongoon [Morphia](http://mongodb.github.io/morphia/)-kirjaston avulla.
 
-Tehtävät petustuvat [viikon 4 kalvojen](https://github.com/mluukkai/OTM2015/blob/master/luennot/luento4.pdf) sivuihin 26-50 ja 55-60
+Tehtävät perustuvat [viikon 4 kalvojen](https://github.com/mluukkai/OTM2015/blob/master/luennot/luento4.pdf) sivuihin 26-50 ja 55-60
 
 ## 1. Mongo käyttöön
 
