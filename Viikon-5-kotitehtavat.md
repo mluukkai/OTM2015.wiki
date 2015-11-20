@@ -51,7 +51,7 @@ Tässä vaiheessa ei vielä liitetä peliin metodeja.
 
 Ohjelmoinnin jatkokurssin kolmannen viikon päättää tehtävä [numerotiedustelu](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko10/#151numerotiedustelu). Hae koneellesi osoitteesta https://github.com/mluukkai/OTM2015/tree/master/koodi/ löytyvä tiedosto [Numerotiedustelu.zip](https://github.com/mluukkai/OTM2015/raw/master/koodi/Numerotiedustelu.zip) ja pura se koneellesi. Zip-pakkauksesta purkautuu NetBeans-projekti, joka sisältää numerotiedustelun koodirungon.
 
-Täydennä koodi siten, että henkilön numero- ja osoitetiedot talletetaan MongoDB:hen, ja että  ohjelmalla on seuraava toiminnalisuus:
+Täydennä koodi siten, että henkilön numero- ja osoitetiedot talletetaan MongoDB:hen, ja että  ohjelmalla on seuraava toiminnallisuus:
 * puhelinnumeron lisäys henkilölle
 * henkilön puhelinnumeroiden haku
 * numeroa vastaavan henkilön nimen haku
