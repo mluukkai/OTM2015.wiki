@@ -152,7 +152,7 @@ Tee kyselyt, jotka palauttavat myyntitapahtumat
 
 **HUOM:** kyselyt tulee aina määritellä yksittäisinä JSON:eina eli {}-merkein ympäröitynä.
 
-## 7 (tehtävä kesken, valmistuu illan aikana)
+## 7 
 
 Normaalit mongo-kyselyt palauttavat kokoelmasta kaikki ne dokumentit jotka toteuttavat kyselyehdon. Mongon _aggregaattikyselyt_ tarjoavat huomattavasti monipuolisemmantavan tiedon hakuun.
 
@@ -185,6 +185,62 @@ Tee seuraavat aggregaattikyselyt
 * listaa kaikki asiakkaat, joille ei ole toimitettu jo maksettuja ostoksia (listaa siis pelkät asiakkaan tiedot)
 * listaa Arto Vihavaisen ostamat tuotteet ja niiden lukumäärät (älä siis näytä myyntitapahtumista muuta kuin ostokset alidokumentti, älä myöskään näytä dokumenttien _id-kenttiä) 
 * listaa Arto Vihavaisen ostamat tuotteet, mutta ei niiden lukumääriä
+* muuta edellistä listausta _$unwind_-operaation avulla, siten että tuotteet eivät enää ole saman ostoksen alla, ts. tulos näyttää seuraavalta:
+
+```javascript
+[
+  {
+    "ostokset": {
+      "tuote": {
+        "nimi": "karhu",
+        "valmistaja": "Koff",
+        "tuoteryhma": "alkoholijuoma"
+      }
+    }
+  },
+  {
+    "ostokset": {
+      "tuote": {
+        "nimi": "kevytmaito",
+        "valmistaja": "Valio",
+        "tuoteryhma": "elintarvike"
+      }
+    }
+  },
+  {
+    "ostokset": {
+      "tuote": {
+        "nimi": "Introduction to programming",
+        "valmistaja": "Addison Wesley",
+        "tuoteryhma": "kirja"
+      }
+    }
+  },
+  ...
+]
+```
+
+*  Muuta edellisen tulosta _$unwind_-operaation avulla siten, että avaimesta _ostokset_ päästään eroon:
+
+```javascript
+[
+  {
+    "tuote": {
+      "nimi": "karhu",
+      "valmistaja": "Koff",
+      "tuoteryhma": "alkoholijuoma"
+    }
+  },
+  {
+    "tuote": {
+      "nimi": "kevytmaito",
+      "valmistaja": "Valio",
+      "tuoteryhma": "elintarvike"
+    }
+  },
+  ...
+]
+```
 
 **HUOM:** aggregaattikyselyt pitää aina määritellä JSON-taulukkona, eli []-merkein ympäröitynä listana yksittäisiä, pilkuin erotettuja JSON:eita. 
 
