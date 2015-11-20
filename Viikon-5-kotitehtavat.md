@@ -8,7 +8,6 @@ Seuraavassa on lueteltu käsitteitä, jotka ovat jossain suhteessa keskenään. 
 
 * Ruokaileva filosofi käyttää haarukkaa
 * Unixissa tiedosto on joko tavallinen tiedosto tai hakemisto
-* Tiedosto muodostuu tavuista
 * Monikulmion kulmat ovat järjestetty jono pisteitä
 * Opiskelija hallitsee Java-kielen 
 
@@ -79,7 +78,6 @@ Tarkastelun alla on kokoelma, johon on talletettu verkkokaupan myyntitapahtumia.
 ```javascript
 {
     "_id": {"$oid": "564f70662c2066f10b1fd531"},
-    "className": "com.mycompany.ostokset.Myynti",
     "ostokset": [
       {
         "tuote": {
@@ -180,10 +178,10 @@ poistaa jäljelle jääneistä dokumenteista muut avaimet paitsi avaimen _asiaka
 
 Aloita lukemalla
 [https://www.safaribooksonline.com/blog/2013/06/21/aggregation-in-mongodb/](https://www.safaribooksonline.com/blog/2013/06/21/aggregation-in-mongodb/)
+ja 
+[https://docs.mongodb.org/manual/core/aggregation-pipeline/](https://docs.mongodb.org/manual/core/aggregation-pipeline/)
 
-Tehtäviä tehdessäsi myös seuraavista lienee hyötyä
-* [https://docs.mongodb.org/manual/meta/aggregation-quick-reference/](https://docs.mongodb.org/manual/meta/aggregation-quick-reference/)
-* [https://docs.mongodb.org/manual/core/aggregation-pipeline/](https://docs.mongodb.org/manual/core/aggregation-pipeline/)
+Tehtäviä tehdessäsi eri operaatioita tarkemmin selittävä [https://docs.mongodb.org/manual/meta/aggregation-quick-reference/](https://docs.mongodb.org/manual/meta/aggregation-quick-reference/) on hyödyllinen.
 
 **Huomaa, että** aggregaattikyselyt pitää aina määritellä JSON-taulukkona, eli []-merkein ympäröitynä listana yksittäisiä, pilkuin erotettuja JSON:eita. 
 
