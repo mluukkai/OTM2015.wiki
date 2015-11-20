@@ -184,6 +184,8 @@ Tee seuraavat aggregaattikyselyt
 * bb
 * cc
 
-myös seuraavista on hyötyä
+**HUOM:** aggregaattikyselyt pitää aina määritellä JSON-taulukkona, eli []-merkein ympäröitynä 
+
+Myös seuraavista on hyötyä
 * [https://docs.mongodb.org/manual/meta/aggregation-quick-reference/](https://docs.mongodb.org/manual/meta/aggregation-quick-reference/)
 * [https://docs.mongodb.org/manual/core/aggregation-pipeline/](https://docs.mongodb.org/manual/core/aggregation-pipeline/)
