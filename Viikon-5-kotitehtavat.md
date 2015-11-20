@@ -18,7 +18,7 @@ Jatketaan ykköstehtävän tyylisillä nopeilla.
 * Ihmisellä on syntymävuosi
 * Hiiri, näppäimistö ja Näyttö ovat I/O-laitteita (eli tietokoneen syötelaite)
 * Polku yhdistää kaksi kylää
-* Monopolissa on 2-8 Pelaajaa. Pelaaja voi olla yksittäinen henkilö tai joukkue. Joukkue koostuu yksittäisistä henkilöistö
+* Monopolissa on 2-8 Pelaajaa. Pelaaja voi olla yksittäinen henkilö tai joukkue. Joukkue koostuu yksittäisistä henkilöistä
 
 ## 3.
 
