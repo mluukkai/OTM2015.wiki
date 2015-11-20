@@ -150,6 +150,8 @@ Tee kyselyt, jotka palauttavat myyntitapahtumat
 * jotka sisältävät yli 20 kappaletta samaa tuotetta (voit olettaa että samat tuoteet ovat aina saman ostos-alidokumentin sisällä)
 * jotka sisältävät vähintään yhden Koffin valmistaman tuotteen
 
+**HUOM:** kyselyt tulee aina määritellä yksittäisinä JSON:eina eli {}-merkein ympäröitynä.
+
 ## 7 (tehtävä kesken, valmistuu illan aikana)
 
 Normaalit mongo-kyselyt palauttavat kokoelmasta kaikki ne dokumentit jotka toteuttavat kyselyehdon. Mongon _aggregaattikyselyt_ tarjoavat huomattavasti monipuolisemmantavan tiedon hakuun.
@@ -180,11 +182,11 @@ Aloita lukemalla
 [https://www.safaribooksonline.com/blog/2013/06/21/aggregation-in-mongodb/](https://www.safaribooksonline.com/blog/2013/06/21/aggregation-in-mongodb/)
 
 Tee seuraavat aggregaattikyselyt
-* aa
-* bb
-* cc
+* listaa kaikki asiakkaat, joille ei ole toimitettu jo maksettuja ostoksia (listaa siis pelkät asiakkaan tiedot)
+* listaa Arto Vihavaisen ostamat tuotteet ja niiden lukumäärät (älä siis näytä myyntitapahtumista muuta kuin ostokset alidokumentti, älä myöskään näytä dokumenttien _id-kenttiä) 
+* listaa Arto Vihavaisen ostamat tuotteet, mutta ei niiden lukumääriä
 
-**HUOM:** aggregaattikyselyt pitää aina määritellä JSON-taulukkona, eli []-merkein ympäröitynä 
+**HUOM:** aggregaattikyselyt pitää aina määritellä JSON-taulukkona, eli []-merkein ympäröitynä listana yksittäisiä, pilkuin erotettuja JSON:eita. 
 
 Myös seuraavista on hyötyä
 * [https://docs.mongodb.org/manual/meta/aggregation-quick-reference/](https://docs.mongodb.org/manual/meta/aggregation-quick-reference/)
