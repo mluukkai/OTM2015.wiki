@@ -4,7 +4,7 @@ MongoDB:n kyselyihin liittyvissä tehtävissä 6 ja 7 harjoitellaan itsenäistä
 
 ## 1 
 
-Seuraavassa on lueteltu käsitteitä, jotka ovat jossain suhteessa keskenään. Mitä suhdetyyppiä (normaali yhteys, kompositio, perintä, riippuvuus, ...) kussakin tapauksessa kannattaa käyttää (siis jokaiseen palloon oma suhde). Piirrä esim. pieni luokkakaavio jokaisesta tilanteesta.
+Seuraavassa on lueteltu käsitteitä, jotka ovat jossain suhteessa keskenään. Mitä suhdetyyppiä (normaali yhteys, kompositio, perintä, riippuvuus, ...) kussakin tapauksessa kannattaa käyttää (vai onko kyse jostain ihan muusta?). Piirrä esim. pieni luokkakaavio jokaisesta tilanteesta.
 
 * Ruokaileva filosofi käyttää haarukkaa
 * Unixissa tiedosto on joko tavallinen tiedosto tai hakemisto
