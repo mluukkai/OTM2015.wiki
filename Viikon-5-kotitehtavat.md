@@ -145,7 +145,7 @@ Tee kyselyt, jotka palauttavat myyntitapahtumat
 * joihin liittyy vähintään 5 euron alennus
 * jotka sisältävät tuotteita, joiden tuoteryhmä on _alkoholijuoma_
 * jotka sisältävät jotain tuotetta vain yhden kappaleen 
-* jotka sisältävät yli 20 kappaletta samaa tuotetta (voit olettaa että samat tuoteet ovat aina saman ostos-alidokumentin sisällä)
+* jotka sisältävät yli 20 kappaletta samaa tuotetta (voit olettaa että samat tuotteet ovat aina saman ostos-alidokumentin sisällä)
 * jotka sisältävät vähintään yhden Koffin valmistaman tuotteen
 
 **HUOM:** kyselyt tulee aina määritellä yksittäisinä JSON:eina eli {}-merkein ympäröitynä.
