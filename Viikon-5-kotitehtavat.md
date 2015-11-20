@@ -65,7 +65,7 @@ Olioiden kantaan tallettamiseen ja kyselyihin liittyvä koodi kannattaa tehdä l
 
 
 
-Ohjeita Mongon käyttöön [viikon 4 kalvojen](https://github.com/mluukkai/OTM2015/blob/master/luennot/luento4.pdf) sivuilta 26-60 ja [viikon 4 paikanpaalla tehdyistä tehtävistä] (https://github.com/mluukkai/OTM2015/wiki/Viikon-4-paikanpaalla-tehtavat). Luo tehtävää varten palvelimella _ohtu.jamo.fi_ sijaitsevaan mongoon uniikin nimen omaava tietokanta, esim. _lh_12345678_, missä 12345678 on opiskelijanumerosi. Ohjeet tietokannan luomiseen löytyvät viikon 4 paikanpäällä tehdyistä tehtävistä.
+Ohjeita Mongon käyttöön [viikon 4 kalvojen](https://github.com/mluukkai/OTM2015/blob/master/luennot/luento4.pdf) sivuilta 26-60 ja [viikon 4 paikanpäälla tehdyistä tehtävistä] (https://github.com/mluukkai/OTM2015/wiki/Viikon-4-paikanpaalla-tehtavat). Luo tehtävää varten palvelimella _ohtu.jamo.fi_ sijaitsevaan mongoon uniikin nimen omaava tietokanta, esim. _lh_12345678_, missä 12345678 on opiskelijanumerosi. Ohjeet tietokannan luomiseen löytyvät viikon 4 paikanpäällä tehdyistä tehtävistä.
 
 
 ## 6
