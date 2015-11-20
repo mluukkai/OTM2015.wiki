@@ -181,6 +181,12 @@ poistaa jäljelle jääneistä dokumenteista muut avaimet paitsi avaimen _asiaka
 Aloita lukemalla
 [https://www.safaribooksonline.com/blog/2013/06/21/aggregation-in-mongodb/](https://www.safaribooksonline.com/blog/2013/06/21/aggregation-in-mongodb/)
 
+Tehtäviä tehdessäsi myös seuraavista lienee hyötyä
+* [https://docs.mongodb.org/manual/meta/aggregation-quick-reference/](https://docs.mongodb.org/manual/meta/aggregation-quick-reference/)
+* [https://docs.mongodb.org/manual/core/aggregation-pipeline/](https://docs.mongodb.org/manual/core/aggregation-pipeline/)
+
+**Huomaa, että** aggregaattikyselyt pitää aina määritellä JSON-taulukkona, eli []-merkein ympäröitynä listana yksittäisiä, pilkuin erotettuja JSON:eita. 
+
 Tee seuraavat aggregaattikyselyt
 * listaa kaikki asiakkaat, joille ei ole toimitettu jo maksettuja ostoksia (listaa siis pelkät asiakkaan tiedot)
 * listaa Arto Vihavaisen ostamat tuotteet ja niiden lukumäärät (älä siis näytä myyntitapahtumista muuta kuin ostokset alidokumentti, älä myöskään näytä dokumenttien _id-kenttiä) 
@@ -241,9 +247,3 @@ Tee seuraavat aggregaattikyselyt
   ...
 ]
 ```
-
-**HUOM:** aggregaattikyselyt pitää aina määritellä JSON-taulukkona, eli []-merkein ympäröitynä listana yksittäisiä, pilkuin erotettuja JSON:eita. 
-
-Myös seuraavista on hyötyä
-* [https://docs.mongodb.org/manual/meta/aggregation-quick-reference/](https://docs.mongodb.org/manual/meta/aggregation-quick-reference/)
-* [https://docs.mongodb.org/manual/core/aggregation-pipeline/](https://docs.mongodb.org/manual/core/aggregation-pipeline/)
