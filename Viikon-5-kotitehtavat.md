@@ -129,7 +129,7 @@ Tarkastelun alla on kokoelma, johon on talletettu verkkokaupan myyntitapahtumia.
 
 Dokumentti siis sisältää myyntitapahtuman asiakkaan tietojen lisäksi listan tapahtumaan sisältyneistä tuotteista ja niiden kappalemääristä. Dokumenttiin on talletettu myös myyntitapahtuman status (onko maksettu ja toimitettu).
 
-Pääset tekemään kantaan kyselyjä osoitteessa [https://tktlmongo.herokuapp.com/db](https://tktlmongo.herokuapp.com/db) olevan yksinkertaisen sovelluksen avulla. 
+Pääset tekemään kantaan kyselyjä osoitteessa [https://tktlmongo.herokuapp.com/db](https://tktlmongo.herokuapp.com/db) olevan yksinkertaisen sovelluksen avulla. **Huom:** joskus sivun avautumisessa kestää noin 10 sekuntia.
 
 Esim. listan kaikista jo maksetuista myyntitapahtumista saat kirjoittamalla syötekenttään
 ```javascript
