@@ -42,7 +42,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 
 * mallivastauksia
   * etukäteen tehtävät [1-5](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli4.pdf)
-
+  * [paikanpäällä tehty](https://github.com/mluukkai/OTM2015/tree/master/koodi/NumerotiedusteluValmis)
 
 
 ## viikko 5
