@@ -175,14 +175,14 @@ Voisimme esim. saada listan kaikista asiakkaista, joilla on maksamaton ostos tek
  },
  { 
     "$project": { 
-      "asiakas": true
+      "asiakas": 1
     } 
  }
 ]
 ```
 
 Kyselyn ensimmäinen osa ($match) valitsee kokoelmasta maksamattomat myyntitapahtumat. Kyselyn toinen osa ($project).
-poistaa jäljelle jääneistä dokumenteista muut avaimet paitsi avaimen _asiakas_. $projectia voidaan antaa myös muodossa "asiakas": 1
+poistaa jäljelle jääneistä dokumenteista muut avaimet paitsi avaimen _asiakas_.
 
 Aloita lukemalla
 [https://www.safaribooksonline.com/blog/2013/06/21/aggregation-in-mongodb/](https://www.safaribooksonline.com/blog/2013/06/21/aggregation-in-mongodb/)
