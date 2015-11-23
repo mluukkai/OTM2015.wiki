@@ -132,8 +132,6 @@ Olemme tähän asti suorittaneet testit NetBeansilla. Kokeillaan nyt miten testi
 * suorita testit antamalla komento _mvn test_
 
 
-tai vaihtoehtoisesti ollessasi projektihakemistossa antamalla komentoriviltä komento mvn test
-
 *Tee valmiiseen testiluokkaan MaksukorttiTest* testit jotka testaavat ainakin seuraavia asioita:
 * rahan lataaminen kasvattaa saldoa oikein
 * rahan ottaminen toimii:
