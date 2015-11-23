@@ -119,7 +119,7 @@ public class Kassapaate {
 
 ```
 
-Hae [täältä]() zip-pakattu projekti, jossa Lyyrakortti ja Kassapääte ovat valmiina. Pura paketti ja avaa projekti NetBeansilla.
+Hae [täältä](https://github.com/mluukkai/OTM2015/raw/master/koodi/UniCafe.zip) zip-pakattu projekti, jossa Maksukortti ja Kassapääte ovat valmiina. Pura paketti ja avaa projekti NetBeansilla.
 
 Olemme tähän asti suorittaneet testit NetBeansilla. Kokeillaan nyt miten testit voidaan suorittaa _komentoriviltä_.
 * avaa terminaali.
@@ -153,7 +153,7 @@ Kokeile myös miten cobertura suoritetaan antamalla komentoriviltä (projektihak
 
 Tulokset tulevat projektihakemistosi alihakemistoon __target/site/cobertura/index.html__. Avaa tulokset web-selaimella. Firefoxilla tämä tapahtuu komennolla __open file__. Voit myös avata selaimen terminaalissa menemällä ensin projektihakemistoon ja antamalla komento __chromium-browser target/site/cobertura/index.html__ 
 
-**Jos matkakortin koodissa on vielä rivejä tai haarautumia (merkitty punaisella) joille ei ole testiä, kirjoita sopivat testit.**
+**Jos maksukortin koodissa on vielä rivejä tai haarautumia (merkitty punaisella) joille ei ole testiä, kirjoita sopivat testit.**
 
 ## 3 Testien testaaminen
 
@@ -211,7 +211,7 @@ Laajennetaan Unicafen testaus kattamaan myös kassapääte.
 ** kassassa oleva rahamäärä ei muutu kortilla ostettaessa
 * kortille rahaa ladattaessa kortin saldo muuttuu ja kassassa oleva rahamäärä kasvaa ladatulla summalla
 
-Huomaat että kassapääte sisältää melkoisen määrän "copypastea".&nbsp; Nyt kun kassapäätteellä on automaattiset testit on sen rakennetta helppo muokata eli refaktoroida siistimmäksi koko ajan kuitenkin varmistaen että testit menevät läpi. Tulemme tekemään refaktoroinnin seuraavalla viikolla.
+Huomaat että kassapääte sisältää melkoisen määrän "copypastea". Nyt kun kassapäätteellä on automaattiset testit on sen rakennetta helppo muokata eli refaktoroida siistimmäksi koko ajan kuitenkin varmistaen että testit menevät läpi. Tulemme tekemään refaktoroinnin seuraavalla viikolla.
 
 ## 5
 
