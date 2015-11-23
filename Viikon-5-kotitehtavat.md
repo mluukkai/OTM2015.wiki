@@ -158,7 +158,7 @@ Tee kyselyt, jotka palauttavat myyntitapahtumat
 
 **HUOM:** kyselyt tulee aina määritellä yksittäisinä JSON:eina eli {}-merkein ympäröitynä.
 
-Haastava bonustehtävä:
+Haastava bonustehtävä (ei edellytetä laskarirastiin):
 Tee kysely joka palauttavat myyntitapahtumat, jotka sisältävät vähintään yhden _Koffin valmistaman tuotteen alkoholitutteen_
 
 ## 7 
