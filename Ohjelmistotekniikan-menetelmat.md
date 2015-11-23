@@ -16,7 +16,7 @@
 |  3.11.  | Luokka- ja oliokaavio (luokka, olio, yhteys, kooste, kompositio)					 | 21-34 			   |
 |  10.11. | Luokkamallin muodostaminen, Sekvenssi- ja kommunikaatiokaaviot 						 | 36-42, 51-64 	   |
 |  17.11. | Luokkakaavio jatkuu (yhteysluokat), Olioiden tallettaminen tietokantaan | 34-36|
-|  9.12.  | Luokkakaavio jatkuu (yleistyshierarkiat), Oliosuunnittelun peraatteita, Test driven development  | 42-50, 63-72 |
+|  24.11.  | Luokkakaavio jatkuu (yleistyshierarkiat), Oliosuunnittelun peraatteita, Test driven development  | 42-50, 63-72 |
 |  1.12. | Ohjelmiston arkkitehtuuri, pakkauskaavio, Oliosuunnittelu   |	73-99 			   |
 |  8.12.  | Esimerkkejä, kertausta, hieman uutta asiaa oliosuunnittelusta  | |
 
