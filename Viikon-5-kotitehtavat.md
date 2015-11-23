@@ -158,6 +158,9 @@ Tee kyselyt, jotka palauttavat myyntitapahtumat
 
 **HUOM:** kyselyt tulee aina määritellä yksittäisinä JSON:eina eli {}-merkein ympäröitynä.
 
+Haastava bonustehtävä:
+Tee kysely joka palauttavat myyntitapahtumat, jotka sisältävät vähintään yhden _Koffin valmistaman tuotteen alkoholitutteen_
+
 ## 7 
 
 Normaalit mongo-kyselyt palauttavat kokoelmasta kaikki ne dokumentit jotka toteuttavat kyselyehdon. Mongon _aggregaattikyselyt_ tarjoavat huomattavasti monipuolisemmantavan tiedon hakuun.
