@@ -129,13 +129,12 @@ Olemme tähän asti suorittaneet testit NetBeansilla. Kokeillaan nyt miten testi
 ![](https://github.com/mluukkai/OTM2015/blob/master/kuvat/unicafe1.png)
 
 * anna terminaalissa komento _cd /kopioi/tahan/projektin/hakemisto_
-
+* suorita testit antamalla komento _mvn test_
 
 
 tai vaihtoehtoisesti ollessasi projektihakemistossa antamalla komentoriviltä komento mvn test
 
 *Tee valmiiseen testiluokkaan MaksukorttiTest* testit jotka testaavat ainakin seuraavia asioita:
-* luodulla kortilla on konstruktorin parametrina määritelty saldo
 * rahan lataaminen kasvattaa saldoa oikein
 * rahan ottaminen toimii:
   * saldo vähenee oikein jos rahaa on tarpeeksi
@@ -152,13 +151,13 @@ Projektitiedostoon on valmiiksi konfiguroitu käytettäväksi [Cobertura](http:/
 
 Kattavuuden mittaus suoritetaan klikkaamalla NB:stä projektin kohdalla oikeaa nappia ja valitsemalla __custom/cobertura__
 
-tai vaihtoehtoisesti ollessasi projektihakemistossa antamalla komentoriviltä komento <code>mvn cobertura:cobertura</code>
+Kokeile myös miten cobertura suoritetaan antamalla komentoriviltä (projektihakemistossa ollessasi) komento <code>mvn cobertura:cobertura</code>
 
 Tulokset tulevat projektihakemistosi alihakemistoon __target/site/cobertura/index.html__. Avaa tulokset web-selaimella. Firefoxilla tämä tapahtuu komennolla __open file__. Voit myös avata selaimen terminaalissa menemällä ensin projektihakemistoon ja antamalla komento __chromium-browser target/site/cobertura/index.html__ 
 
-**Jos lyyrakortin koodissa on vielä rivejä tai haarautumia (merkitty punaisella) joille ei ole testiä, kirjoita sopivat testit.**
+**Jos matkakortin koodissa on vielä rivejä tai haarautumia (merkitty punaisella) joille ei ole testiä, kirjoita sopivat testit.**
 
-h2. 3 Testien testaaminen
+## 3 Testien testaaminen
 
 Pelkkä koodirivien kattaminen testeillä ei riitä.
 
@@ -196,11 +195,11 @@ Raportista näet mitkä mutantit jäävät henkiin.
 
 **Yritä parantaa testejäsi siten, että lausekattavuus säilyy ja kaikki mutantit kuolevat.**
 
-h2. 4 Kassapäätteen testit
+## 4 Kassapäätteen testit
 
 Laajennetaan Unicafen testaus kattamaan myös kassapääte.
 
-*Tee testiluokka KassapaateTest&nbsp; ja tee testit jotka testaavat ainakin seuraavia asioita:*
+*Tee testiluokka KassapaateTest ja tee testit jotka testaavat ainakin seuraavia asioita:*
 * luodun kassapäätteen rahamäärä ja myytyjen lounaiden määrä on oikea (rahaa 1000, lounaita myyty 0)
 * käteisosto toimii sekä edullisten että maukkaiden lounaiden osalta
 ** jos maksu riittävä: kassassa oleva rahamäärä kasvaa lounaan hinnalla ja vaihtorahan suuruus on oikea
@@ -216,20 +215,6 @@ Laajennetaan Unicafen testaus kattamaan myös kassapääte.
 
 Huomaat että kassapääte sisältää melkoisen määrän "copypastea".&nbsp; Nyt kun kassapäätteellä on automaattiset testit on sen rakennetta helppo muokata eli refaktoroida siistimmäksi koko ajan kuitenkin varmistaen että testit menevät läpi. Tulemme tekemään refaktoroinnin seuraavalla viikolla.
 
-h2. 5
+## 5
 
 Varmista että kassapäätteen teksteillä on 100% lause- ja haarautumakattavuus ja että mutantteja ei jää henkiin. Negatiivisen saldon lataamiseen liittyvää mutanttia on mahdoton tappaa. Tämä johtuu siitä, että nollan lataaminen ei aiheuta saldoon muutosta, joten vaikka ehdon muuttaisi negaatioksi, nollan lataaminen toimii edelleen.
-
-h2. 2 Lyyrakortin refaktorointi
-
-Viime viikon paikanpäällä tehdyssä tehtävässä teimme kattavat yksikkötestit Lyyrakortille ja Kassapäätteelle. Voit ottaa tämän tehtävän pohjaksi joko viimeviikkoisen koodisi tai sen "esimerkkivastauksen":https://github.com/mluukkai/OTM2013/raw/master/koodi/UnicafeDone.zip
-
-Tehtävän yhteydessä oleva Kassapäätteen koodi sisältää paljon copypastea, sekä edullisen että maukkaan lounaan ostosta käteisellä huolehtiva koodihan on oleellisesti sama. Vastaavasti korttioston suhteen.
-
-Refaktoroi koodi siistiksi. Tavoitteena on saada kaikki mahdollinen copypaste pois ja saada koodista näin mahdollisimman helposti ylläpidettävä. Hyvä ylläpidettävyys tarkoittaa sitä, että jos jokun asia muuttuu (esim. ruuan hinta) tai koodista löydetään bugi, tai kassapäätettä halutaan laajentaa uusilla ateriatyypeillä, tulisi muutostarpeen olla mielellään ainioastaan yhdessä kohdassa koodia.
-
-Refaktoroinnissa luokan ulospäinnäkyvän rajapinnan eli julkisten metodien tulisi toimia samaan tapaan kuin ennen refaktorointia, *eli toisinsanoen refaktorointi ei saa rikkoa testejä*.
-
-Kun refaktoroit koodia, pyri etenemään mahdollisimman pienin ja hallituin askelein, pitäen testit läpimenevänä lähes koko ajan. Refaktoroidessasi voit muuttaa vapaasti luokan sisäistä toteutusta (esim. lisätä metodeja, muuttaa oliomuuttujien tyyppejä, ym.) haluamallasi tavalla. 
-
-Vihje: myytyjen edullisten- ja maukkaiden lounaiden määrää ei kannata pitää yksittäisissä muuttujissa, vaan esim. HashMapissa. Myös eri tyyppisten lounaiden hinnan tallentaminen kannattaa hoitaa HashMapin avulla.
