@@ -18,7 +18,7 @@
 |  17.11. | Luokkakaavio jatkuu (yhteysluokat), Olioiden tallettaminen tietokantaan | 34-36|
 |  24.11.  | Luokkakaavio jatkuu (yleistyshierarkiat), Oliosuunnittelun peraatteita, Test driven development  | 42-50, 63-72 |
 |  1.12. | Ohjelmiston arkkitehtuuri, pakkauskaavio, Oliosuunnittelu   |	73-99 			   |
-|  8.12.  | Esimerkkejä, kertausta, hieman uutta asiaa oliosuunnittelusta  | |
+|  8.12.  | Järjestelmätestaus, kertausta, hieman uutta asiaa oliosuunnittelusta  | |
 
 ## Laskarit
 
