@@ -1,17 +1,18 @@
-## 1 Lyyrakortti ja kassapääte: testit kortille
+## 1 Maksukortti ja kassapääte: testit kortille
 
-Ohjelmoinnin perusteiden viikolla "5 tehtävissä 86":https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohpe/viikko5/#86lyyra-kortti_ja_kassapaate  toteutettiin "tyhmä" Lyyrakortti ja Kassapääte. 
+Ohjelmoinnin perusteiden viikolla [5 tehtävissä 97](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko5/#97maksukortti_ja_kassapaate)
+ toteutettiin "tyhmä" Maksukortti ja Kassapääte. 
 
 Rahan käsittely double-tyyppisenä on hiukan ongelmallista. Seuraavassa rahaa käsitellän kokonaislukuna ja kaikki rahamäärät talletetaan eurojen sijasta sentteinä.
 
 Ohjelmointiuransa aloittelevan tuttavasi vastaus seuraavassa:
 
 ``` java
-public class LyyraKortti {
+public class Maksukortti {
  
     private int saldo;
  
-    public LyyraKortti(int saldo) {
+    public Maksukortti(int saldo) {
         this.saldo = saldo;
     }
  
@@ -40,7 +41,7 @@ public class LyyraKortti {
 }
 ```
 
-Kassapäätteelle on lisätty metodit jotka mahdollistavat myytyjen lounaiden määrän ja kassassa olevan rahamäärän kysymisen, toString()-metodi on poistettu:
+Kassapäätteelle on lisätty metodit, jotka mahdollistavat myytyjen lounaiden määrän ja kassassa olevan rahamäärän kysymisen, toString()-metodi on poistettu:
 
 
 ``` java
@@ -74,7 +75,7 @@ public class Kassapaate {
         }
     }
  
-    public boolean syoEdullisesti(LyyraKortti kortti) {
+    public boolean syoEdullisesti(Maksukortti kortti) {
         if (kortti.saldo() >= 240) {
             kortti.otaRahaa(240);
             this.edulliset++;
@@ -84,7 +85,7 @@ public class Kassapaate {
         }
     }
  
-    public boolean syoMaukkaasti(LyyraKortti kortti) {
+    public boolean syoMaukkaasti(Maksukortti kortti) {
         if (kortti.saldo() >= 400) {
             kortti.otaRahaa(400);
             this.maukkaat++;
@@ -94,7 +95,7 @@ public class Kassapaate {
         }
     }
  
-    public void lataaRahaaKortille(LyyraKortti kortti, int summa) {
+    public void lataaRahaaKortille(Maksukortti kortti, int summa) {
         if (summa >= 0) {
             kortti.lataaRahaa(summa);
             this.kassassaRahaa += summa;
@@ -118,31 +119,36 @@ public class Kassapaate {
 
 ```
 
-Hae "täältä":https://github.com/mluukkai/OTM2013/raw/master/koodi/Unicafe.zip zip-pakattu projekti, jossa Lyyrakortti ja Kassapääte ovat valmiina. Pura paketti ja avaa projekti NetBeansilla. Projekti ei ole samanlainen kuin normaalisti käyttämämme NetBeans-projektit vaan ns. Maven-projekti. Voit toimia kuitenkin täysin samaan tapaan kuin olet aina käyttänyt NetBeansia. Ensimmäisellä suorituskerroilla ohjelman suorituskerroilla ohjelman suorittamiseen menee hieman normaalia kauemmin. 
+Hae [täältä]() zip-pakattu projekti, jossa Lyyrakortti ja Kassapääte ovat valmiina. Pura paketti ja avaa projekti NetBeansilla.
 
-Testien suorittaminen onnistuu valitsemalla Run ja Test project tai painamalla Alt+F6. JUnit-ohjeessa neuvottiin myös miten saat lisättyä oman testiensuoritusnapin. 
+Olemme tähän asti suorittaneet testit NetBeansilla. Kokeillaan nyt miten testit voidaan suorittaa _komentoriviltä_.
+* avaa terminaali.
+* selvitä missä _hakemistossa_ NetBeans-projektisi sijaitsee
+  * tämä onnistuu esim. klikkaamalla NB:stä projektin nimeä oikealla hiiren napilla, ja valitsemalla _properties_ ja _sources_:
 
-tai vaihtoehtoisesti ollessasi projektihakemistossa antamalla komentoriviltä komento <code>mvn test</code>
+![](https://github.com/mluukkai/OTM2015/blob/master/kuvat/unicafe1.png)
 
-Huom: NB:n oikeaan reunaan tulee ilmoitus "unpacking central repository". Klikkaa ilmoitusta ja lopeta toimenpide.
+* anna terminaalissa komento _cd /kopioi/tahan/projektin/hakemisto_
 
-Tehdään JUnit-testit ensin Lyyrakortille.
 
-*Tee valmiiseen testiluokkaan LyyraKorttiTest* testit jotka testaavat ainakin seuraavia asioita:
+
+tai vaihtoehtoisesti ollessasi projektihakemistossa antamalla komentoriviltä komento mvn test
+
+*Tee valmiiseen testiluokkaan MaksukorttiTest* testit jotka testaavat ainakin seuraavia asioita:
 * luodulla kortilla on konstruktorin parametrina määritelty saldo
 * rahan lataaminen kasvattaa saldoa oikein
 * rahan ottaminen toimii:
-** saldo vähenee oikein jos rahaa on tarpeeksi
-** saldo ei muutu jos rahaa ei ole tarpeeksi
-** metodi palauttaa true jos rahat riittivät ja muuten false
+  * saldo vähenee oikein jos rahaa on tarpeeksi
+  * saldo ei muutu jos rahaa ei ole tarpeeksi
+  * metodi palauttaa true jos rahat riittivät ja muuten false
 
-**HUOM:** jos törmäät outoihin ongelmiin koodin tai testien toimivuuden suhteen, paina vasara+harja-symbolia (clean and build)
+
 
 h2. 2 Testauskattavuus
 
 Olemme tyytyväisiä, uskomme että testitapauksia on nyt tarpeeksi. Onko tosiaan näin? Onneksi  on olemassa työkaluja, joilla voidaan tarkastaa testien lause- ja haarautumakattavuun. __Lausekattavuus__ mittaa mitä koodirivejä testien suorittaminen on tutkinut. Täydellinen lausekattavuuskaan ei tietenkään takaa että ohjelma toimii oikein, mutta on parempi kuin ei mitään. __Haarautumakattavuus__ taas mittaa mitä eri suoritushaarjoa koodista on käyty läpi. Suoritushaaroilla tarkoitetaan esim. if-komentijen valintatilanteita. 
 
-Projektitiedostoon on valmiiksi konfiguroitu käytettäväksi "Cobertura":http://cobertura.github.io/cobertura/ joka mittaa sekä lause- että haarautumakattavuuden.
+Projektitiedostoon on valmiiksi konfiguroitu käytettäväksi [Cobertura](http://cobertura.github.io/cobertura/) joka mittaa sekä lause- että haarautumakattavuuden.
 
 Kattavuuden mittaus suoritetaan klikkaamalla NB:stä projektin kohdalla oikeaa nappia ja valitsemalla __custom/cobertura__
 
