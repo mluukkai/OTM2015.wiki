@@ -138,6 +138,12 @@ Esim. listan kaikista jo maksetuista myyntitapahtumista saat kirjoittamalla syö
 }
 ```
 
+**Huomaa**, että toisin kuin Mongon dokumentaation esimerkeissä, on kyselyissä _kaikki avaimet annettava hipsuissa_. Esim. kysely _ikä on suurempi kuin 17_ tehtäisiin seuraavasti:
+
+{
+  "ika": { "$gt" : 17 } 
+}
+
 ja painamalla _query_
 
 Tee kyselyt, jotka palauttavat myyntitapahtumat
