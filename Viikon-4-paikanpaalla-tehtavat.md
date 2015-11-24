@@ -12,7 +12,7 @@ Käytämme tehtävästä 2 lähtien Mongoa Java-koodista käsin. Tietokantaa kä
 
 Voisimme ottaa tietokantaan yhteyden Mongo-konsolilla. Tietokannan käyttö konsolin kautta on kuitenkin hieman työlästä, joten muodostamme yhteyden grafisen administraatiotyökalun [mViewerin](https://github.com/Imaginea/mViewer) avulla.
 
-Lataa mViewer.zip osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/misc](https://github.com/mluukkai/OTM2015/tree/master/misc). Pura pakkaus ja käynnistä sovellus antamalla terminaalista, mViewerin sisältämässä komento _./start_mViewer.sh_ 
+Lataa mViewer.zip osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/misc](https://github.com/mluukkai/OTM2015/tree/master/misc). Pura pakkaus ja käynnistä sovellus antamalla **terminaalista**, mViewerin sisältämässä hakemisto komento _./start_mViewer.sh_ 
 
 mViewer on selaimen kautta käytettävä sovellus. Pääset sovellukseen menemällä osoitteeseen _http://localhost:8080_
 
