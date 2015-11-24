@@ -240,7 +240,7 @@ Tee seuraavat aggregaattikyselyt
 ]
 ```
 
-*  Muuta edellisen tulosta _$unwind_-operaation avulla siten, että avaimesta _ostokset_ päästään eroon:
+*  Muuta edellisen tulosta _$project-operaation avulla siten, että avaimesta _ostokset_ päästään eroon:
 
 ```javascript
 [
