@@ -63,6 +63,8 @@ Ohjelman haluttua toiminnallisuutta on esitelty [tehtävämäärittelyssä](http
 
 Muutama lisäohje:
 * saat mViewerin windowsilla auki tuplaklikkaamalla tiedostoa _start_mViewer_
+* Macissa ja Linuxissa joudut käynnistämään ohjelman antamalla komentoriviltä eli **terminaalista**, mViewerin sisältämässä hakemistossa komento ./start_mViewer.sh
+* mViewer on selaimen kautta käytettävä sovellus. Pääset sovellukseen menemällä osoitteeseen _http://localhost:8080_
 
 Olioiden kantaan tallettamiseen ja kyselyihin liittyvä koodi kannattaa tehdä luokan <code>NumeroJaOsoitePalvelu</code> metodeihin. 
 
