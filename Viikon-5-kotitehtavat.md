@@ -168,7 +168,7 @@ Tee kysely joka palauttavat myyntitapahtumat, jotka sisältävät vähintään y
 
 ## 7 
 
-Normaalit mongo-kyselyt palauttavat kokoelmasta kaikki ne dokumentit jotka toteuttavat kyselyehdon. Mongon _aggregaattikyselyt_ tarjoavat huomattavasti monipuolisemmantavan tiedon hakuun.
+Normaalit mongo-kyselyt palauttavat kokoelmasta kaikki ne dokumentit, jotka toteuttavat kyselyehdon. Mongon _aggregaattikyselyt_ tarjoavat huomattavasti monipuolisemman tavan tiedon hakuun.
 
 Aggregaattikyselyssä määtitellään aina _joukko_ tai oikeastaan _jono_ operaatioita ([aggregation pipeline](https://docs.mongodb.org/v3.0/core/aggregation-pipeline/)), jotka suoritetaan peräkkäin kokoelman datalle. Viimeisen operaation tuloksena oleva data on koko operaation tulos.
 
