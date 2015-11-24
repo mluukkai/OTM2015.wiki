@@ -261,3 +261,5 @@ Tee seuraavat aggregaattikyselyt
   ...
 ]
 ```
+
+Tämä kohta on hieman vaikeampi. Mongon manuaalin kohta [https://docs.mongodb.org/manual/reference/operator/aggregation/project/#add-new-fields-or-reset-existing-fields](https://docs.mongodb.org/manual/reference/operator/aggregation/project/#add-new-fields-or-reset-existing-fields) tarjoaa epäsuoran vihjeen.
