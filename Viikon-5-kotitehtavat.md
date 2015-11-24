@@ -61,6 +61,9 @@ Täydennä koodi siten, että henkilön numero- ja osoitetiedot talletetaan Mong
 
 Ohjelman haluttua toiminnallisuutta on esitelty [tehtävämäärittelyssä](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko10/#151numerotiedustelu). **Huom:** emme nyt toteuta tehtävämäärittelyssä olevaa seitsemättä toimintoa.
 
+Muutama lisäohje:
+* saat mViewerin windowsilla auki tuplaklikkaamalla tiedostoa _start_mViewer_
+
 Olioiden kantaan tallettamiseen ja kyselyihin liittyvä koodi kannattaa tehdä luokan <code>NumeroJaOsoitePalvelu</code> metodeihin. 
 
 
