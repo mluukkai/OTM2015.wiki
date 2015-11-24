@@ -205,7 +205,7 @@ Tee seuraavat aggregaattikyselyt
 * listaa kaikki asiakkaat, joille ei ole toimitettu jo maksettuja ostoksia (listaa siis pelkät asiakkaan tiedot)
 * listaa Arto Vihavaisen ostamat tuotteet ja niiden lukumäärät (älä siis näytä myyntitapahtumista muuta kuin alidokumentti ostokset, älä myöskään näytä dokumenttien _id-kenttiä) 
 * listaa Arto Vihavaisen ostamat tuotteet, mutta ei niiden lukumääriä
-* muuta edellistä listausta _$unwind_-operaation avulla, siten että tuotteet eivät enää ole saman ostoksen alla, ts. tulos näyttää seuraavalta:
+* muuta edellistä listausta _$unwind_-operaation avulla, siten että saman ostoksen alla on enää yksi tuote, ts. tulos näyttää seuraavalta:
 
 ```javascript
 [
