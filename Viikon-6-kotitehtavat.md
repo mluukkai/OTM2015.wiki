@@ -89,6 +89,50 @@ Luentomonisteessa mainituilla www-sivuilla  (esim. [https://sourcemaking.com/ref
 
 Yritä tehdä refaktorointi mahdollisimman pienin, koko ajan ohjelman ehjänä pitävin askelin.
 
+Jos jokin testi hajoaa, ja et heti näe missä vika, lienee helpointa "reprodusoida" rikki mennyt asia mainissa. Esim. jos testi tuntienLisaaminenTyontekijalle hajoaa, katso testin koodia:
+
+```java
+    @Test
+    public void tuntienLisaaminenTyontekijalle(){
+        p.lisaaTyontekija(1,"Arto", "123 456", "mannerheimintie","ar@to.fi","040-12345",10);
+   
+        p.lisaaTunnit(1, 5);
+        assertEquals(0, p.maksuhistoria("csv").size());
+        
+        p.maksaPalkat();
+        assertEquals(1, p.maksuhistoria("csv").size()); 
+        
+        List<String> odotettu = new ArrayList<>();
+        odotettu.add(toCSV("Arto", "123 456", "50"));
+        assertContent(odotettu,p.maksuhistoria("csv"));        
+    }   
+```
+
+ja "kopioi" oleellisilta osin koodi mainiin:
+
+```java
+    public static void main(String[] args) {
+        Palkanlaskenta p = new Palkanlaskenta();
+        p.lisaaTyontekija(1,"Arto", "123 456", "mannerheimintie","ar@to.fi","040-12345",10);
+   
+        p.lisaaTunnit(1, 5);
+
+        // varmista että tulostuu 0
+        System.out.println(p.maksuhistoria("csv").size());
+        
+        p.maksaPalkat();
+
+        List<String> tulos = p.maksuhistoria("csv");
+
+        // varmista että tulostuu 1        
+        System.out.println(tulos);       
+ 
+        // varmista, että lista tulos sisältää merkkijonon "Arto;123 456;50"
+   }
+```
+
+Näin debuggaus muuttunee helpommaksi.
+
 ## 8
 
 **Laajenna** ohjelmaa toteuttamalla metodi <code>uusiTuntipalkka</code> (jonka runko löytyy jo koodista). 
