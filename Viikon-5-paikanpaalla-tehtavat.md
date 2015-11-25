@@ -130,6 +130,7 @@ Olemme tähän asti suorittaneet testit NetBeansilla. Kokeillaan nyt miten testi
 
 * anna terminaalissa komento _cd /kopioi/tahan/projektin/hakemisto_
 * suorita testit antamalla komento _mvn test_
+  * huomaa, että komento _mvn_ tulee antaa aina projektin juurihakemistossa, eli samassa hakemistossa, jossa tiedosto _pom.xml_ sijaitsee
 
 
 *Tee valmiiseen testiluokkaan MaksukorttiTest* testit jotka testaavat ainakin seuraavia asioita:
