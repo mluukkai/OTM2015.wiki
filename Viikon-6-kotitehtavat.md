@@ -43,7 +43,7 @@ Piirrä tilanteesta luokkakaavio. Jos kaavio kasvaa liian isoksi, älä tunge ka
  
 ArrayList ja muut oliosäiliöt liittyvät läheisesti kurssin Tietorakenteet aihepiiriin. Erilaisten "oliosäiliöiden" luokkaperhe on erittäin hyödyllinen. Kuten huomataan, on erilaisia säiliöluokkia todella suuri määrä. Joskus onkin haastavaa löytää parhaiten omiin tarpeisiin soveltuva luokka.
 
-Ohjelmoinnin jatkokurssin [kolmannella viikolla](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko10/)tutustuttiin hieman ArrayListin tapaan toimivaan HashSet-luokkaan. **Miten HashSet sijoittuu Javan luokkahierarkiaan ArrayList:in suhteen? Mikä selittää sen, että HashSet:iä ja ArrayList:iä voi käyttää monin paikoin toistensa tilalla? Mitä eroavaisuuksia löytyy?**
+Ohjelmoinnin jatkokurssin [kolmannella viikolla](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko10/) tutustuttiin hieman ArrayListin tapaan toimivaan HashSet-luokkaan. **Miten HashSet sijoittuu Javan luokkahierarkiaan ArrayList:in suhteen? Mikä selittää sen, että HashSet:iä ja ArrayList:iä voi käyttää monin paikoin toistensa tilalla? Mitä eroavaisuuksia löytyy?**
 
 ## 4
 
