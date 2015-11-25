@@ -89,7 +89,7 @@ Luentomonisteessa mainituilla www-sivuilla  (esim. [https://sourcemaking.com/ref
 
 Yritä tehdä refaktorointi mahdollisimman pienin, koko ajan ohjelman ehjänä pitävin askelin.
 
-Jos jokin testi hajoaa, ja et heti näe missä vika, lienee helpointa "reprodusoida" rikki mennyt asia mainissa. Esim. jos testi tuntienLisaaminenTyontekijalle hajoaa, katso testin koodia:
+Jos jokin testi hajoaa, ja et heti näe missä vika, lienee helpointa "reprodusoida" rikki mennyt asia mainissa. Esim. jos testi <code>tuntienLisaaminenTyontekijalle</code> hajoaa, katso testin koodia:
 
 ```java
     @Test
