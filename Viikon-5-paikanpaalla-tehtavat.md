@@ -198,18 +198,18 @@ Raportista näet mitkä mutantit jäävät henkiin.
 
 Laajennetaan Unicafen testaus kattamaan myös kassapääte.
 
-*Tee testiluokka KassapaateTest ja tee testit jotka testaavat ainakin seuraavia asioita:*
+*Tee testiluokka KassapaateTest (samaan pakkaukseen, missä MaksukortiTest jo on!) ja tee testit jotka testaavat ainakin seuraavia asioita:*
 * luodun kassapäätteen rahamäärä ja myytyjen lounaiden määrä on oikea (rahaa 1000, lounaita myyty 0)
 * käteisosto toimii sekä edullisten että maukkaiden lounaiden osalta
-** jos maksu riittävä: kassassa oleva rahamäärä kasvaa lounaan hinnalla ja vaihtorahan suuruus on oikea
-** jos maksu on riittävä: myytyjen lounaiden määrä kasvaa
-** jos maksu ei ole riittävä: kassassa oleva rahamäärä ei muutu, kaikki rahat palautetaan vaihtorahana ja myytyjen lounaiden määrässä ei muutosta
+  * jos maksu riittävä: kassassa oleva rahamäärä kasvaa lounaan hinnalla ja vaihtorahan suuruus on oikea
+  * jos maksu on riittävä: myytyjen lounaiden määrä kasvaa
+  * jos maksu ei ole riittävä: kassassa oleva rahamäärä ei muutu, kaikki rahat palautetaan vaihtorahana ja myytyjen lounaiden määrässä ei muutosta
 * _seuraavissa testeissä tarvitaan myös Lyyrakorttia jonka oletetaan toimivan oikein_
 * korttiosto toimii sekä edullisten että maukkaiden lounaiden osalta
-** jos kortilla on tarpeeksi rahaa, velotetan summa kortilta ja palautetaan true
-** jos kortilla on tarpeeksi rahaa, myytyjen lounaiden määrä kasvaa
-** jos kortilla ei ole tarpeeksi rahaa, kortin rahamäärä ei muutu, myytyjen lounaiden määrä muuttumaton ja palautetaan false
-** kassassa oleva rahamäärä ei muutu kortilla ostettaessa
+  * jos kortilla on tarpeeksi rahaa, velotetan summa kortilta ja palautetaan true
+  * jos kortilla on tarpeeksi rahaa, myytyjen lounaiden määrä kasvaa
+  * jos kortilla ei ole tarpeeksi rahaa, kortin rahamäärä ei muutu, myytyjen lounaiden määrä muuttumaton ja palautetaan false
+  * kassassa oleva rahamäärä ei muutu kortilla ostettaessa
 * kortille rahaa ladattaessa kortin saldo muuttuu ja kassassa oleva rahamäärä kasvaa ladatulla summalla
 
 Huomaat että kassapääte sisältää melkoisen määrän "copypastea". Nyt kun kassapäätteellä on automaattiset testit on sen rakennetta helppo muokata eli refaktoroida siistimmäksi koko ajan kuitenkin varmistaen että testit menevät läpi. Tulemme tekemään refaktoroinnin seuraavalla viikolla.
