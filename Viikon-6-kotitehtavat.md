@@ -67,7 +67,7 @@ Sovelluksen koodin laatu jättää hieman toivomisen varaa, varsinkin kun tiedet
 
 Uuden palkan asettamiselle on jo tehty testi <code>palkanMuuttuminenHuomioidaanMaksussa</code>, testi on kuitenkin tässä vaiheessa kommentoitu pois. Huomaa, että testin poiskommentoimiseksi riittää testin edessä olevan annotaation _@test_ poiskommentointi.
 
-**Mallinna sovelluksen rakenne luokkakaaviona ja piirrä sekvenssikaavio tilanteesta, missä mainissa oleva koodi suoritetaan.**
+**Mallinna sovelluksen rakenne luokkakaaviona ja piirrä sekvenssikaavio tilanteesta, missä _main_-metodissa oleva koodi suoritetaan.**
 
 **Huom:** sovellus "suorittaa" tilisiirron lähettämällä tilisiirtopyynnön osoitteeseen [https://otmpaymentinterface.herokuapp.com/](https://otmpaymentinterface.herokuapp.com/). Kun suoritat ohjelman ensimmäistä kertaa, tilisiirtopalvelulta kuluu hetki (noin 10 sek) käynnistymiseen. 
 
