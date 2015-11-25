@@ -170,7 +170,7 @@ Erityinen huomio kannattaa kiinnittää ns. raja-arvoihin:
 
 * toimiiko kortilla ostaminen jos rahaa on jäljellä täsmälleen lounaan hinnan verran?
 
-Yksi tapa testien hyvyyden testaamiseen on __mutaatiotestaus__. Testaamme seuraavaksi testiemme hyvyyttä "PIT-työkalun":http://pitest.org/ avulla.
+Yksi tapa testien hyvyyden testaamiseen on __mutaatiotestaus__. Testaamme seuraavaksi testiemme hyvyyttä [PIT-työkalun](http://pitest.org/) avulla.
 
 Seuraavassa PIT:in sivulta otettu selitys joka kertoo mistä mutaatiotestauksessa on kyse:
 
