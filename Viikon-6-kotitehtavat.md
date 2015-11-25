@@ -79,13 +79,13 @@ Luennoilla ja kalvoissa on mainittu 4 oliosuunnittelun periaatetta
 * Favor composition over inheritance
 * Riippuvuuksien minimointi
 
-Luentomonisteessa ja monisteessa mainituilla www-sivuilla  (esim. [https://sourcemaking.com/refactoring/smells](https://sourcemaking.com/refactoring/smells)) on lueteltu joitain koodihajuja (code smell), jotka ovat siis kooditasolla näkyviä merkkejä laiskasta ohjelmointityylistä tai huonosta oliosuunnittelusta. Koodihajut ja oliosuunnittelun periaatteet liittyvät läheisesti toisiinsa. Usein koodihajun taustalla on nimenomaan jonkun olionsuunnittelun periaatteen laiminlyönti.
+Luentomonisteessa ja monisteessa mainituilla www-sivuilla  (esim. [https://sourcemaking.com/refactoring/smells](https://sourcemaking.com/refactoring/smells)) on lueteltu joukko _koodihajuja_ (engl. ode smell), jotka ovat siis kooditasolla näkyviä merkkejä laiskasta ohjelmointityylistä tai huonosta oliosuunnittelusta. Koodihajut ja oliosuunnittelun periaatteet liittyvät läheisesti toisiinsa. Usein koodihajun taustalla on nimenomaan jonkun olionsuunnittelun periaatteen laiminlyönti.
 
-**Listaa kaikki oliosuunnittelun periaatteita riikkovat kohdat aja koodihajut mitä löydät _palkanlaskentaohjelmistosta_.**
+**Listaa kaikki oliosuunnittelun periaatteita riikkovat kohdat ja koodihajut, joita löydät _palkanlaskentaohjelmistosta_.**
 
 ## 7 
 
-**Refaktoroi palkanlaskenta mahdollisimman siistiksi.** Koodin toiminnallisuuden ei tule muuttua, eli pidä huoli siitä että et riko mitään testejä!
+**Refaktoroi palkanlaskenta mahdollisimman siistiksi.** Koodin toiminnallisuuden ei tule muuttua, eli pidä huoli siitä että et riko testejä!
 
 Yritä tehdä refaktorointi mahdollisimman pienin, koko ajan ohjelman ehjänä pitävin askelin.
 
@@ -93,3 +93,5 @@ Yritä tehdä refaktorointi mahdollisimman pienin, koko ajan ohjelman ehjänä p
 
 **Laajenna** ohjelmaa toteuttamalla metodi <code>uusiTuntipalkka</code> (jonka runko löytyy jo koodista). 
 Ota testi <code>palkanMuuttuminenHuomioidaanMaksussa</code> pois kommenteista. Kriteeri laajentumisen onnistumiselle on se, että _kaikki_ testit menevät edelleen läpi.
+
+Koodille tekemäsi refaktoroinnin eräänä onnistumisen kriteerinä voi pitää sitä, kuinka helppo tässä tehtävässä tapahtuva laajennus on.
