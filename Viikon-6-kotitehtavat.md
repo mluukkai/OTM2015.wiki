@@ -1,6 +1,6 @@
 ##  1
 
-Takaisinmallinna luokkakaaviona ohjelmoinnin jatkokurssin neljänen viikon [tehtävänä 156](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko11/#156maatilasimulaattori) Maatilasimulaattori. Ohjelmakoodi [täällä](https://github.com/mluukkai/OTM2015/wiki/Maatilasimulaattori)
+Takaisinmallinna luokkakaaviona ohjelmoinnin jatkokurssin neljänen viikon [tehtävänä 156](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko11/#156maatilasimulaattori) ollut Maatilasimulaattori. Ohjelmakoodi [täällä](https://github.com/mluukkai/OTM2015/wiki/Maatilasimulaattori)
 
 ## 2
 
