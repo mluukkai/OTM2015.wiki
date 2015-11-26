@@ -37,7 +37,7 @@ Etsi [Java-API:sta](http://docs.oracle.com/javase/8/docs/api/) luokka _ArrayList
 
 Tutkitaan ArrayListin ominaisuuksia. Tällä kertaa ei kiinnitetä huomiota ArrayListin metodeihin vaan sen sijaintiin Java-API:n luokkahierarkiassa. Eli mikä on ArrayList:in yläluokka, mitä sisarluokkia (eli yliluokan muita aliluokkia) sillä on, mikä on ArrayListin yliluokan yliluokka, mitä serkkuluokkia ArrayListilla on, jne ...
 
-**Erityisesti on syytä selvittää mitä rajapintoja ArrayList mainitsee toteuttavansa? Mitä toteutettavissa rajapinnoissa luvataan?**
+**Erityisesti on syytä selvittää, mitä rajapintoja ArrayList mainitsee toteuttavansa? Mitä toteutettavissa rajapinnoissa luvataan?**
 
 Piirrä tilanteesta luokkakaavio. Jos kaavio kasvaa liian isoksi, älä tunge kaikkea kuvaan. Metodinimiä ei kannata luokkakaavioon ainakaan montaa merkitä.
  
@@ -49,9 +49,9 @@ Ohjelmoinnin jatkokurssin [kolmannella viikolla](http://www.cs.helsinki.fi/group
 
 Ohjelmoinnin jatkokurssilla myös HashMap:it ovat käyneet tutuksi. Tee sama HashMapien suhteen kuin mitä teit edellisessä tehtävässä ArrayListille, eli 
 
-* mitä mitä HashMap mainitsee toteuttavansa, ja rajapinnoissa luvataan? 
-* mitä luokkia HashMap perii ja mitä ovat sen "sisarluokat"?
-  * erityisen kiinnostava näistä on TreeMap, miten se eroaa HashMap:ista
+* Mitä HashMap mainitsee toteuttavansa, ja rajapinnoissa luvataan? 
+* Mitä luokkia HashMap perii ja mitä ovat sen "sisarluokat"?
+  * Erityisen kiinnostava näistä on TreeMap, miten se eroaa HashMap:ista
 
 Tee myös HashMapin suhteista rajapintoihin ja muihin luokkiin luokkakaavio.
 
@@ -62,8 +62,8 @@ Hae koneellesi osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/kood
 Tutustu sovelluksen toimintaan. Sovelluksella ei ole dokumentaatiota, mutta testit demonstroivat kuinka ohjelmiston tulisi toimia.
 
 Sovelluksen koodin laatu jättää hieman toivomisen varaa, varsinkin kun tiedetään, että sovellusta on laajennettava lähiaikoina. Tiedetään, että sovelluksessa tulee kuukauden kuluttua olla ainakin seuraavat lisäominaisuudet:
-* henkilölle pitää pystyä asettamaan milloin tahaansa uusi palkka
-* ohjelmiston tulee pystyä palauttamaan työntekijöiden ja maksutapahtumien lista myös muissa kuin CSV-formaatissa, esim. XML:nä tai JSON:ina
+* Henkilölle pitää pystyä asettamaan milloin tahaansa uusi palkka
+* Ohjelmiston tulee pystyä palauttamaan työntekijöiden ja maksutapahtumien lista myös muissa kuin CSV-formaatissa, esim. XML:nä tai JSON:ina
 
 Uuden palkan asettamiselle on jo tehty testi <code>palkanMuuttuminenHuomioidaanMaksussa</code>, testi on kuitenkin tässä vaiheessa kommentoitu pois. Huomaa, että testin poiskommentoimiseksi riittää testin edessä olevan annotaation _@test_ poiskommentointi.
 
@@ -81,7 +81,7 @@ Luennoilla ja kalvoissa on mainittu 4 oliosuunnittelun periaatetta
 
 Luentomonisteessa mainituilla www-sivuilla  (esim. [https://sourcemaking.com/refactoring/smells](https://sourcemaking.com/refactoring/smells)) on lueteltu joukko _koodihajuja_ (engl. code smell), jotka ovat siis kooditasolla näkyviä merkkejä laiskasta ohjelmointityylistä tai huonosta oliosuunnittelusta. Koodihajut ja oliosuunnittelun periaatteet liittyvät läheisesti toisiinsa. Usein koodihajun taustalla on nimenomaan jonkun olionsuunnittelun periaatteen laiminlyönti.
 
-**Listaa kaikki oliosuunnittelun periaatteita riikkovat kohdat ja koodihajut, joita löydät _palkanlaskentaohjelmistosta_.**
+**Listaa kaikki oliosuunnittelun periaatteita rikkovat kohdat ja koodihajut, joita löydät _palkanlaskentaohjelmistosta_.**
 
 ## 7 
 
