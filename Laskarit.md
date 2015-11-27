@@ -52,7 +52,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
   * [paikanpäällä tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-5-paikanpaalla-tehtavat)
 
 * mallivastauksia
-  * etukäteen tehtävät [1-4](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli5.pdf), [5-6](https://github.com/mluukkai/OTM2015/wiki/Numerotiedustelu), [6-7](https://github.com/mluukkai/OTM2015/wiki/Mongo)
+  * etukäteen tehtävät [1-3](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli5.pdf), [4-5](https://github.com/mluukkai/OTM2015/wiki/Numerotiedustelu), [6-7](https://github.com/mluukkai/OTM2015/wiki/Mongo)
   * [paikanpäällä tehdyt](https://github.com/mluukkai/OTM2015/wiki/Maksukortti)
 
 ## viikko 6
