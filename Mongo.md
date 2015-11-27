@@ -6,6 +6,7 @@ Dokumentit joihin liittyy vähintään 5 euron alennus
 {
   "alennus": { "$gte" : 5 }
 }
+```
 
 jotka sisältävät tuotteita, joiden tuoteryhmä on alkoholijuoma
 
