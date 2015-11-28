@@ -6,6 +6,7 @@
 
 ## Ajankohtaista
 
+* [laskarirastien tarkastus](https://ilmo.cs.helsinki.fi/tulokset/login)
 * Kurssin IRC-kanava: #otm @ IRCnet
 
 ## Luennot
