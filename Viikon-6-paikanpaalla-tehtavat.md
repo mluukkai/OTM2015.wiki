@@ -2,7 +2,7 @@
 
 Kumpula Biershopin ohjelmointi on käynnissä. Esimies antaa tehtäväksesi ohjelmoida luokan Ostoskori.
 
-Kuten toissaviikon "esimerkkivastauksesta":https://github.com/mluukkai/OTM2013/wiki/olutkaupan-luokkakaavio selviää, Ostoskori ei talleta suoraan luokan Tuote-olioita, ostoskoriin vietyjä ostoksia vastaavat Ostos-luokan oliot:
+Kuten viikon kolme [esimerkkivastauksesta](http://www.cs.helsinki.fi/u/mluukkai/otm2015/biershop-luokka.pdf) selviää, Ostoskori ei talleta suoraan luokan Tuote-olioita, ostoskoriin vietyjä ostoksia vastaavat Ostos-luokan oliot:
 
 !http://www.cs.helsinki.fi/u/mluukkai/otm2012/2.bmp!
 
@@ -137,10 +137,10 @@ public class Ostoskori {
 
 Huom: tämä tehtävä on samantapainen kun OhJan viikon 3 ostoskori. Älä kuitenkaan copypastaa tehtävän koodia, sillä nyt tehtävässä ostoskorissa on pieniä mutta ratkaisevia eroja Ohjan ostoskoriin.
 
-Tee NetBeans-projekti ja kopioi sinne ylläolevat luokat Tuote ja Ostos ja pohja luokalle Ostoskori. Voit myös hakea luokat sisältävän valmiin Maven-muotoisen projektin "täältä":https://github.com/mluukkai/OTM2013/raw/master/koodi/TestDrivenDevelopment.zip 
+Tee NetBeans-projekti ja kopioi sinne ylläolevat luokat Tuote ja Ostos ja pohja luokalle Ostoskori. Voit myös hakea luokat sisältävän valmiin Maven-muotoisen projektin [täältä](https://github.com/mluukkai/OTM2013/raw/master/koodi/TestDrivenDevelopment.zip) 
 
 
-**Tee seuraavat testit ja aina jokaisen testin jälkeen testin läpäisevä koodi** ("JUnit-ohjeita täällä":https://github.com/mluukkai/OTM2013/wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n).
+**Tee seuraavat testit ja aina jokaisen testin jälkeen testin läpäisevä koodi** 
 
 *1. Luodun ostoskorin hinta ja tuotteiden määrä on 0.*
 
