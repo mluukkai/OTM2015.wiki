@@ -165,7 +165,7 @@ huom: joudut siis luomaan testissäsi tuotteen jonka lisäät koriin:
 
 Vaikka metodin lisaaTuote parametrina on Tuote-olio, **ostoskori ei tallenna tuotetta** vaan luomansa Ostos-olion joka "tietää" mistä tuotteesta on kysymys.
 
-!http://www.cs.helsinki.fi/u/mluukkai/otm2012/3.bmp!
+![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/kori2.png)
 
 *3. Yhden tuotteen lisäämisen jälkeen ostoskorin hinta on sama kuin tuotteen hinta.*
 
@@ -213,9 +213,9 @@ Testin on siis tutkittava jälleen korin metodin ostokset palauttamaa listaa:
 
 eli jos korissa on jo ostos "karhu" ja koriin lisätään sama tuote uudelleen, tulee tämän jälkeen korissa olla edelleen vain yksi ostos "karhu", lukumäärän tulee kuitenkin kasvaa kahteen:
 
-![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/3.png)
+![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/kori3.png)
 
-```
+
 *12. Kahden saman tuotteen lisäämisen jälkeen ostoskori sisältää ostoksen jolla sama nimi kuin tuotteella ja lukumäärä 2*
 
 *13. Jos koriin on lisätty tuote ja sama tuote poistetaan, on kori tämän jälkeen tyhjä*
