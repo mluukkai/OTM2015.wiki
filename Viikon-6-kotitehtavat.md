@@ -31,9 +31,9 @@ Kuvaa sekvenssikaaviona mitä Maatilalla tapahtuu kun seuraava koodi suoritetaan
 
 ##  3
 
-Ohjelmointikursseilla on tutustuttu sangen hyödylliseen luokkaan ArrayList. ArrayList-luokan olioden voi ajatella olevan automaattisesti itseään kasvattavia vaihtelevanmittaisia taulukoita, joihin voidaan säilöä muita olioita. Lyhyesti ilmaistuna ArrayList-oliot ovat "oliosäiliöitä".
+Ohjelmointikursseilla on tutustuttu sangen hyödylliseen luokkaan <code>ArrayList</code>. ArrayList-luokan olioden voi ajatella olevan automaattisesti itseään kasvattavia vaihtelevanmittaisia taulukoita, joihin voidaan säilöä muita olioita. Lyhyesti ilmaistuna ArrayList-oliot ovat "oliosäiliöitä".
 
-Etsi [Java-API:sta](http://docs.oracle.com/javase/8/docs/api/) luokka <code>ArrayList</code>
+Etsi [Java-API:sta](http://docs.oracle.com/javase/8/docs/api/) luokka ArrayList.
 
 Tutkitaan ArrayListin ominaisuuksia. Tällä kertaa ei kiinnitetä huomiota ArrayListin metodeihin vaan sen sijaintiin Java-API:n luokkahierarkiassa. Eli mikä on ArrayList:in yläluokka, mitä sisarluokkia (eli yliluokan muita aliluokkia) sillä on, mikä on ArrayListin yliluokan yliluokka, mitä serkkuluokkia ArrayListilla on, jne ...
 
