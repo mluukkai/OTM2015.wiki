@@ -1,6 +1,6 @@
 ##  1
 
-Takaisinmallinna luokkakaaviona ohjelmoinnin jatkokurssin neljänen viikon [tehtävänä 156](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko11/#156maatilasimulaattori) ollut Maatilasimulaattori. Ohjelmakoodi [täällä](https://github.com/mluukkai/OTM2015/wiki/Maatilasimulaattori)
+Takaisinmallinna **luokkakaaviona** ohjelmoinnin jatkokurssin neljänen viikon [tehtävänä 156](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko11/#156maatilasimulaattori) ollut Maatilasimulaattori. Ohjelmakoodi [täällä](https://github.com/mluukkai/OTM2015/wiki/Maatilasimulaattori)
 
 ## 2
 
@@ -33,7 +33,7 @@ Kuvaa sekvenssikaaviona mitä Maatilalla tapahtuu kun seuraava koodi suoritetaan
 
 Ohjelmointikursseilla on tutustuttu sangen hyödylliseen luokkaan ArrayList. ArrayList-luokan olioden voi ajatella olevan automaattisesti itseään kasvattavia vaihtelevanmittaisia taulukoita, joihin voidaan säilöä muita olioita. Lyhyesti ilmaistuna ArrayList-oliot ovat "oliosäiliöitä".
 
-Etsi [Java-API:sta](http://docs.oracle.com/javase/8/docs/api/) luokka _ArrayList_
+Etsi [Java-API:sta](http://docs.oracle.com/javase/8/docs/api/) luokka <code>ArrayList</code>
 
 Tutkitaan ArrayListin ominaisuuksia. Tällä kertaa ei kiinnitetä huomiota ArrayListin metodeihin vaan sen sijaintiin Java-API:n luokkahierarkiassa. Eli mikä on ArrayList:in yläluokka, mitä sisarluokkia (eli yliluokan muita aliluokkia) sillä on, mikä on ArrayListin yliluokan yliluokka, mitä serkkuluokkia ArrayListilla on, jne ...
 
@@ -47,7 +47,7 @@ Ohjelmoinnin jatkokurssin [kolmannella viikolla](http://www.cs.helsinki.fi/group
 
 ## 4
 
-Ohjelmoinnin jatkokurssilla myös HashMap:it ovat käyneet tutuksi. Tee sama HashMapien suhteen kuin mitä teit edellisessä tehtävässä ArrayListille, eli 
+Ohjelmoinnin jatkokurssilla myös <code>HashMap</code>:it ovat käyneet tutuksi. Tee sama HashMapien suhteen kuin mitä teit edellisessä tehtävässä ArrayListille, eli 
 
 * Mitä HashMap mainitsee toteuttavansa, ja rajapinnoissa luvataan? 
 * Mitä luokkia HashMap perii ja mitä ovat sen "sisarluokat"?
