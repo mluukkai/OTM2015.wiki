@@ -22,7 +22,7 @@ HUOM: *älä lisää toiminnallisuutta määrittelyvaiheen luokkakaavioon*, äl�
 
 ## 3
 
-Ohjelmoinnin jatkokurssin kolmannen viikon tehtävä [Numerotiedustelu](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko10/#151numerotiedustelu) on tullu tutuksi tämänkin kurssin laskareista. Numerotiedustelulla on 7 eri toimintoa, joita käyttäjä käyttää "komentotulkin" tapaan. Perinteiden tapa toteuttaa komentotulkki on tehdä iso valintarakenne, jossa on oma if- (tai schwitch case -) haara  jokaista komentoa kohti. Rakenne on hieman ikävä ja laajennettavuudeltaan huono, sillä uuden komennon lisääminen edellyttää valintarakenteen todennäköisesti muutosten tekemistä useampaan paikkaan koodia.
+Ohjelmoinnin jatkokurssin kolmannen viikon tehtävä [Numerotiedustelu](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko10/#151numerotiedustelu) on tullu tutuksi tämänkin kurssin laskareista. Numerotiedustelulla on 7 eri toimintoa, joita käyttäjä käyttää "komentotulkin" tapaan. Perinteiden tapa toteuttaa komentotulkki on tehdä iso valintarakenne, jossa on oma if- (tai switch case -) haara  jokaista komentoa kohti. Rakenne on hieman ikävä ja laajennettavuudeltaan huono, sillä uuden komennon lisääminen edellyttää valintarakenteen todennäköisesti muutosten tekemistä useampaan paikkaan koodia.
 
 Vaihtoehtoinen "olio-orientoitunut" tapa tehdä komentotulkki on tehdä jokaisesta esillisestä komennosta abstraktin luokan <code>Komento</code> aliluokkia. 
 
