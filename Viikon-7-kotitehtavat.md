@@ -90,8 +90,9 @@ public class Kommentti {
 
 Työnantajasi pyytää sinua miettimään, miten luokat kannattaisi tallettaa MongoDB:hen. 
 * minkälaisia kokoelmia käyttäisit ratkaisussasi, ja minkälaisista avain-arvo-pareista kokoelmien dokumentit koostuisivat?
+  * piirrä esimerkki tietokannan sisältöstä tilanteesta, jossa on olemassa 2 henkilöä, joista toisella on 1 blogi ja toisela 2. Kahteen blogeista on tehty muutama kommentti.
 * miten koodi tulisi annotoida, jotta oliot tallentuisivat haluamallasi tavalla
-* piirrä esimerkki tietokannan sisältöstä tilanteesta, jossa on olemassa 2 henkilöä, joista toisella on 1 blogi ja toisela 2. Kahteen blogeista on tehty muutama kommentti.
+
 
 ## 7
 
