@@ -59,7 +59,7 @@ Aloita sekvenssikaavio siis hetkestä jolloin kaikki komento-oliot on jo luotu j
 
 ## 6 
 
-Työpaikallasi kehitetään blogien julkaisemiseen tarkoitettu ohjelmaa. Alustavan suunnitelman mukaan ohjelma sisältää seuraavat luokat:
+Työpaikallasi kehitetään blogien julkaisemiseen tarkoitettu sovellusta. Alustavan suunnitelman mukaan sovellus sisältää seuraavat luokat:
 
 ```java
 public class Blogi {
