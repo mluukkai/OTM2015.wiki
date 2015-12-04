@@ -60,3 +60,11 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 * tehtävät:
   * [etukäteen tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-6-kotitehtavat)
   * [paikanpäällä tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-6-paikanpaalla-tehtavat)
+
+* mallivastauksia
+  * etukäteen tehtävät [1-4](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli6.pdf), [5-8](https://github.com/mluukkai/OTM2015/wiki/Palkanlaskenta)
+
+## viikko 7
+
+* tehtävät:
+  * [etukäteen tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-7-kotitehtavat)
