@@ -21,7 +21,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
   * [paikanpäällä tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-paikanpaalla-tehtavat)
 
 * mallivastauksia
-  * etukäteen tehtävät [1-6](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli2.pdf), [7](https://github.com/mluukkai/OTM2015/wiki/malli-2-7)
+  * etukäteen tehdyt [1-6](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli2.pdf), [7](https://github.com/mluukkai/OTM2015/wiki/malli-2-7)
   * [paikanpäällä tehty](http://www.cs.helsinki.fi/u/mluukkai/otm2015/biershop.pdf)
 
 ## viikko 3
@@ -31,7 +31,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
   * [paikanpäällä tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-3-paikanpaalla-tehtavat)
 
 * mallivastauksia
-  * etukäteen tehtävät [1-5](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli3.pdf), [6](https://github.com/mluukkai/OTM2015/wiki/malli-3-6)
+  * etukäteen tehdyt [1-5](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli3.pdf), [6](https://github.com/mluukkai/OTM2015/wiki/malli-3-6)
   * [paikanpäällä tehty](http://www.cs.helsinki.fi/u/mluukkai/otm2015/biershop-luokka.pdf)
 
 ## viikko 4
@@ -41,7 +41,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
   * [paikanpäällä tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-4-paikanpaalla-tehtavat)
 
 * mallivastauksia
-  * etukäteen tehtävät [1-5](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli4.pdf)
+  * etukäteen tehdyt [1-5](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli4.pdf)
   * [paikanpäällä tehty](https://github.com/mluukkai/OTM2015/tree/master/koodi/IlmoValmis)
 
 
@@ -52,7 +52,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
   * [paikanpäällä tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-5-paikanpaalla-tehtavat)
 
 * mallivastauksia
-  * etukäteen tehtävät [1-3](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli5.pdf), [4-5](https://github.com/mluukkai/OTM2015/wiki/Numerotiedustelu), [6-7](https://github.com/mluukkai/OTM2015/wiki/Mongo)
+  * etukäteen tehdyt [1-3](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli5.pdf), [4-5](https://github.com/mluukkai/OTM2015/wiki/Numerotiedustelu), [6-7](https://github.com/mluukkai/OTM2015/wiki/Mongo)
   * [paikanpäällä tehdyt](https://github.com/mluukkai/OTM2015/wiki/Maksukortti)
 
 ## viikko 6
@@ -62,7 +62,8 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
   * [paikanpäällä tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-6-paikanpaalla-tehtavat)
 
 * mallivastauksia
-  * etukäteen tehtävät [1-4](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli6.pdf), [5-8](https://github.com/mluukkai/OTM2015/wiki/Palkanlaskenta)
+  * etukäteen tehdyt [1-4](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli6.pdf), [5-8](https://github.com/mluukkai/OTM2015/wiki/Palkanlaskenta)
+  * [paikanpäällä tehdyt](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli6.pdf)(https://github.com/mluukkai/OTM2015/wiki/tdd)
 
 ## viikko 7
 
