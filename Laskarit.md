@@ -63,7 +63,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 
 * mallivastauksia
   * etukäteen tehdyt [1-4](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli6.pdf), [5-8](https://github.com/mluukkai/OTM2015/wiki/Palkanlaskenta)
-  * [paikanpäällä tehdyt](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli6.pdf)(https://github.com/mluukkai/OTM2015/wiki/tdd)
+  * [paikanpäällä tehdyt](https://github.com/mluukkai/OTM2015/wiki/tdd)
 
 ## viikko 7
 
