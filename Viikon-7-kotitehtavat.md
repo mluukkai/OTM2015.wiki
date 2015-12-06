@@ -18,13 +18,13 @@ Käyttäjät voivat myös kommentoida toisten lisäämiä kuvia, sekä antaa nii
 
 Tee ylläolevasta kuvauksesta määrittelyvaiheen luokkakaavio, joka tarkentaa kuvienhallintajärjestelmän käsitteistön ja käsitteiden suhteet. 
 
-HUOM: *älä lisää toiminnallisuutta määrittelyvaiheen luokkakaavioon*, älä mieti kuka tekee ja mitä, keskity luokkien olioiden pysyväkuontoisiin yhteyksiin. 
+HUOM: *älä lisää toiminnallisuutta määrittelyvaiheen luokkakaavioon*, älä mieti kuka tekee ja mitä, keskity luokkien olioiden pysyväluontoisiin yhteyksiin. 
 
 ## 3
 
-Ohjelmoinnin jatkokurssin kolmannen viikon tehtävä [Numerotiedustelu](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko10/#151numerotiedustelu) on tullu tutuksi tämänkin kurssin laskareista. Numerotiedustelulla on 7 eri toimintoa, joita käyttäjä käyttää "komentotulkin" tapaan. Perinteiden tapa toteuttaa komentotulkki on tehdä iso valintarakenne, jossa on oma if-haara (tai switch case) jokaista komentoa kohti. Rakenne on hieman ikävä ja laajennettavuudeltaan huono, sillä uuden komennon lisääminen edellyttää valintarakenteen todennäköisesti muutosten tekemistä useampaan paikkaan koodia.
+Ohjelmoinnin jatkokurssin kolmannen viikon tehtävä [Numerotiedustelu](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko10/#151numerotiedustelu) on tullut tutuksi tämänkin kurssin laskareista. Numerotiedustelulla on 7 eri toimintoa, joita käyttäjä käyttää "komentotulkin" tapaan. Perinteinen tapa toteuttaa komentotulkki on tehdä iso valintarakenne, jossa on oma if-haara (tai switch case) jokaista komentoa kohti. Rakenne on hieman ikävä ja laajennettavuudeltaan huono, sillä uuden komennon lisääminen edellyttää muutosten tekemistä useampaan kohtaan valintarakenteen koodia.
 
-Vaihtoehtoinen "olio-orientoitunut" tapa tehdä komentotulkki on tehdä jokaisesta esillisestä komennosta abstraktin luokan <code>Komento</code> aliluokkia. 
+Vaihtoehtoinen "olio-orientoitunut" tapa tehdä komentotulkki on tehdä jokaisesta erillisestä komennosta abstraktin luokan <code>Komento</code> aliluokkia. 
 
 Hae olio-orientoituneen komentotulkin sisältävä koodi [NumerotiedusteluVko7.zip](https://github.com/mluukkai/OTM2015/tree/master/koodi/NumerotiedusteluVko7.zip) osoitteesta
 [https://github.com/mluukkai/OTM2015/tree/master/koodi/](https://github.com/mluukkai/OTM2015/tree/master/koodi/) 
@@ -60,7 +60,7 @@ Aloita sekvenssikaavio siis hetkestä jolloin kaikki komento-oliot on jo luotu j
 
 ## 6 
 
-Työpaikallasi kehitetään blogien julkaisemiseen tarkoitettu sovellusta. Alustavan suunnitelman mukaan sovellus sisältää seuraavat luokat:
+Työpaikallasi kehitetään blogien julkaisemiseen tarkoitettua sovellusta. Alustavan suunnitelman mukaan sovellus sisältää seuraavat luokat:
 
 ```java
 public class Blogi {
@@ -91,8 +91,8 @@ public class Kommentti {
 
 Työnantajasi pyytää sinua miettimään, miten luokat kannattaisi tallettaa MongoDB:hen. 
 * minkälaisia kokoelmia käyttäisit ratkaisussasi, ja minkälaisista avain-arvo-pareista kokoelmien dokumentit koostuisivat?
-  * piirrä esimerkki tietokannan sisältöstä tilanteesta, jossa on olemassa 2 henkilöä, joista toisella on 1 blogi ja toisella 2. Kahteen blogeista on tehty muutama kommentti.
-* miten koodi tulisi annotoida, jotta oliot tallentuisivat haluamallasi tavalla
+  * piirrä esimerkki tietokannan sisällöstä tilanteesta, jossa on olemassa 2 henkilöä, joista toisella on 1 blogi ja toisella 2. Kahteen blogeista on tehty muutama kommentti.
+* miten koodi tulisi annotoida, jotta oliot tallentuisivat haluamallasi tavalla?
 
 
 ## 7
