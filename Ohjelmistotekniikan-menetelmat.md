@@ -7,6 +7,7 @@
 ## Ajankohtaista
 
 * **ohjeita kokeeseen viikon 7 kalvoilla**
+* [Kurssipalaute](https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta)
 * [laskarirastien tarkastus](https://ilmo.cs.helsinki.fi/tulokset/login)
 * Kurssin IRC-kanava: #otm @ IRCnet
 
