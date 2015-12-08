@@ -6,7 +6,7 @@ Ohjelmoiniin jatkokurssin viidennellä viikon tehtävässä 165 ohjelmoitiin Swi
 
 Hae [täältä](https://github.com/mluukkai/OTM2015/raw/master/koodi/GraafinenLaskin.zip) zip-pakattu graafisen laskimen sisältämä NetBeans-projekti. Pura paketti ja avaa projekti NetBeansilla.
 
-Lisätään nyt projektiin testit jotka testaavat laskimen toimintaa käyttäjän tapaan graafisen käyttöliittymän kautta.
+Lisätään nyt projektiin testit, jotka testaavat laskimen toimintaa käyttäjän tapaan graafisen käyttöliittymän kautta.
 
 Testaus tapahtuu [AssertJ](http://joel-costigliola.github.io/assertj/assertj-swing.html)-kirjaston avulla. Projektissa on valmiina muutaman testin sisältävä testiluokka:
 
