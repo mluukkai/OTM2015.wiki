@@ -73,7 +73,7 @@ Testeistä ensimmäinen etsii käyttöliittymästä tekstikentän, jolle on anne
 
 Toisin kuin normaaleissa jUnit-testeissä, testin oikeaa tulosta ei varmisteta _assert_-muotoisella komennolla, vaan liittämällä window-muuttujasta 'etsittyyn' tekstikenttän sisällölle vaatimus _requireText_-metodilla.
 
-Toinen esimerkkitesti hakee ensin käyttöliittymästä tekstikentän nimeltään _syote_, kirjottaa tekstikenttään merkkijonon _10_, etsii painikkeen, jonka nimenä _+_ ja painaa sitä ja lopulta varmistaa, että tekstikenttä _tulos_ saa arvon 10.
+Toinen esimerkkitesti hakee ensin käyttöliittymästä tekstikentän nimeltään _syote_, kirjoittaa tekstikenttään merkkijonon _10_, etsii painikkeen, jonka nimenä _+_ ja painaa sitä ja lopulta varmistaa, että tekstikenttä _tulos_ saa arvon 10.
 
 ```java
     @Test
