@@ -45,7 +45,7 @@ public class LaskinTest extends AssertJSwingJUnitTestCase {
 
 ```
 
-Testiluokka poikkeaa hieman normaaleista jUnit-testeistä, sillä testiluokka perii luokan <code>AssertJSwingJUnitTestCase</code>. Avainasemassa testeissä on muuttuja <code>FrameFixture window</code> jolle metodi 
+Testiluokka poikkeaa hieman normaaleista JUnit-testeistä, sillä testiluokka perii luokan <code>AssertJSwingJUnitTestCase</code>. Avainasemassa testeissä on muuttuja <code>FrameFixture window</code> jolle metodi 
 <code>protected void onSetUp()</code> asettaa arvon. Muuttujan window avulla testit pääsevät käsiksi graafisen käyttöliittymän komponentteihin.
 
 Jotta testit löytäisivät helposti käyttöliittymän komponentit, on niille annettu ohjelman koodissa _setName_-metodin avulla nimet:
@@ -71,7 +71,7 @@ Testeistä ensimmäinen etsii käyttöliittymästä tekstikentän, jolle on anne
     }   
 ```
 
-Toisin kuin normaaleissa jUnit-testeissä, testin oikeaa tulosta ei varmisteta _assert_-muotoisella komennolla, vaan liittämällä window-muuttujasta 'etsittyyn' tekstikenttän sisällölle vaatimus _requireText_-metodilla.
+Toisin kuin normaaleissa JUnit-testeissä, testin oikeaa tulosta ei varmisteta _assert_-muotoisella komennolla, vaan liittämällä window-muuttujasta 'etsittyyn' tekstikenttän sisällölle vaatimus _requireText_-metodilla.
 
 Toinen esimerkkitesti hakee ensin käyttöliittymästä tekstikentän nimeltään _syote_, kirjoittaa tekstikenttään merkkijonon _10_, etsii painikkeen, jonka nimenä _+_ ja painaa sitä ja lopulta varmistaa, että tekstikenttä _tulos_ saa arvon 10.
 
