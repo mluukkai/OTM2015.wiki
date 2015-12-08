@@ -1,6 +1,6 @@
 ## 1.
 
-Ohjelmoiniin jatkokurssin viidennellä vikon tehtävässä 165 ohjelmoitiin Swing-käyttöliittymän omaava [laskin](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko12/#165laskin).
+Ohjelmoiniin jatkokurssin viidennellä viikon tehtävässä 165 ohjelmoitiin Swing-käyttöliittymän omaava [laskin](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko12/#165laskin).
 
 ![](https://www.cs.helsinki.fi/group/java/k13/ohja/img-ohja/laskin.png)
 
