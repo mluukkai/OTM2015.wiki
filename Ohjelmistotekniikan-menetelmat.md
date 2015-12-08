@@ -6,7 +6,7 @@
 
 ## Ajankohtaista
 
-* ohjeita kokeeseen viikon 7 kalvoilla
+* **ohjeita kokeeseen viikon 7 kalvoilla**
 * [laskarirastien tarkastus](https://ilmo.cs.helsinki.fi/tulokset/login)
 * Kurssin IRC-kanava: #otm @ IRCnet
 
