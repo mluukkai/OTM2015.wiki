@@ -48,7 +48,7 @@ public class LaskinTest extends AssertJSwingJUnitTestCase {
 Testiluokka poikkeaa hieman normaaleista jUnit-testeistä, sillä testiluokka perii luokan <code>AssertJSwingJUnitTestCase</code>. Avainasemassa testeissä on muuttuja <code>FrameFixture window</code> jolle metodi 
 <code>protected void onSetUp()</code> asettaa arvon. Muuttujan window avulla testit pääsevät käsiksi graafisen käyttöliittymän komponentteihin.
 
-Jotta testit löytäisivät helposti käyttöliittymän komponentit, on niille annettu _setName_-metodin avulla nimet:
+Jotta testit löytäisivät helposti käyttöliittymän komponentit, on niille annettu ohjelman koodissa _setName_-metodin avulla nimet:
 
 ```java
     private void luoKomponentit(Container container) {
