@@ -177,7 +177,7 @@ Apumetodi lisää rivinvaihdon jokaisen parametrinsa väliin, eli merkkijonon <c
 
 Nyt Numerotiedustelu-sovelluksen näkökulmasta scanner toimii siten, kuin käyttäjä antaisi ensin syötteeksi _2_, sen jälkeen _arto_ ja lopulta _x_. 
 
-Testin lopussa muutetaan _tulosvirta_ merkkijonoksi, ja varmistetaan, että ohjelman tulostus on odotetun kaltainen:
+Testin lopussa muutetaan _tulosvirta_ merkkijonoksi ja varmistetaan, että ohjelman tulostus on odotetun kaltainen:
 
 ```java
     String tulos = tulosvirta.toString();
@@ -187,7 +187,7 @@ Testin lopussa muutetaan _tulosvirta_ merkkijonoksi, ja varmistetaan, että ohje
 
 Käytännössä ohjelman tulostus on yksi iso merkkijono, ja odotettuja tulosrivejä voidaan etsiä ohjelman tuloksen seasta esim. _contains_-operaatiolla.
 
-<code>assertTrue()</code>-muotoisten komentojen antama virheilmoitus ei ole kovin informatiivinen. Voimme onneksi antaa komennolle myös kaksi parametria, joista ensimmäiseksi tulee customoitu virheilmoitus. Jos muuttaisimme, edellisen testin seuraavaan muotoon: 
+<code>assertTrue()</code>-muotoisten komentojen antama virheilmoitus ei ole kovin informatiivinen. Voimme onneksi antaa komennolle myös kaksi parametria, joista ensimmäiseksi tulee customoitu virheilmoitus. Jos muuttaisimme edellisen testin seuraavaan muotoon: 
 
 ```java
     @Test
