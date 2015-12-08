@@ -8,7 +8,7 @@ Hae [täältä](https://github.com/mluukkai/OTM2015/raw/master/koodi/GraafinenLa
 
 Lisätään nyt projektiin testit, jotka testaavat laskimen toimintaa käyttäjän tapaan graafisen käyttöliittymän kautta.
 
-Testaus tapahtuu [AssertJ](http://joel-costigliola.github.io/assertj/assertj-swing.html)-kirjaston avulla. Projektissa on valmiina muutaman testin sisältävä testiluokka:
+Testaus tapahtuu [AssertJ](http://joel-costigliola.github.io/assertj/assertj-swing.html)-kirjaston avulla. Projektissa on valmiina pari testiä sisältävä testiluokka:
 
 ```java
 // importteja
