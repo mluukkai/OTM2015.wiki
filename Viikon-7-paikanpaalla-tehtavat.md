@@ -99,7 +99,7 @@ Tee seuraavat testit graafiselle laskimelle:
 
 Tarkastellaan jälleen ohjelmoinnin jatkokurssilta tuttua  [numerotiedustelua](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko10/#151numerotiedustelu).
 
-Hae [täältä](https://github.com/mluukkai/OTM2015/raw/master/koodi/NumerotiedusteluForTests.zip) zip-pakattu, tälle viikolle sopiva versio numerotiedustelusta. Pura paketti ja avaa projekti NetBeansilla.
+Hae [täältä](https://github.com/mluukkai/OTM2015/raw/master/koodi/NumerotiedusteluForTests.zip) zip-pakattu, tähän tehtävään sopiva versio numerotiedustelusta. Pura paketti ja avaa projekti NetBeansilla.
 
 Lisätään nyt projektiin testit, jotka testaavat numerotiedustelua simuloiden käyttäjää, eli tekstuaalisen käyttöliittymän kautta.
 
