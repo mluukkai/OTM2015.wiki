@@ -222,10 +222,26 @@ Tee nyt Numerotiedustelulle seuraavat tekstuaalisen käyttöliittymän kautta su
 **HUOM1:** kaikkien syötteiden tulee päättyä ohjelman lopetuskomentoon _'x'_, eli olla muotoa:
 
 ```java
-    String syote = muodosta(.......,"x");
+    String syote = muodosta(..., "x");
 ```
 
-**HUOM2:**
+**HUOM2:** kaikkien testien muoto on sama. Ensin alustetaan testaussyöte sen jälkeen luodaan ja käynnistetään numerotiedostelu. Lopuksi tutkitaan, että ohjelman tulostus on oikeanlainen.
+
+```java
+    @Test
+    public void kaikkiTestitNäin() {
+	String syote = muodosta(...);
+        
+	Numerotiedustelu tiedustelu = new Numerotiedustelu(new Scanner(syote));
+        tiedustelu.kaynnista();
+        
+        String tulos = tulosvirta.toString();
+        
+        // assertJotain  
+    }
+```
+
+**HUOM3:**
 Varmista tarvittaessa ohjelman eri toimintojen haluttu toiminnallisuus ja tulostusasu 
 [tehtävämäärittelystä](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko10/#151numerotiedustelu).
 
