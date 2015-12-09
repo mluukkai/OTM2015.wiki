@@ -225,12 +225,12 @@ Tee nyt Numerotiedustelulle seuraavat tekstuaalisen käyttöliittymän kautta su
     String syote = muodosta(..., "x");
 ```
 
-**HUOM2:** kaikkien testien muoto on sama. Ensin alustetaan testaussyöte sen jälkeen luodaan ja käynnistetään numerotiedostelu. Lopuksi tutkitaan, että ohjelman tulostus on oikeanlainen.
+**HUOM2:** kaikkien testien muoto on sama. Ensin alustetaan testaussyöte, sen jälkeen luodaan ja käynnistetään numerotiedostelu, lopuksi tutkitaan, että ohjelman tulostus on oikeanlainen.
 
 ```java
     @Test
     public void kaikkiTestitNäin() {
-	String syote = muodosta(...);
+	String syote = muodosta(..., "x");
         
 	Numerotiedustelu tiedustelu = new Numerotiedustelu(new Scanner(syote));
         tiedustelu.kaynnista();
