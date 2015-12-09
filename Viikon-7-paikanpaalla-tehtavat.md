@@ -219,7 +219,11 @@ Tee nyt Numerotiedustelulle seuraavat tekstuaalisen käyttöliittymän kautta su
 * jos henkilöllä on osoite, mutta ei numeroa, tulostuu henkilön tietoihin _ei puhelinta_
 * jos henkilö poistetaan, ei mitään henkilöön liittyvää löydetä _missään_ haussa
 
-**HUOM1:** kaikkien syötteiden tulee päättyä ohjelman lopetukseen, eli komentoon _'x'_
+**HUOM1:** kaikkien syötteiden tulee päättyä ohjelman lopetuskomentoon _'x'_, eli olla muotoa:
+
+```java
+    String syote = muodosta(.......,"x");
+```
 
 **HUOM2:**
 Varmista tarvittaessa ohjelman eri toimintojen haluttu toiminnallisuus ja tulostusasu 
