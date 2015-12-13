@@ -70,3 +70,6 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 * tehtävät:
   * [etukäteen tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-7-kotitehtavat)
   * [paikanpäällä tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-7-paikanpaalla-tehtavat)
+
+* mallivastauksia
+  * etukäteen tehdyt [1-5](http://www.cs.helsinki.fi/u/mluukkai/otm2015/malli7.pdf), [6-7](https://github.com/mluukkai/OTM2015/wiki/Sateliittiseuranta)
