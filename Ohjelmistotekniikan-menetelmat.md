@@ -7,6 +7,8 @@
 ## Ajankohtaista
 
 * **ohjeita kokeeseen viikon 7 kalvoilla**
+* Kokeeseen saa tuoda mukanaan itse tehdyn, käsin kirjoitetun yhden A4-arkin (saa olla 2-puolinen) lunttilapun.
+  * Lunttilapun teossa siis ei saa käyttää kopiokonetta, tietokonetta tai printteriä
 * [Kurssipalaute](https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta)
 * [laskarirastien tarkastus](https://ilmo.cs.helsinki.fi/tulokset/login)
 * Kurssin IRC-kanava: #otm @ IRCnet
