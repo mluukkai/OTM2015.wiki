@@ -36,10 +36,7 @@
   * esiehto: iteraatio päättynyt
   * käyttötapauksen kulku: luodaan raportti ja siirretään se toiminnanohjausjärjestelmään
 
-
-
-
-2 pistettä...
+2 pistettä jos kaikki identifioitu ja kuvattu joko nimenämisen avulla tai muuten riittävän tarkasti
 
 ### Kaavio
 
