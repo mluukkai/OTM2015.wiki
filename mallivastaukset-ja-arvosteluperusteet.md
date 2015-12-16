@@ -20,10 +20,10 @@
   * esiehto: iteraatio alkamassa ja tehtävälista epätyhjä
 * Lisää tehtävä backlogiin
 
-** Testaaja**
+**Testaaja**
 * Määrittele tehtävälle hyväksymätesti 
 
-** Ohjelmoija**
+**Ohjelmoija**
 * Anna tehtävälle työmääräarvio
 
 **Scrum master**
