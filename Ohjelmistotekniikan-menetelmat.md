@@ -51,14 +51,14 @@ Kurssin kokonaispistemäärä on 36. Pisteistä 22 tulee kokeesta ja 14 laskarei
 Laskareiden jaossa olevasta 14:sta pisteestä puolet tulee etukäteen tehtävien tehtävien ja puolet paikanpäällä tehtävien tehtävien perusteella. Etukäteen tehtävät käsitellään laskareissa. **Laskaripisteiden saaminen siis edellyttää laskareissa paikanpäällä käymistä.**
 
 Etukäteen tehtävistä tehtävistä kertyy kurssipisteitä seuraavasti:
-* 90% tehtävistä 6p  
-* 80% tehtävistä 5p  
-* 70% tehtävistä 4p
-* 60% tehtävistä 3p  
-* 40% tehtävistä 2p    
-* 25% tehtävistä 1p
+* 90% tehtävistä 7p  
+* 86% tehtävistä 6p  
+* 63% tehtävistä 5p
+* 50% tehtävistä 4p  
+* 36% tehtävistä 4p    
+* 23% tehtävistä 2p
+* 10% tehtävistä 1p
 
-Esimerkki: Malli Matikainen käy neljässä laskarissa, joista hän on tehnyt kolmeen viimeiseen kotitehtävät. Kotitehtävistä hän saa yhteensä 21p (58%), eli 2 pistettä koko kurssille. Tämän lisäksi hän saa 4 KOEpistettä paikanpäällä tehtävistä tehtävistä, eli laskareista yhteensä 6/12 pistettä. Matikainen käy kokeessa, saa siitä 21/24 pistettä ahkeran opiskelun tuloksena ja saa näin 27 pistettä koko kurssista.
 
 Kurssikoe Ke 16.12. kello 17.00 salissa A111. Koekeessa vastausaikaa 2 tuntia 30 minuuttia.
 
