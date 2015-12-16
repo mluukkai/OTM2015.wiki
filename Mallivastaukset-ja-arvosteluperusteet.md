@@ -37,7 +37,7 @@ public void testSummaTuntipalkkaNolla() {
   assertEquals(0, palkkio.summa());
 }
 ```
-**1p jos summan paluuarvo on terstattu oikein, 2p jos palkkiossa testattu sekä tunnit nollina, että tuntipalkka nollina. Se onko yhdessä testissä kaksi asserttia ei vaikuta arvosteluun.**
+**1p jos summan paluuarvo on testattu oikein tehtävän ensimmäisessä osassa, 1p jos palkkiossa testattu sekä tunnit nollina, että tuntipalkka nollina tehtävän toisessa osassa. Se onko yhdessä testissä kaksi asserttia ei vaikuta arvosteluun.**
 
 ### c) Tee JUnit-testi luokan Henkilo...
 
