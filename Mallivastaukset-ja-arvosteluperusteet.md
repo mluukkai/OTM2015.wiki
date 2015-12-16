@@ -21,33 +21,39 @@ Järjestelmän muutoksien jälkeen ajettavat testit, jotka varmisavat, että muu
 ```java
 @Test
 public void testSummaNormaali() {
-  Palkkio palkkio = new Palkkio(6, 10);
-  assertEquals(60, palkkio.summa());
+    Palkkio palkkio = new Palkkio(6, 10);
+    assertEquals(60, palkkio.summa());
 }
 					
 @Test
-public void testSummaTuntejaNolla() {
-  Palkkio palkkio = new Palkkio(0, 10);
-	assertEquals(0, palkkio.summa());
+public void testSummaTuntejaNegatiivinen() {
+    Palkkio palkkio = new Palkkio(-6, 10);
+    assertEquals(0, palkkio.summa());
 }
-					
+    
 @Test
-public void testSummaTuntipalkkaNolla() {
-  Palkkio palkkio = new Palkkio(6, 0);
-  assertEquals(0, palkkio.summa());
+public void testSummaTuntipalkkanegatiivinen() {
+    Palkkio palkkio = new Palkkio(6, -10);
+    assertEquals(0, palkkio.summa());
+}
+    
+@Test
+public void testSummaTuntejaJaTuntipalkkaNegatiivinen() {
+    Palkkio palkkio = new Palkkio(-6, -10);
+    assertEquals(0, palkkio.summa());
 }
 ```
-**1p jos summan paluuarvo on testattu oikein tehtävän ensimmäisessä osassa, 1p jos palkkiossa testattu sekä tunnit nollina, että tuntipalkka nollina tehtävän toisessa osassa. Se onko yhdessä testissä kaksi asserttia ei vaikuta arvosteluun.**
+**1p jos summan paluuarvo on testattu oikein tehtävän ensimmäisessä osassa, 1p jos palkkiossa testattu sekä tunnit nollina, että tuntipalkka negatiivisina lukuina tehtävän toisessa osassa. Se onko yhdessä testissä useampi assertti ei vaikuta arvosteluun.**
 
 ### c) Tee JUnit-testi luokan Henkilo...
 
 ```java
 @Test
 public void testPalkatYhteensa() {
-  Henkilo henkilo = new Henkilo("Arto", "Opettaja");
-  henkilo.lisaaPalkkio(new Palkkio(1, 10));
-  henkilo.lisaaPalkkio(new Palkkio(1, 30));
-  assertEquals(40, henkilo.palkatYhteensa());
+    Henkilo henkilo = new Henkilo("Arto", "Opettaja");
+    henkilo.lisaaPalkkio(new Palkkio(1, 10));
+    henkilo.lisaaPalkkio(new Palkkio(1, 30));
+    assertEquals(40, henkilo.palkatYhteensa());
 }
 ```
 
