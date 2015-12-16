@@ -4,7 +4,7 @@
 
 ## 3 (Matti)
 
-Käyttäjät: 
+### Käyttäjät 
 * Product owner
 * Testaja
 * Ohjelmoija
@@ -13,8 +13,35 @@ Käyttäjät:
 
 1 piste jos kaikki oikein
 
-Käyttötapaukset:
+### Käyttötapaukset
+
+**Product owner**
+* Valitse iteraation tehtävät
+  * esiehto: iteraatio alkamassa ja tehtävälista epätyhjä
+* Lisää tehtävä backlogiin
+
+** Testaaja**
+* Määrittele tehtävälle hyväksymätesti 
+
+** Ohjelmoija**
+* Anna tehtävälle työmääräarvio
+
+**Scrum master**
+* Määrittele tehtävälle vastuulliset ohjelmoijat ja testaajat
+* päivitä tehtävään liittyvää statusta
+ * esiehto: tehtävä on valittu iteraatioon
+
+**Scrum master ja toiminnanohjausjärjestelmä**
+* luo raportti iteraatiosta
+  * esiehto: iteraatio päättynyt
+  * käyttötapauksen kulku: luodaan raportti ja siirretään se toiminnanohjausjärjestelmään
 
 
 
+
+2 pistettä...
+
+### Kaavio
+
+1 piste jos järkevästi tehty
 ## 4 (Petri)
