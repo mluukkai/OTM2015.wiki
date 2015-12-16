@@ -28,11 +28,11 @@
 
 **Scrum master**
 * Määrittele tehtävälle vastuulliset ohjelmoijat ja testaajat
-* päivitä tehtävään liittyvää statusta
+* Päivitä tehtävään liittyvää statusta
  * esiehto: tehtävä on valittu iteraatioon
 
 **Scrum master ja toiminnanohjausjärjestelmä**
-* luo raportti iteraatiosta
+* Luo raportti iteraatiosta
   * esiehto: iteraatio päättynyt
   * käyttötapauksen kulku: luodaan raportti ja siirretään se toiminnanohjausjärjestelmään
 
@@ -40,5 +40,8 @@
 
 ### Kaavio
 
+![](http://yuml.me/46cc36bf)
+
 1 piste jos järkevästi tehty
+
 ## 4 (Petri)
