@@ -1,0 +1,100 @@
+## 1 (Olli-Pekka)
+
+### a) Termit
+
+#### Yksikkötestaus
+Tutkitaan yksittäisten metodien ja luokkien toimintaa. Javassa yksikkötestaamiseen käytetään JUnit ohjelmistokehystä.
+
+#### Integraatiotestaus
+Tutkitaan komponenttien välistä yhteentoimivuutta. Erityisesti suunnitteluvaiheessa erillisten komponenttien välille määritetyt rajapinnat.
+
+#### Järjestelmätestaus
+Toiselta nimeltään *hyväksymistestaus*, joka testaa sovelluskokonaisuutta ja vertaa, että se toimii vaatimusdokumentin mukaisesti.
+
+#### Regressiotestaus
+Järjestelmän muutoksien jälkeen ajettavat testit, jotka varmisavat, että muutokset eivät riko mitään ehjää. Koostuvat usein kaikista edellämainituista testaustyypeistä.
+
+**0,75 pistettä per termi, pyöristyy ylös lähimpään puolikkaaseen (esim 3 oikein on 2,5p)**
+
+### b) Tee luokalle Palkkio JUnit testejä...
+
+```java
+@Test
+public void testSummaNormaali() {
+  Palkkio palkkio = new Palkkio(6, 10);
+  assertEquals(60, palkkio.summa());
+}
+					
+@Test
+public void testSummaTuntejaNolla() {
+  Palkkio palkkio = new Palkkio(0, 10);
+	assertEquals(0, palkkio.summa());
+}
+					
+@Test
+public void testSummaTuntipalkkaNolla() {
+  Palkkio palkkio = new Palkkio(6, 0);
+  assertEquals(0, palkkio.summa());
+}
+```
+**1p jos summan paluuarvo on terstattu oikein, 2p jos palkkiossa testattu sekä tunnit nollina, että tuntipalkka nollina. Se onko yhdessä testissä kaksi asserttia ei vaikuta arvosteluun.**
+
+### c) Tee JUnit-testi luokan Henkilo...
+
+```java
+@Test
+public void testPalkatYhteensa() {
+  Henkilo henkilo = new Henkilo("Arto", "Opettaja");
+  henkilo.lisaaPalkkio(new Palkkio(1, 10));
+  henkilo.lisaaPalkkio(new Palkkio(1, 30));
+  assertEquals(40, henkilo.palkatYhteensa());
+}
+```
+
+**1p jos kutakuinkin sama kuin esimerkissä, muutoin 0p.**
+
+## 2 (Leo)
+
+## 3 (Matti)
+
+### Käyttäjät 
+* Product owner
+* Testaja
+* Ohjelmoija
+* Scrum master
+* Toiminnanohjausjärjestelmä
+
+**1 piste jos kaikki oikein**
+
+### Käyttötapaukset
+
+**Product owner**
+* Valitse iteraation tehtävät
+  * esiehto: iteraatio alkamassa ja tehtävälista epätyhjä
+* Lisää tehtävä backlogiin
+
+**Testaaja**
+* Määrittele tehtävälle hyväksymätesti 
+
+**Ohjelmoija**
+* Anna tehtävälle työmääräarvio
+
+**Scrum master**
+* Määrittele tehtävälle vastuulliset ohjelmoijat ja testaajat
+* Päivitä tehtävään liittyvää statusta
+ * esiehto: tehtävä on valittu iteraatioon
+
+**Scrum master ja toiminnanohjausjärjestelmä**
+* Luo raportti iteraatiosta
+  * esiehto: iteraatio päättynyt
+  * käyttötapauksen kulku: luodaan raportti ja siirretään se toiminnanohjausjärjestelmään
+
+**2 pistettä jos kaikki identifioitu ja kuvattu joko nimenämisen avulla tai muuten riittävän tarkasti**
+
+### Kaavio
+
+![](http://yuml.me/46cc36bf)
+
+**1 piste jos järkevästi tehty**
+
+## 4 (Petri)
