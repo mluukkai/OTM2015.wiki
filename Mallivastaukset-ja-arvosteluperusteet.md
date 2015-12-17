@@ -122,7 +122,7 @@ public void testPalkatYhteensa() {
 
 ![](http://yuml.me/fb50ee08)
 
-Yllä kuvatun malliratkaisun lisäksi myös erilaisilla ratkaisuilla oli mahdollisuus täysiin pisteisiin; tehtävästä sai täydet pisteet kaaviolla, missä oleellisimmat käsitteet ja yhteydet (ks. esimerkkimalliratkaisu) oli merkitty järkevällä tavalla ja mahdolliset muut käsitteet ja yhteydet virheettömällä ja mielekkäällä tavalla. Yksittäisistä epäoleellisista pikkuvirheistä ei vähennetty pistemäärää.
+Yllä kuvatun malliratkaisun lisäksi myös erilaisilla ratkaisuilla oli mahdollisuus täysiin pisteisiin; tehtävästä sai täydet pisteet kaaviolla, missä oleellisimmat käsitteet ja yhteydet oli merkitty järkevällä tavalla ja mahdolliset muut käsitteet ja yhteydet virheettömällä ja mielekkäällä tavalla. Yksittäisistä epäoleellisista pikkuvirheistä ei vähennetty pistemäärää.
 
 Pistemäärää vähennettiin maksimista seuraavasti (kuitenkin niin, että minimipistemäärä oli 0):
 
