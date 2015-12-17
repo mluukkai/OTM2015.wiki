@@ -117,3 +117,7 @@ public void testPalkatYhteensa() {
 
 
 ## 4 (Petri)
+
+### Eräs malliratkaisu
+
+![](http://yuml.me/fb50ee08)
