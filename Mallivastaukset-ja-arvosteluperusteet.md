@@ -124,7 +124,7 @@ public void testPalkatYhteensa() {
 
 Yllä kuvatun malliratkaisun lisäksi myös erilaisilla ratkaisuilla oli mahdollisuus täysiin pisteisiin; tehtävästä sai täydet pisteet kaaviolla, missä oleellisimmat käsitteet ja yhteydet oli merkitty järkevällä tavalla ja mahdolliset muut käsitteet ja yhteydet virheettömällä ja mielekkäällä tavalla. Yksittäisistä epäoleellisista pikkuvirheistä ei vähennetty pistemäärää.
 
-Pistemäärää vähennettiin maksimista seuraavasti (kuitenkin niin, että minimipistemäärä oli 0):
+Pistemäärää vähennettiin yleisesti maksimista seuraavasti (kuitenkin niin, että minimipistemäärä oli 0):
 
 * Toiminnallisia suhteita kuvattuna: vähennys ½—1 pistettä
 * Oleellisia käsitteitä (Tehtävä, Ohjelmoija, Testaaja, Iteraatio, Hyväksymistesti) puuttui tai niiden merkinnät olivat ongelmallisia: vähennys ½—4 pistettä
