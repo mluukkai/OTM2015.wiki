@@ -97,7 +97,7 @@ public void testPalkatYhteensa() {
   * esiehto: iteraatio päättynyt
   * käyttötapauksen kulku: luodaan raportti ja siirretään se toiminnanohjausjärjestelmään
 
-**1.5 pistettä jos kaikki identifioitu ja kuvattu joko nimenämisen avulla tai muuten riittävän tarkasti**
+**1.5 pistettä jos kaikki identifioitu ja kuvattu joko nimeämisen avulla tai muuten riittävän tarkasti**
 
 #### Kaavio
 
