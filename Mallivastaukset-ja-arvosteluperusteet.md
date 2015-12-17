@@ -121,3 +121,14 @@ public void testPalkatYhteensa() {
 ### Eräs malliratkaisu
 
 ![](http://yuml.me/fb50ee08)
+
+Yllä kuvatun malliratkaisun lisäksi myös erilaisilla ratkaisuilla oli mahdollisuus täysiin pisteisiin; tehtävästä sai täydet pisteet kaaviolla, missä oleellisimmat käsitteet ja yhteydet (ks. esimerkkimalliratkaisu) oli merkitty järkevällä tavalla ja mahdolliset muut käsitteet ja yhteydet virheettömällä ja mielekkäällä tavalla. Yksittäisistä epäoleellisista pikkuvirheistä ei vähennetty pistemäärää.
+
+Pistemäärää vähennettiin maksimista seuraavasti (kuitenkin niin, että minimipistemäärä oli 0):
+
+* Toiminnallisia suhteita kuvattuna: vähennys ½—1 pistettä
+* Tehtävä-käsite puuttui tai sen merkintä oli ongelmallinen: vähennys 1—2 pistettä
+* Muita oleellisia käsitteitä (Ohjelmoija, Testaaja, Iteraatio, Hyväksymistesti) puuttui tai niiden merkinnät olivat ongelmallisia: vähennys ½—2 pistettä
+* Pieniä merkintävirheitä, puutteita osallistumisrajoitteissa: vähennys ½ pistettä
+
+Tarkka vähennysmäärä riippui virheiden määrästä ja siitä, miten keskeisessä osassa ne olivat vastauksessa. Erityisesti osallistumisrajoitteiden osalta hyväksyttiin ilman pistevähennöstä erilaisia ratkaisuja.
