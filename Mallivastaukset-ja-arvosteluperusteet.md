@@ -63,16 +63,18 @@ public void testPalkatYhteensa() {
 
 ## 3 (Matti)
 
-### Käyttäjät 
+### (a)
+
+#### Käyttäjät 
 * Product owner
 * Testaja
 * Ohjelmoija
 * Scrum master
 * Toiminnanohjausjärjestelmä
 
-**1 piste jos kaikki oikein**
+**0.5 pistettä jos kaikki oikein**
 
-### Käyttötapaukset
+#### Käyttötapaukset
 
 **Product owner**
 * Valitse iteraation tehtävät
@@ -95,12 +97,23 @@ public void testPalkatYhteensa() {
   * esiehto: iteraatio päättynyt
   * käyttötapauksen kulku: luodaan raportti ja siirretään se toiminnanohjausjärjestelmään
 
-**2 pistettä jos kaikki identifioitu ja kuvattu joko nimenämisen avulla tai muuten riittävän tarkasti**
+**1.5 pistettä jos kaikki identifioitu ja kuvattu joko nimenämisen avulla tai muuten riittävän tarkasti**
 
-### Kaavio
+#### Kaavio
 
 ![](http://yuml.me/46cc36bf)
 
 **1 piste jos järkevästi tehty**
+
+### (b)
+
+1 piste jos tehty järkevästi sisältäen seuraavat osat:
+* käyttötapauksen nimi
+* osallistujat
+* esiehto
+* jälkiehto
+* käyttätapauksen kulku 
+* poikkeuksellinen toiminta
+
 
 ## 4 (Petri)
