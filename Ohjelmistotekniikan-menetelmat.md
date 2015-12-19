@@ -9,7 +9,7 @@
 * [kokeen](https://github.com/mluukkai/OTM2015/blob/master/misc/koe161215.pdf) arvosteluperusteet ilmestyvät [tänne]
 (https://github.com/mluukkai/OTM2015/wiki/mallivastaukset-ja-arvosteluperusteet)
 * kokeen tehtävistä 1, 3 ja 4 on jo tarkastettu, näet tehtävien pisteet  [täältä](https://ilmo.cs.helsinki.fi/tulokset/)
-* [Kurssipalaute](https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta) (sarakkeet KOE8, KOE10 ja KOE11)
+* [Kurssipalaute](https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta) (kokeet 8, 10 ja 11)
 * [laskarirastien tarkastus](https://ilmo.cs.helsinki.fi/tulokset/)
 * Kurssin IRC-kanava: #otm @ IRCnet
 
