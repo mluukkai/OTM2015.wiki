@@ -61,6 +61,27 @@ public void testPalkatYhteensa() {
 
 ## 2 (Leo)
 
+### (a)
+
+Lähtökohtaisesti täydet pisteet, joista rokotettu lähtökohtaisesti puoli pistettä per virhe, kuitenkin siten että esim. kaksi hyvin pientä virhettä laskettiin yhdeksi keskikokoiseksi virheeksi.
+
+#### Yleisimpiä virheitä
+
+ - Puuttuva luokka
+ - Puuttuva osallistumismääre
+ - Perinään/laajennuksen nuoli väärin päin
+ - Perinnän/laajennuksen nuoli väärä tyyppiä
+ - Luokat alleviivattu olio-kaavion tapaan
+ - Ei lajien välistä vihollissuhdetta
+ - Vihollissuhde väärin, esim. yksittäisten eliöiden eikä lajien välillä
+ - Lajinsa viimeinen eliö rikkoo järjestelmän (Kaikkien täytyy olla laumassa, mutta laumassa vähintään 2 jäsentä)
+ - `Liikkuva eliö` 1 -- * `Lauma`
+
+Vihollissuhteesta ja laumaan kuulumisessa hyväksyttiin monia mahdollisia osallistumisrajoitteita. Samoin `Terraario` luokan puutteesta ei sakotettu. `Eliö` - `Laji` yhteyteen ei vaadittu kompositiota, vaikka siihen tehtävänannossa vihjattiinkin.
+
+#### Kaavio
+
+![](http://yuml.me/56c0b499)
 ## 3 (Matti)
 
 ### (a)
