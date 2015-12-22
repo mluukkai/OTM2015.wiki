@@ -89,10 +89,10 @@ Vihollissuhteesta ja laumaan kuulumisessa hyväksyttiin monia mahdollisia osalli
 
 ##### Arvostelu
 
-Luokat olemassa: 0.5p
-Oikeat yhteydet: 0.5p
+- Luokat olemassa: 0.5p
+- Oikeat yhteydet: 0.5p
 
-Testiluokan puuttumisesta ei sakotettu. Pääohjelmaa ei tarvinnut merkitä. Täyden pisteen saattoi saada myös mikäli vastauksessa oli vain yksi hyvin pieni virhe ja vastaus oli muutoin erinomainen. 
+Testiluokan puuttumisesta ei sakotettu. Pääohjelmaa ei tarvinnut merkitä. Käytännössä yhteyksistä haluttiin `<<create>>` -yhteys `Henkilohallinto`-luokasta `Palkkio`-luokkaan, sekä muiden yhteyksien osalta "jotain järkevää". 
 
 ##### Yleisimmät virheet
 
