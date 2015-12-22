@@ -82,6 +82,25 @@ Vihollissuhteesta ja laumaan kuulumisessa hyväksyttiin monia mahdollisia osalli
 #### Kaavio
 
 ![](http://yuml.me/56c0b499)
+
+### (b)
+
+#### Oliokaavio (1p)
+
+##### Arvostelu
+
+Luokat olemassa: 0.5p
+Oikeat yhteydet: 0.5p
+
+Testiluokan puuttumisesta ei sakotettu. Pääohjelmaa ei tarvinnut merkitä. Täyden pisteen saattoi saada myös mikäli vastauksessa oli vain yksi hyvin pieni virhe ja vastaus oli muutoin erinomainen. 
+
+##### Yleisimmät virheet
+
+ - Ei <<create>> -nuolta `Henkilohallinto`-luokasta `Palkkio`-luokkaan
+ - <<use>> -tyyppinen nuoli `Henkilohallinto`-luokasta `Palkkio`-luokkaan
+ - `Palkanlaskija` - `Henkilohallinto` -komposition puute (tämän saattoi korvata myös kommentilla)
+ - Erinäisiä ongelmia osallistumisrajoitteissa
+
 ## 3 (Matti)
 
 ### (a)
