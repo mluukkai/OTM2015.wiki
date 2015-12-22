@@ -75,7 +75,7 @@ Lähtökohtaisesti täydet pisteet, joista rokotettu lähtökohtaisesti puoli pi
  - Ei lajien välistä vihollissuhdetta
  - Vihollissuhde väärin, esim. yksittäisten eliöiden eikä lajien välillä
  - Lajinsa viimeinen eliö rikkoo järjestelmän (Kaikkien täytyy olla laumassa, mutta laumassa vähintään 2 jäsentä)
- - `Liikkuva eliö` 1 -- * `Lauma`
+ - Liikkuva eliö kuuluu `*` laumaan ja jokaisessa laumassa tasan 1 liikkuva eliö (osallistumisrajoitteet väärin päin)
 
 Vihollissuhteesta ja laumaan kuulumisessa hyväksyttiin monia mahdollisia osallistumisrajoitteita. Samoin `Terraario` luokan puutteesta ei sakotettu. `Eliö` - `Laji` yhteyteen ei vaadittu kompositiota, vaikka siihen tehtävänannossa vihjattiinkin.
 
