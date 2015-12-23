@@ -98,7 +98,6 @@ Testiluokan puuttumisesta ei sakotettu. Pääohjelmaa ei tarvinnut merkitä. Kä
 
  - Ei `<<create>>` -nuolta `Henkilohallinto`-luokasta `Palkkio`-luokkaan
  - `<<use>>` -tyyppinen nuoli `Henkilohallinto`-luokasta `Palkkio`-luokkaan
- - `Palkanlaskija` - `Henkilohallinto` -komposition puute (tämän saattoi korvata myös kommentilla)
  - Erinäisiä ongelmia osallistumisrajoitteissa
 
 ##### Kaavio
