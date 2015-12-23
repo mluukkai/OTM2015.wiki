@@ -8,7 +8,8 @@
 
 * [kokeen](https://github.com/mluukkai/OTM2015/blob/master/misc/koe161215.pdf) arvosteluperusteet [täällä]
 (https://github.com/mluukkai/OTM2015/wiki/mallivastaukset-ja-arvosteluperusteet)
-* kokeen kaikki tehtävät on arvosteltu, näet tehtävien pisteet  [täältä](https://ilmo.cs.helsinki.fi/tulokset/) (kokeet 8, 9, 10 ja 11, koe 12 sisältää tehtävien puolikkaiden pisteiden summan)
+* kokeen kaikki tehtävät on arvosteltu, näet tehtävien pisteet  [täältä](https://ilmo.cs.helsinki.fi/tulokset/) 
+ * kokeet 8, 9, 10 ja 11, koe 12 sisältää tehtävien puolikkaiden pisteiden summan
 * kurssin arvosana muodostuu seuraavasti:
  * arvosanojen pisterajat 
    * 18p 1, 22p 2, 25p 3, 29p 4 ja 32p 5
