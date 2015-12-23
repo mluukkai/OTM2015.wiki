@@ -10,16 +10,11 @@
 (https://github.com/mluukkai/OTM2015/wiki/mallivastaukset-ja-arvosteluperusteet)
 * kokeen kaikki tehtävät on arvosteltu, näet tehtävien pisteet  [täältä](https://ilmo.cs.helsinki.fi/tulokset/) (kokeet 8, 9, 10 ja 11, koe 12 sisältää tehtävien puolikkaiden pisteiden summan)
 * kurssin arvosana muodostuu seuraavasti:
- * arvosanojen pisterajat 18p 1, 22p 2, 25p 3, 29p 4 ja 32p 5
+ * arvosanojen pisterajat 
+   * 18p 1, 22p 2, 25p 3, 29p 4 ja 32p 5
  * läpipääsy edellytti kokeesta vähintään 10 pistettä
  * etukäteen tehdystä laskareista kertyi pisteitä seuraavasti
-   * 4 tehtävää → 1 piste
-   * 10 tehtävää → 2 pistettä
-   * 16 tehtävää → 3 pistettä
-   * 22 tehtävää → 4 pistettä
-   * 28 tehtävää → 5 pistettä
-   * 34 tehtävää → 6 pistettä
-   * 40 tehtävää → 6 pistettä
+   * 4 tehtävää 1 piste, 10 tehtävää 2 pistettä, ..., 40 tehtävää 7 pistettä
 * jos olet kiinnostunut oman kokeesi arvostelusta, ota suoraan yhteyttä eri tehtävien korjaajiin
  * tehtävä 1: meol@cs.helsinki.fi
  * tehtävä 2: leo.leppanen@cs.helsinki.fi
