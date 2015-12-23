@@ -13,7 +13,7 @@
 * kurssin arvosana muodostuu seuraavasti:
  * arvosanojen pisterajat 
    * 18p 1, 22p 2, 25p 3, 29p 4 ja 32p 5
- * läpipääsy edellytti kokeesta vähintään 10 pistettä
+ * läpipääsyyn tarvittiin kokeesta vähintään 10 pistettä
  * etukäteen tehdystä laskareista kertyi pisteitä seuraavasti
    * 4 tehtävää 1 piste, 10 tehtävää 2 pistettä, ..., 40 tehtävää 7 pistettä
 * jos olet kiinnostunut oman kokeesi arvostelusta, ota suoraan yhteyttä eri tehtävien korjaajiin
