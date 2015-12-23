@@ -92,7 +92,7 @@ Vihollissuhteesta ja laumaan kuulumisessa hyväksyttiin monia mahdollisia osalli
 - Luokat olemassa: 0.5p
 - Oikeat yhteydet: 0.5p
 
-Testiluokan puuttumisesta ei sakotettu. Pääohjelmaa ei tarvinnut merkitä. Käytännössä yhteyksistä haluttiin `<<create>>` -yhteys `Henkilohallinto`-luokasta `Palkkio`-luokkaan, sekä muiden yhteyksien osalta "jotain järkevää". 
+Testiluokan puuttumisesta ei sakotettu. Pääohjelmaa ei tarvinnut merkitä. Käytännössä yhteyksistä haluttiin `<<create>>` -yhteys `Henkilohallinto`-luokasta `Palkkio`-luokkaan, sekä muiden yhteyksien osalta "jotain järkevää". Kompositiot ("mustat salmiakit") vaikuttivat arvosteluun vain jos ne olivat esim. väärään suuntaan tai muutoin "selvästi väärin".
 
 ##### Yleisimmät virheet
 
@@ -100,6 +100,41 @@ Testiluokan puuttumisesta ei sakotettu. Pääohjelmaa ei tarvinnut merkitä. Kä
  - `<<use>>` -tyyppinen nuoli `Henkilohallinto`-luokasta `Palkkio`-luokkaan
  - `Palkanlaskija` - `Henkilohallinto` -komposition puute (tämän saattoi korvata myös kommentilla)
  - Erinäisiä ongelmia osallistumisrajoitteissa
+
+##### Kaavio
+
+![](http://yuml.me/aff8ba19)
+
+#### Sekvenssikaavio (4p)
+##### Arvostelu
+
+Tehtävässä oli käytännössä kolme ala-osioita joista sai pisteitä seuraavasti:
+
+ - 1p `HenkilostoHallinto` -olion luomisesta ja `henkilo`iden lisäämisestä
+ - 2p `lisaaTunteja()` kutsuista
+   - ½p Nimen selvittämisestä
+   - ½p Viran selvittämisestä
+   - ½p Tuntipalkan selvittämisestä
+   - ½p Palkkion luomisesta ja henkilölle lisäämisestä
+ - 1p `raportoi()` kutsusta
+   - ½p henkilön sisäisestä `palkatYhteensa()`-kutsusta
+   - ½p henkilön palkkioiden `summa()` kutsujen iteroinnista
+
+##### Yleisimmät virheet
+
+ - `HenkilostoHallinto` konstruktorikutsu ei luonut `Palkanlaskin` -oliota (-½p)
+ - `lisaaTunteja()` oli kirjoitettu ilman looppeja siten että osa kutsuista ei näkynyt kaaviossa
+   - Yleensä tämä tarkoitti `Henkilo` luokan `getNimi()` metodin kutsuja
+   - Mikäli kutsussa `lisaaTunteja("Arto", 3)` ei kutsuttu lopuksi Sasun `getNimi()`-metodia, annettiin se anteeksi eikä tästä menettänyt pisteitä. `lisaaTunteja("Sasu", 20)` kutsun aluksi tuli kuitenkin merkitä kutsu Arton `getNimi()`-metodiin.
+   - Mikäli Sasun `lisaaTunteja()` kutsun tilalle oli kirjoitettu vain "Sama kuin yllä" tai jotain vastaavaa ilman **mitään** mainintaa muutoksista, tulkittiin asia kirjaimellisesti. Käytännössä tämä tarkoitti yleensä ½p rokotusta.
+ - `lisaaTunteja()` oli kirjoitettu loopeilla niin, että looppi teki jotain muuta kuin tehtäväannon koodi. Esim. molemmissa kutsuissa lisättiin tunteja molemmille henkilöille. Käytännössä `loop` pohjaisen ratkaisun oikeellisuus vaati sisäkkäiset `loop` ja `alt`/`opt` lohkot. Mikäli kohta oli muuten oikein, tästä sakotettiin ½p.
+ - `raportoi()` oli joko jäänyt kokonaan pois, tai henkilön sisäiset ja palkkioihin kohdistuvat kutsut puuttuivat.
+ - Erilaisista syntaksivirheitä (nuolet väärään suuntaan, väärää tyyppiä, lähtevät väärästä paikasta, ei metodikutsuja nuolten päällä jne.) sakotettiin virheen vakavuuden ja kattavuuden mukaan. 
+
+##### Kaavio
+
+![](https://www.websequencediagrams.com/cgi-bin/cdraw?lz=CiI6UGFhb2hqZWxtYSItPiorImhhbGxpbnRvOiI6IG5ldyBIZW5raWxvc3RvSAATBygpCgAbCy0-KiJwYWxrYW5sYXNraW4AMAhQAAkLACMPLT4tAGsNOiAiIgoKbm90ZSBsZWZ0IG9mIAARD1DDpMOkAIEgB2FuIHBhbGFhdmF0IFxucmV0dXJuLW51b2xldCB2b2kgaHl2aW4gXG5qw6R0dMOkw6QgcG9pcy4gTmUgbwAuBnTDpHNzw6QgbMOkaGlubsOkIHBpaXJ0by0AggIHbiBcbnJham9pdHVzdGVuIHRha2lhCgCCHBAAgh0ObGlzYWEAgiUHKCJBcnRvIiwgImFzc2lzdGVudHRpIgCCJRFhcnRvOgCCWAcAgl8OAB0kAIIvFgB5K1Nhc3UiLCAicHJvZmVzc29yAIEQE3Nhc3UAgQsYAB8hAGo4VHVudGVqYQCCPQkzAIRhDysAgioQZ2V0TmltaSgpCgCCRg4AhGQFAIVEDACDEgYALCJWaXJrYQAsIwCDUwwAgRQQAIYEEHR1bnRpUGFsa2thKACECBAAhjIOAIEmETIwAIZdFGtpbzEAhmEMa2lvKDMsIDIwAIcQDwCEWBAAhSUFACkIAEEIAIJSEQCDaw8AglgLAIQHDQCCURIAhFIFAIM6TgCFIwcAgUkRAIM5UACBKUsAgi0VAIROCQCCJB8AhwcLAIQpLQCHPA4AhDYfNQCEPRgyAIRFEDIwLCA1AIRFEQCIDA8AhEIUMgCIcUFyYXBvcnRvaSgpCmxvb3Agam9rYWlzZWxsZQCNEAhsbGUKICAgIACIBB4APQsAKAUAiBkOAIhAEgCNTAV0WWh0ZWVuc2EALwcAfQUAjggHbgCAfwwAhwcHAIEDCABMFgCHJwxzdW1tAE4IAIE4BQCHRgoAjhgFAIwLDzYwAIFeBWVuZACBKhQAGxZlbmQAjlEj&s=qsd)
+
 
 ## 3 (Matti)
 
