@@ -52,7 +52,7 @@ Laskareiden jaossa olevasta 14:sta pisteestä puolet tulee etukäteen tehtävien
 
 Etukäteen tehtävistä tehtävistä kertyy kurssipisteitä seuraavasti:
 * 90% tehtävistä 7p  
-* 86% tehtävistä 6p  
+* 76% tehtävistä 6p  
 * 63% tehtävistä 5p
 * 50% tehtävistä 4p  
 * 36% tehtävistä 4p    
