@@ -6,35 +6,7 @@
 
 ## Ajankohtaista
 
-* [kokeen](https://github.com/mluukkai/OTM2015/blob/master/misc/koe161215.pdf) arvosteluperusteet [täällä]
-(https://github.com/mluukkai/OTM2015/wiki/mallivastaukset-ja-arvosteluperusteet)
-* kokeen kaikki tehtävät on arvosteltu, näet tehtävien pisteet  [täältä](https://ilmo.cs.helsinki.fi/tulokset/) 
- * kokeet 8, 9, 10 ja 11, koe 12 sisältää tehtävien puolikkaiden pisteiden summan
-* kurssin arvosana muodostuu seuraavasti:
- * arvosanojen pisterajat 
-   * 18p 1, 22p 2, 25p 3, 29p 4 ja 32p 5
- * läpipääsyyn tarvittiin kokeesta vähintään 10 pistettä
- * etukäteen tehdystä laskareista kertyi pisteitä seuraavasti
-   * 4 tehtävää 1 piste, 10 tehtävää 2 pistettä, ..., 40 tehtävää 7 pistettä
-* jos olet kiinnostunut oman kokeesi arvostelusta, ota suoraan yhteyttä eri tehtävien korjaajiin
- * tehtävä 1: meol@cs.helsinki.fi
- * tehtävä 2: leo.leppanen@cs.helsinki.fi
- * tehtävä 3: mluukkai@cs.helsinki.fi
- * tehtävä 4: petri.myllys@helsinki.fi
-* [kurssipalaute](https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta) 
-* Kurssin IRC-kanava: #otm @ IRCnet
-
-## Luennot
-
-| pvm | aihe | monisteen sivut |
-|-----|------|-----------------|
-|  27.10. | Johdanto ohjelmistotuotantoon, Käyttötapausmalli, Yksikkötestaus, JUnit-testauskehys | 1-20 			   |
-|  3.11.  | Luokka- ja oliokaavio (luokka, olio, yhteys, kooste, kompositio)					 | 21-34 			   |
-|  10.11. | Luokkamallin muodostaminen, Sekvenssi- ja kommunikaatiokaaviot 						 | 36-42, 51-64 	   |
-|  17.11. | Luokkakaavio jatkuu (yhteysluokat), Olioiden tallettaminen tietokantaan | 34-36|
-|  24.11.  | Luokkakaavio jatkuu (yleistyshierarkiat), Oliosuunnittelun peraatteita, Test driven development  | 42-50, 63-72 |
-|  1.12. | Ohjelmiston arkkitehtuuri, pakkauskaavio, Oliosuunnittelu   |	73-99 			   |
-|  8.12.  | Järjestelmätestaus, kertausta, hieman uutta asiaa oliosuunnittelusta  | |
+* Harjoitukset alkavat jo ensimmäisellä viikolla!
 
 ## Laskarit
 
@@ -46,12 +18,8 @@ Ryhmät:
 
 | Aika     | Sali   | Ohjaaja            |
 |----------|--------|--------------------|
-| Ke 09-12 | B221   | Matti Luukkainen    |
-| Ke 14-17 | B221   | Olli-Pekka Mehtonen       |
-| To 09-12 | B221   | Petri Myllys  |
-| To 14-17 | B221   | Olli-Pekka Mehtonen        |
-| Pe 09-12 | B221   | Petri Myllys       |
-| Pe 12-15 | B221  | Leo Leppänen         |
+| To 09-12 | B221   | Matti Luukkainen    |
+| Pe 09-12 | B221   | Olli-Pekka Mehtonen       |
 
 Tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset [täällä](https://github.com/mluukkai/OTM2015/wiki/Laskarit)
 
