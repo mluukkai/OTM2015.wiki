@@ -4,7 +4,7 @@ Kumpula Biershopin ohjelmointi on käynnissä. Esimies antaa tehtäväksesi ohje
 
 Kuten viikon kolme [esimerkkivastauksesta](http://www.cs.helsinki.fi/u/mluukkai/otm2015/biershop-luokka.pdf) selviää, Ostoskori ei talleta suoraan luokan Tuote-olioita, ostoskoriin vietyjä ostoksia vastaavat Ostos-luokan oliot:
 
-![](http://www.cs.helsinki.fi/u/mluukkai/otm2015/kori1.png)
+![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/2.bmp)
 
 Luokka Tuote on hyvin suoraviivainen. Tuotteesta tiedetään nimi, hinta ja varastosaldo:
 
